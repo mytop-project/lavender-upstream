@@ -1,0 +1,626 @@
+# SPDX-FileCopyrightText: 2026 Ryuichi Yamada <ryuichi_ya220@outlook.jp>
+# 百武 朋大 <tomhioo@outlook.jp>, 2019, 2020.
+# Fumiaki Okushi <fumiaki.okushi@gmail.com>, 2019, 2020.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmavault-kde\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 00:16+0000\n"
+"PO-Revision-Date: 2026-06-25 00:40+0900\n"
+"Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
+"Language-Team: Japanese <kde-jp@kde.org>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Generator: Lokalize 26.04.2\n"
+
+#: fileitemplugin/plasmavaultfileitemaction.cpp:78
+#, kde-format
+msgctxt "@action Action to unmount a vault"
+msgid "Lock this Plasma Vault"
+msgstr "この Plasma Vault をロック"
+
+#: fileitemplugin/plasmavaultfileitemaction.cpp:79
+#, kde-format
+msgctxt "@action Action to mount a vault"
+msgid "Unlock this Plasma Vault"
+msgstr "この Plasma Vault のロックを解除"
+
+#: kded/engine/backend_p.cpp:46
+#, kde-format
+msgctxt "formatting the message for a command, as in encfs: not found"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:92
+#: kded/engine/backends/encfs/encfsbackend.cpp:51
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:77
+#, kde-format
+msgid "Failed to create directories, check your permissions"
+msgstr "ディレクトリ作成に失敗しました。権限を確認してください"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:131
+#, kde-format
+msgid "Upgrade the vault?"
+msgstr "Vault をアップグレードしますか？"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:132
+#, kde-format
+msgid ""
+"This vault was created with an older version of cryfs and needs to be "
+"upgraded.\n"
+"\n"
+"Mind that this process is irreversible and the vault will no longer work "
+"with older versions of cryfs.\n"
+"\n"
+"Do you want to perform the upgrade now?"
+msgstr ""
+"この Vault は古いバージョンの cryfs で作成され、アップグレードが必要です。\n"
+"\n"
+"プロセスは不可逆で、この Vault は古いバージョンの cryfs では動作しないことに"
+"気をつけてください。\n"
+"\n"
+"アップグレードを実行しますか？"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:136
+#, kde-format
+msgid ""
+"The vault needs to be upgraded before it can be unlocked with this version "
+"of cryfs"
+msgstr ""
+"このバージョンの cryfs でロックを解除するには、この Vault をアップグレードす"
+"る必要があります"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:150
+#: kded/engine/fusebackend_p.cpp:45
+#, kde-format
+msgid "The mount point directory is not empty; refusing to unlock the vault"
+msgstr ""
+"マウントポイントディレクトリが空ではありません。Vault のロック解除は拒否され"
+"ました"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:158
+#, kde-format
+msgid "You entered the wrong password"
+msgstr "間違ったパスワードが入力されました"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:162
+#, kde-format
+msgid "The installed version of cryfs is too old to unlock this vault."
+msgstr ""
+"インストールされたバージョンの cryfs はこの Vault のロックを解除するには古す"
+"ぎます。"
+
+#: kded/engine/backends/cryfs/cryfsbackend.cpp:169
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:120
+#, kde-format
+msgid "Unable to perform the operation (error code %1)."
+msgstr "操作を実行できませんでした (エラーコード %1)"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:110
+#, kde-format
+msgid "The cipher directory is not empty, cannot initialise the vault."
+msgstr "暗号化ディレクトリが空ではありません。Vault を初期化できません。"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:113
+#, kde-format
+msgid "The password is empty, cannot initialise the vault."
+msgstr "パスワードが空です。Vault を初期化できません。"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:116
+#, kde-format
+msgid ""
+"Cannot write gocryptfs.conf inside cipher directory, check your permissions."
+msgstr ""
+"暗号化ディレクトリの中にある gocryptfs.conf に書き込めません。権限を確認して"
+"ください。"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:144
+#: kded/engine/fusebackend_p.cpp:192
+#, kde-format
+msgid "Failed to execute"
+msgstr "実行に失敗しました"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:154
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:169
+#: kded/engine/fusebackend_p.cpp:204
+#, kde-format
+msgid "Unable to detect the version"
+msgstr "バージョンを検出できません"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:163
+#, kde-format
+msgid "Unable to detect the version, the version string is invalid"
+msgstr "バージョンを検出できません。バージョン番号が無効です"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:177
+#, kde-format
+msgid "Wrong version installed. The required version is %1.%2"
+msgstr ""
+"間違ったバージョンがインストールされています。必要なバージョンは %1.%2 です"
+
+#: kded/engine/backends/gocryptfs/gocryptfsbackend.cpp:180
+#: kded/engine/fusebackend_p.cpp:218
+#, kde-format
+msgid "Correct version found"
+msgstr "正しいバージョンが見つかりました"
+
+#: kded/engine/fusebackend_p.cpp:54
+#, kde-format
+msgid "Unable to perform the operation"
+msgstr "操作を実行できませんでした"
+
+#: kded/engine/fusebackend_p.cpp:117
+#, kde-format
+msgid "This directory already contains encrypted data"
+msgstr "このディレクトリは既に暗号化されたデータを含んでいます"
+
+#: kded/engine/fusebackend_p.cpp:120
+#, kde-format
+msgid ""
+"You need to select empty directories for the encrypted storage and for the "
+"mount point"
+msgstr ""
+"暗号化されたストレージとマウントポイントには空のディレクトリを選択する必要が"
+"あります"
+
+#: kded/engine/fusebackend_p.cpp:137
+#, kde-format
+msgid "This directory doesn't contain encrypted data"
+msgstr "このディレクトリは暗号化されたデータを含んでいません"
+
+#: kded/engine/fusebackend_p.cpp:141
+#, kde-format
+msgid "You need to select an empty directory for the mount point"
+msgstr "マウントポイントには空のディレクトリを選択する必要があります"
+
+#: kded/engine/fusebackend_p.cpp:153
+#, kde-format
+msgid "Device is already open"
+msgstr "デバイスは既に開かれています"
+
+#: kded/engine/fusebackend_p.cpp:161
+#, kde-format
+msgid "Device is not open"
+msgstr "デバイスは開かれていません"
+
+#: kded/engine/fusebackend_p.cpp:212
+#, kde-format
+msgid "Wrong version installed. The required version is %1.%2.%3"
+msgstr ""
+"間違ったバージョンがインストールされています。必要なバージョンは %1.%2.%3 で"
+"す"
+
+#: kded/engine/vault.cpp:243
+#, kde-format
+msgid "Unknown device"
+msgstr "不明なデバイス"
+
+#: kded/engine/vault.cpp:273
+#, kde-format
+msgid "Configured backend does not exist: %1"
+msgstr "設定されたバックエンドは存在しません: %1"
+
+#: kded/engine/vault.cpp:278
+#, kde-format
+msgid "Mount point is not specified"
+msgstr "マウントポイントが指定されていません"
+
+#: kded/engine/vault.cpp:283
+#, kde-format
+msgid "Cannot create the mount point"
+msgstr "マウントポイントを作成できませんでした"
+
+#: kded/engine/vault.cpp:288
+#, kde-format
+msgid "Configured backend cannot be instantiated: %1"
+msgstr "設定されたバックエンドはインスタンス化できません: %1"
+
+#: kded/engine/vault.cpp:401
+#, kde-format
+msgid "This device is already registered. Cannot recreate it."
+msgstr "このデバイスは既に登録されています。再度作成できません。"
+
+#: kded/engine/vault.cpp:405 kded/engine/vault.cpp:435
+#, kde-format
+msgid "Unknown error; unable to create the backend."
+msgstr "不明なエラーが発生しました。バックエンドを作成できません。"
+
+#: kded/engine/vault.cpp:431
+#, kde-format
+msgid "This device is not initialized. Cannot import it."
+msgstr "このデバイスは初期化されていません。インポートできません。"
+
+#: kded/engine/vault.cpp:458
+#, kde-format
+msgid "Cannot unlock an unknown vault."
+msgstr "不明な Vault のロックを解除できません"
+
+#: kded/engine/vault.cpp:473
+#, kde-format
+msgid "The vault is unknown; cannot lock it."
+msgstr "Vault は不明です。ロックできません。"
+
+#: kded/engine/vault.cpp:494
+#, kde-format
+msgid "Unable to lock the vault because an application is using it"
+msgstr "アプリケーションが利用しているため Vault をロックできません"
+
+#: kded/engine/vault.cpp:516
+#, kde-format
+msgid "Unable to lock the vault because it is being used by %1"
+msgstr "%1 によって使用されているため、Vault をロックできません"
+
+#: kded/engine/vault.cpp:540
+#, kde-format
+msgid "Failed to fetch the list of applications using this vault"
+msgstr ""
+"この Vault を利用しているアプリケーションのリストの読み込みに失敗しました"
+
+#: kded/engine/vault.cpp:592
+#, kde-format
+msgid "Cannot delete the vault; there are other vaults with overlapping paths."
+msgstr ""
+
+#: kded/engine/vault.cpp:597
+#, kde-format
+msgid "The vault is unknown; cannot dismantle it."
+msgstr "Vault は不明です。取り外せません。"
+
+#: kded/engine/vault.cpp:600
+#, kde-format
+msgid "Are you sure you want to delete this vault"
+msgstr "本当にこの Vault を削除しますか"
+
+#: kded/engine/vault.cpp:601
+#, kde-format
+msgid ""
+"This operation will irreversibly delete the following:\n"
+"%1\n"
+"%2"
+msgstr ""
+"この操作でこれらが不可逆的に削除されます:\n"
+"%1\n"
+"%2"
+
+#: kded/engine/vault.cpp:603
+#, kde-format
+msgid "Delete operation cancelled"
+msgstr "削除操作がキャンセルされました"
+
+#: kded/service.cpp:491
+#, kde-format
+msgid "Error deleting vault"
+msgstr "Vault の削除中にエラーが発生しました"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kded/ui/activitieslinkingwidget.ui:22
+#, kde-format
+msgid ""
+"If you limit this vault only to certain activities, it will be shown in the "
+"applet only when you are in those activities. Furthermore, when you switch "
+"to an activity it should not be available in, it will automatically be "
+"locked."
+msgstr ""
+"この Vault を特定のアクティビティのみに制限した場合、それらのアクティビティで"
+"のみアプレットに表示されます。また、利用できないアクティビティに移動した場合"
+"に Vault は自動的にロックされます。"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkLimitActivities)
+#: kded/ui/activitieslinkingwidget.ui:32
+#, kde-format
+msgid "Limit to the selected activities:"
+msgstr "選択されたアクティビティに限定する:"
+
+#: kded/ui/backendchooserwidget.cpp:74
+#, kde-format
+msgid "The specified backend is not available"
+msgstr "指定されたバックエンドは利用不可です"
+
+#. i18n: ectx: property (text), widget (QLabel, labelVaultName)
+#: kded/ui/backendchooserwidget.ui:17 kded/ui/namechooserwidget.ui:22
+#, kde-format
+msgid "Vaul&t name:"
+msgstr "Vault 名(&T):"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kded/ui/backendchooserwidget.ui:67
+#, kde-format
+msgid "Backend:"
+msgstr "バックエンド:"
+
+#. i18n: ectx: property (text), widget (QPushButton, pickBackendButton)
+#: kded/ui/backendchooserwidget.ui:94
+#, kde-format
+msgid "Change"
+msgstr "変更"
+
+#. i18n: ectx: property (text), widget (QLabel, labelEncryptionSystem)
+#: kded/ui/backendchooserwidget.ui:132
+#, kde-format
+msgid "Choose the encryption system you want to use for this vault:"
+msgstr "この Vault で利用する暗号化システムを選択:"
+
+#: kded/ui/cryfscypherchooserwidget.cpp:59
+#, kde-format
+msgid "Use the default cipher"
+msgstr "デフォルトの暗号を利用"
+
+#. i18n: ectx: property (text), widget (QLabel, labelCypher)
+#: kded/ui/cryfscypherchooserwidget.ui:22
+#, kde-format
+msgid "Choose the used cipher:"
+msgstr "使用された暗号を選択:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelDevice)
+#: kded/ui/directorychooserwidget.ui:22
+#, kde-format
+msgid "Mount point:"
+msgstr "マウントポイント:"
+
+#: kded/ui/directorypairchooserwidget.cpp:58
+#, kde-format
+msgid "The specified path does not exist"
+msgstr "指定されたパスは存在しません"
+
+#: kded/ui/directorypairchooserwidget.cpp:64
+#, kde-format
+msgid "The specified directory is not empty"
+msgstr "指定したディレクトリは空ではありません"
+
+#: kded/ui/directorypairchooserwidget.cpp:70
+#, kde-format
+msgid "The specified directory is empty"
+msgstr "指定したディレクトリは空です"
+
+#. i18n: ectx: property (text), widget (QLabel, labelDevice)
+#: kded/ui/directorypairchooserwidget.ui:22
+#, kde-format
+msgid "Encrypted data location"
+msgstr "暗号化されたデータの場所"
+
+#. i18n: ectx: property (text), widget (QLabel, labelMountPoint)
+#: kded/ui/directorypairchooserwidget.ui:36
+#, kde-format
+msgid "Mount point"
+msgstr "マウントポイント"
+
+#: kded/ui/mountdialog.cpp:20
+#, kde-format
+msgctxt "%1 is the name of the Plasma Vault to unlock"
+msgid "Unlock '%1' Plasma Vault"
+msgstr "Plasma Vault '%1' をロック解除"
+
+#: kded/ui/mountdialog.cpp:29
+#, kde-format
+msgid "Details…"
+msgstr "詳細…"
+
+#: kded/ui/mountdialog.cpp:38
+#, kde-format
+msgid ""
+"Command output:\n"
+"%1\n"
+"\n"
+"Error output: %2"
+msgstr ""
+"コマンド出力:\n"
+"%1\n"
+"\n"
+"エラー出力: %2"
+
+#: kded/ui/mountdialog.cpp:43
+#, kde-format
+msgid "Error details"
+msgstr "エラーの詳細"
+
+#: kded/ui/mountdialog.cpp:84
+#, kde-format
+msgid "Failed to unlock: %1"
+msgstr "ロックを解除できませんでした: %1"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kded/ui/mountdialog.ui:61
+#, kde-format
+msgid "Please enter the password to unlock this vault:"
+msgstr "この Vault のロックを解除するためにはパスワードを入力してください:"
+
+#. i18n: ectx: property (text), widget (QLabel, pwdLabel)
+#: kded/ui/mountdialog.ui:93
+#, kde-format
+msgid "Password:"
+msgstr "パスワード:"
+
+#. i18n: ectx: property (html), widget (QTextBrowser, textNotice)
+#: kded/ui/noticewidget.ui:38
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'hlv'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:12px; margin-bottom:12px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+"\"><br /></p></body></html>"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkShouldBeHidden)
+#: kded/ui/noticewidget.ui:45
+#, kde-format
+msgid "Do not show this notice again"
+msgstr "この通知を再度表示しない"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkShouldBeOffline)
+#: kded/ui/offlineonlywidget.ui:34
+#, kde-format
+msgid ""
+"Go offline while this vault is open (switch off networking and bluetooth)"
+msgstr ""
+"この Vault が開かれている間はオフラインにする (ネットワークと Bluetooth をオ"
+"フにする)"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kded/ui/passwordchooserwidget.ui:22
+#, kde-format
+msgid ""
+"Mind that there is no way to recover a forgotten password. If you forget the "
+"password, your data is as good as gone."
+msgstr ""
+"忘れたパスワードを回復する方法がないことに留意してください。もしパスワードを"
+"忘れると、データを復元することはできません。"
+
+#: kded/ui/vaultconfigurationdialog.cpp:47
+#, kde-format
+msgid "General"
+msgstr "全般"
+
+#: kded/ui/vaultconfigurationdialog.cpp:49
+#, kde-format
+msgid "Advanced"
+msgstr "高度"
+
+#: kded/ui/vaultconfigurationdialog.cpp:51
+#, kde-format
+msgid "Delete"
+msgstr "削除"
+
+#: kded/ui/vaultconfigurationdialog.cpp:53 kded/ui/vaultimportingwizard.cpp:34
+#, kde-format
+msgid "EncFS"
+msgstr "EncFS"
+
+#: kded/ui/vaultconfigurationdialog.cpp:55 kded/ui/vaultimportingwizard.cpp:40
+#, kde-format
+msgid "CryFS"
+msgstr "CryFs"
+
+#: kded/ui/vaultconfigurationdialog.cpp:57 kded/ui/vaultcreationwizard.cpp:34
+#: kded/ui/vaultimportingwizard.cpp:46
+#, kde-format
+msgid "gocryptfs"
+msgstr "gocryptfs"
+
+#: kded/ui/vaultconfigurationdialog.cpp:142
+#, kde-format
+msgid "Configure"
+msgstr "設定"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, VaultConfigurationDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, VaultImportingWizard)
+#. i18n: ectx: property (windowTitle), widget (QDialog, VaultCreationWizard)
+#: kded/ui/vaultconfigurationdialog.ui:19 kded/ui/vaultcreationwizard.ui:19
+#: kded/ui/vaultimportingwizard.ui:19
+#, kde-format
+msgid "Dialog"
+msgstr "ダイアログ"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kded/ui/vaultconfigurationdialog.ui:37
+#, kde-format
+msgid "The vault configuration can only be changed while it is locked."
+msgstr "Vault がロックされているときのみ設定を変更できます。"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonCloseVault)
+#: kded/ui/vaultconfigurationdialog.ui:57
+#, kde-format
+msgid "Lock the vault"
+msgstr "Vault をロック"
+
+#: kded/ui/vaultcreationwizard.cpp:86
+#, kde-format
+msgctxt "@title:window"
+msgid "Create a New Vault"
+msgstr "新しい Vault を作成"
+
+#. i18n: ectx: property (text), widget (QLabel, labelWarning)
+#: kded/ui/vaultdeletionwidget.ui:22
+#, kde-format
+msgid ""
+"This action <b>cannot</b> be undone. This will permanently delete the "
+"selected vault!"
+msgstr "この動作は<b>元に戻せません</b>。選択された Vault を完全に削除します！"
+
+#. i18n: ectx: property (text), widget (QLabel, labelConfirm)
+#: kded/ui/vaultdeletionwidget.ui:29
+#, kde-format
+msgid "Please type in the name of the vault to confirm:"
+msgstr "確認のため Vault の名前を入力してください:"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonDeleteVault)
+#: kded/ui/vaultdeletionwidget.ui:44
+#, kde-format
+msgid "Delete this vault"
+msgstr "この Vault を削除"
+
+#: kded/ui/vaultimportingwizard.cpp:55
+#, kde-format
+msgid "Import"
+msgstr "インポート"
+
+#: kded/ui/vaultimportingwizard.cpp:93
+#, kde-format
+msgctxt "@title:window"
+msgid "Import an Existing Vault"
+msgstr "既存の Vault のインポート"
+
+#: kded/ui/vaultwizardbase.h:39 kded/ui/vaultwizardbase.h:90
+#, kde-format
+msgid "Next"
+msgstr "次へ"
+
+#: kded/ui/vaultwizardbase.h:80
+#, kde-format
+msgid "Create"
+msgstr "作成"
+
+#: kded/ui/vaultwizardbase.h:87
+#, kde-format
+msgid "Previous"
+msgstr "前へ"
+
+#: plasma/package/contents/ui/main.qml:53
+#, kde-format
+msgid "Create a New Vault…"
+msgstr "新しい Vault を作成..."
+
+#: plasma/package/contents/ui/main.qml:104
+#, kde-format
+msgid "No Vaults have been set up"
+msgstr "設定された Vault はありません"
+
+#: plasma/package/contents/ui/VaultItem.qml:42
+#, kde-format
+msgid "Lock Vault"
+msgstr "Vault をロック"
+
+#: plasma/package/contents/ui/VaultItem.qml:42
+#, kde-format
+msgid "Unlock and Open"
+msgstr "ロック解除して開く"
+
+#: plasma/package/contents/ui/VaultItem.qml:57
+#, kde-format
+msgid "Show in File Manager"
+msgstr "ファイルマネージャで表示"
+
+#: plasma/package/contents/ui/VaultItem.qml:64
+#, kde-format
+msgid "Forcefully Lock Vault"
+msgstr "強制的に Vault をロックする"
+
+#: plasma/package/contents/ui/VaultItem.qml:64
+#, kde-format
+msgid "Unlock Vault"
+msgstr "Vault のロックを解除"
+
+#: plasma/package/contents/ui/VaultItem.qml:75
+#, kde-format
+msgid "Configure Vault…"
+msgstr "Vault を設定..."
