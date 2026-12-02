@@ -1,0 +1,280 @@
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Dimitris Kardarakos <dimkard@gmail.com>, 2017.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-16 02:45+0000\n"
+"PO-Revision-Date: 2017-01-19 19:33+0200\n"
+"Last-Translator: Dimitris Kardarakos <dimkard@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 2.0\n"
+
+#: kcm.cpp:270
+#, kde-format
+msgid "Import the VPN configuration from \"%1\"?"
+msgstr "Εισαγωγή ρυθμίσεων VPN από «%1»;"
+
+#: kcm.cpp:271
+#, fuzzy, kde-format
+#| msgid "Import VPN Connection"
+msgctxt "@title:window"
+msgid "Import VPN Configuration"
+msgstr "Εισαγωγή σύνδεσης VPN"
+
+#: kcm.cpp:272
+#, fuzzy, kde-format
+#| msgid "Export"
+msgid "Import"
+msgstr "Εξαγωγή"
+
+#: kcm.cpp:279 kcm.cpp:352
+#, kde-format
+msgid "Failed to import VPN connection: %1"
+msgstr "Αποτυχία εισαγωγής σύνδεσης VPN: %1"
+
+#: kcm.cpp:282 kcm.cpp:355
+#, fuzzy, kde-format
+#| msgid "Connected"
+msgid "Connection imported."
+msgstr "Συνδέθηκε"
+
+#: kcm.cpp:424
+#, kde-format
+msgid "my_shared_connection"
+msgstr "my_shared_connection"
+
+#: kcm.cpp:496
+#, kde-format
+msgid "Export VPN Connection"
+msgstr "Εξαγωγή σύνδεσης VPN"
+
+#: kcm.cpp:516
+#, fuzzy, kde-format
+#| msgid "Do you want to remove the connection '%1'"
+msgid "Do you want to save changes made to the connection '%1'?"
+msgstr "Επιθυμείτε να αφαιρέσετε τη σύνδεση '%1'"
+
+#: kcm.cpp:517
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes"
+msgstr "Αποθήκευση αλλαγών"
+
+#: kcm.cpp:612
+#, kde-format
+msgid "Import VPN Connection"
+msgstr "Εισαγωγή σύνδεσης VPN"
+
+#: kcm.cpp:614
+#, kde-format
+msgid "VPN connections (%1)"
+msgstr "Συνδέσεις VPN (%1)"
+
+#: kcm.cpp:617
+#, kde-format
+msgid "No file was provided"
+msgstr "Δεν δόθηκε αρχείο"
+
+#: kcm.cpp:685
+#, kde-format
+msgid "Unknown VPN type"
+msgstr "Άγνωστος τύπος VPN"
+
+#: kcm.cpp:717
+#, kde-format
+msgctxt "Suffix appended to the name of a duplicated connection"
+msgid " (Copy)"
+msgstr " (Αντίγραφο)"
+
+#: qml/AddConnectionDialog.qml:18
+msgctxt "@title:window"
+msgid "Choose a Connection Type"
+msgstr "Επιλέξτε έναν τύπο σύνδεσης"
+
+#: qml/ConfigurationDialog.qml:20
+msgctxt "@title:window"
+msgid "Configuration"
+msgstr "Ρυθμίσεις"
+
+#: qml/ConfigurationDialog.qml:35
+msgid "General"
+msgstr "Γενικά"
+
+#: qml/ConfigurationDialog.qml:43
+msgid "Ask for PIN on modem detection"
+msgstr "Ερώτηση για PIN κατά τον εντοπισμό μόντεμ"
+
+#: qml/ConfigurationDialog.qml:50
+#, fuzzy
+#| msgid "Export selected connection"
+msgid "Show virtual connections"
+msgstr "Εξαγωγή επιλεγμένης σύνδεσης"
+
+#: qml/ConfigurationDialog.qml:57
+msgid "Create new connections as system connections"
+msgstr "Δημιουργία νέων συνδέσεων ως συνδέσεων συστήματος"
+
+#: qml/ConfigurationDialog.qml:62
+msgid "Hotspot"
+msgstr "Σημείο πρόσβασης"
+
+#: qml/ConfigurationDialog.qml:70
+msgctxt "@label Hotspot name"
+msgid "Name:"
+msgstr "Όνομα:"
+
+#: qml/ConfigurationDialog.qml:76
+msgctxt "@label Hotspot password"
+msgid "Password:"
+msgstr "Κωδικός πρόσβασης:"
+
+#: qml/ConfigurationDialog.qml:95
+msgid "Hotspot name must not be empty"
+msgstr "Το όνομα του σημείου πρόσβασης δεν μπορεί να είναι κενό"
+
+#: qml/ConfigurationDialog.qml:105
+msgid ""
+"Hotspot password must either be empty or consist of anywhere from 8 up to 64 "
+"characters"
+msgstr ""
+"Ο κωδικός του σημείου πρόσβασης πρέπει να είναι κενός ή να έχει από 8 έως 64 "
+"χαρακτήρες"
+
+#: qml/ConfigurationDialog.qml:106
+msgid ""
+"Hotspot password must either be empty or consist of one of the following:"
+"<ul><li>Exactly 5 or 13 any characters</li><li>Exactly 10 or 26 hexadecimal "
+"characters:<br/>abcdef, ABCDEF or 0-9</li></ul>"
+msgstr ""
+"Ο κωδικός του σημείου πρόσβασης πρέπει να είναι κενός ή να είναι ένα από τα "
+"εξής:<ul><li>Ακριβώς 5 ή 13 οποιοιδήποτε χαρακτήρες</li><li>Ακριβώς 10 ή 26 "
+"δεκαεξαδικοί χαρακτήρες:<br/>abcdef, ABCDEF ή 0-9</li></ul>"
+
+#. i18n is a way to use something pre-exposed to QML.
+#: qml/ConnectionItem.qml:29 ui/ConnectionItem.qml:29
+msgctxt "@label/rich"
+msgid "%1"
+msgstr "%1"
+
+#: qml/ConnectionItem.qml:85 ui/ConnectionItem.qml:81
+msgid "Connect"
+msgstr "Σύνδεση"
+
+#: qml/ConnectionItem.qml:85 ui/ConnectionItem.qml:81
+msgid "Disconnect"
+msgstr "Αποσύνδεση"
+
+#: qml/ConnectionItem.qml:90 ui/ConnectionItem.qml:86
+msgctxt "@info:tooltip"
+msgid "Cannot connect to this network because it was not detected."
+msgstr "Δεν είναι δυνατή η σύνδεση σε αυτό το δίκτυο, γιατί δεν εντοπίστηκε."
+
+#: qml/ConnectionItem.qml:94 ui/ConnectionItem.qml:90
+msgctxt "@action:inmenu duplicate network connection"
+msgid "Duplicate"
+msgstr "Δημιουργία αντιγράφου"
+
+#: qml/ConnectionItem.qml:102 ui/ConnectionItem.qml:98
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: qml/ConnectionItem.qml:113 ui/ConnectionItem.qml:109
+msgid "Export"
+msgstr "Εξαγωγή"
+
+#: qml/ConnectionItem.qml:127 ui/ConnectionItem.qml:123
+msgid "Connected"
+msgstr "Συνδέθηκε"
+
+#: qml/ConnectionItem.qml:129 ui/ConnectionItem.qml:125
+msgid "Connecting"
+msgstr "Συνδέεται"
+
+#: qml/ConnectionItem.qml:131 ui/ConnectionItem.qml:127
+msgctxt "@title:column Available networks"
+msgid "Available"
+msgstr "Διαθέσιμα"
+
+#: qml/main.qml:148 ui/main.qml:220
+msgid "Add new connection"
+msgstr "Προσθήκη νέας σύνδεσης"
+
+#: qml/main.qml:166 ui/main.qml:238
+msgid "Remove selected connection"
+msgstr "Αφαίρεση επιλεγμένης σύνδεσης"
+
+#: qml/main.qml:184 ui/main.qml:256
+msgid "Export selected connection"
+msgstr "Εξαγωγή επιλεγμένης σύνδεσης"
+
+#: qml/main.qml:209 ui/main.qml:192
+msgid "Configuration"
+msgstr ""
+
+#: qml/main.qml:236 ui/main.qml:321
+msgctxt "@title:window"
+msgid "Remove Connection"
+msgstr "Αφαίρεση σύνδεσης"
+
+#: qml/main.qml:237 ui/main.qml:322
+msgid "Do you want to remove the connection '%1'?"
+msgstr "Επιθυμείτε να αφαιρέσετε τη σύνδεση '%1';"
+
+#: qml/main.qml:259
+msgctxt "@action:button Connect to network"
+msgid "Connect"
+msgstr "Σύνδεση"
+
+#: qml/main.qml:265
+msgctxt "@action:button Cancel connecting to network"
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: qml/main.qml:271
+msgctxt "@title:window"
+msgid "Enter Password"
+msgstr "Εισαγωγή κωδικού πρόσβασης"
+
+#: qml/main.qml:277
+msgctxt "@label %1 is the name of the network the user is connecting to"
+msgid "Network: %1"
+msgstr "Δίκτυο: %1"
+
+#: qml/main.qml:298
+msgctxt "@label key is a passcode"
+msgid "Password must be a valid WEP key"
+msgstr "Ο κωδικός πρέπει να είναι έγκυρο κλειδί WEP"
+
+#: qml/main.qml:299
+msgctxt "@label password invalid length message"
+msgid "Password must be between 8 and 64 characters"
+msgstr "Ο κωδικός πρέπει να έχει από 8 έως 64 χαρακτήρες"
+
+#: ui/main.qml:46
+#, fuzzy
+#| msgid "Disconnect"
+msgid "Disconnected"
+msgstr "Αποσύνδεση"
+
+#: ui/main.qml:280
+#, fuzzy
+#| msgid "Connected"
+msgid "Connection name:"
+msgstr "Συνδέθηκε"
+
+#~ msgid "Create"
+#~ msgstr "Δημιουργία"
+
+#~ msgid "Type here to search connections..."
+#~ msgstr "Πληκτρολογήστε εδώ για αναζήτηση συνδέσεων..."
+
+#~ msgid "Close"
+#~ msgstr "Κλείσιμο"

@@ -1,0 +1,1502 @@
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Antonis Geralis <capoiosct@gmail.com>, 2013.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014, 2015, 2016.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 00:15+0000\n"
+"PO-Revision-Date: 2016-12-21 12:15+0200\n"
+"Last-Translator: Dimitris Kardarakos <dimkard@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 2.0\n"
+
+#: openvpn.cpp:61 openvpn.cpp:106
+#, kde-format
+msgid "NetworkManager is missing support for OpenVPN"
+msgstr "Το NetworkManager δεν υποστηρίζει το OpenVPN"
+
+#: openvpn.cpp:99
+#, kde-format
+msgid "An unexpected error has occurred"
+msgstr "Παρουσιάστηκε απροσδόκητο σφάλμα"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: openvpn.ui:19
+#, kde-format
+msgid "Gateway:"
+msgstr "Δικτυακή πύλη:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, gateway)
+#: openvpn.ui:36
+#, kde-format
+msgid ""
+"Remote gateways(s), with optional port and protocol (e.g. ovpn.corp.com:1234:"
+"tcp).\n"
+"You can specify multiple hosts for redundancy (use commas or spaces as "
+"delimiters)."
+msgstr ""
+"Απομακρυσμένη πύλη (πύλες), με προαιρετική θύρα και πρωτόκολλο (π.χ. ovpn."
+"corp.com:1234:tcp).\n"
+"Μπορείτε να ορίσετε πολλαπλούς εφεδρικούς απομακρυσμένους υπολογιστές "
+"(χρησιμοποιώντας ως διαχωριστικό το κόμμα ή το κενό)."
+
+#. i18n: ectx: property (text), widget (QLabel, labelConnectionType)
+#: openvpn.ui:46
+#, kde-format
+msgid "Connection type:"
+msgstr "Τύπος σύνδεσης:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbConnectionType)
+#: openvpn.ui:68
+#, kde-format
+msgid "Select an authentication mode."
+msgstr "Επιλέξτε μέθοδο ταυτοποίησης."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbConnectionType)
+#: openvpn.ui:72
+#, kde-format
+msgid "Certificates (TLS)"
+msgstr "Πιστοποιητικά (TLS)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbConnectionType)
+#: openvpn.ui:77
+#, kde-format
+msgid "Static Key"
+msgstr "Στατικό κλειδί"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbConnectionType)
+#: openvpn.ui:82
+#, kde-format
+msgid "Password"
+msgstr "Κωδικός πρόσβασης"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbConnectionType)
+#: openvpn.ui:87
+#, kde-format
+msgid "Password with Certificates (TLS)"
+msgstr "Κωδικός πρόσβασης με πιστοποιητικά (TLS)"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#. i18n: ectx: property (text), widget (QLabel, textLabel8)
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
+#: openvpn.ui:104 openvpn.ui:370 openvpn.ui:468
+#, kde-format
+msgid "CA Certificate:"
+msgstr "Πιστοποιητικό CA:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509CaFile)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, passCaFile)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509PassCaFile)
+#: openvpn.ui:117 openvpn.ui:386 openvpn.ui:481
+#, kde-format
+msgid "Certificate authority (CA) file in .pem format."
+msgstr "Αρχείο αρχής πιστοποιητικών (CA) σε μορφή .pem."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_2)
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_2_2)
+#: openvpn.ui:129 openvpn.ui:493
+#, kde-format
+msgid "User Certificate:"
+msgstr "Πιστοποιητικό χρήστη:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509Cert)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509PassCert)
+#: openvpn.ui:142 openvpn.ui:506
+#, kde-format
+msgid ""
+"Local peer's signed certificate in .pem format (signed by CA of CA "
+"Certificate)."
+msgstr ""
+"Υπογεγραμμένο πιστοποιητικό τοπικού κόμβου σε μορφή .pem (υπογεγραμμένο από "
+"την CA του πιστοποιητικού CA)."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#. i18n: ectx: property (text), widget (QLabel, textLabel4_2)
+#: openvpn.ui:154 openvpn.ui:518
+#, kde-format
+msgid "Private Key:"
+msgstr "Ιδιωτικό κλειδί:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509Key)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, x509PassKey)
+#: openvpn.ui:167 openvpn.ui:531
+#, kde-format
+msgid "Local peer's private key in .pem format."
+msgstr "Ιδιωτικό κλειδί τοπικού κόμβου σε μορφή .pem."
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: openvpn.ui:179 openvpn.ui:543
+#, kde-format
+msgid "Private Key Password:"
+msgstr "Κωδικός πρόσβασης ιδιωτικού κλειδιού:"
+
+#. i18n: ectx: property (toolTip), widget (PasswordField, x509KeyPassword)
+#. i18n: ectx: property (toolTip), widget (PasswordField, x509PassKeyPassword)
+#: openvpn.ui:188 openvpn.ui:552
+#, kde-format
+msgid "Password for private key."
+msgstr "Κωδικός για το ιδιωτικό κλειδί."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: openvpn.ui:217
+#, kde-format
+msgid "Static Key:"
+msgstr "Στατικό κλειδί:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, pskSharedKey)
+#: openvpn.ui:230
+#, kde-format
+msgid "Pre-shared file for Static Key encryption mode (non-TLS)."
+msgstr ""
+"Προ-διαμοιρασμένο αρχείο για λειτουργία κρυπτογράφησης στατικού κλειδιού "
+"(όχι-TLS)."
+
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: openvpn.ui:242 openvpnadvanced.ui:1152
+#, kde-format
+msgid "Key Direction:"
+msgstr "Κατεύθυνση κλειδιού:"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbKeyDirection)
+#: openvpn.ui:255
+#, kde-format
+msgid "Direction for Static Key encryption mode (non-TLS)."
+msgstr "Κατεύθυνση για λειτουργία κρυπτογράφησης στατικού κλειδιού (όχι-TLS)."
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, cmbKeyDirection)
+#: openvpn.ui:258
+#, kde-format
+msgid ""
+"If key direction is used, it must be the opposite of that used on the VPN "
+"peer."
+msgstr ""
+"Αν γίνεται χρήση κατεύθυνσης κλειδιού, πρέπει να είναι αντίθετη με αυτή του "
+"κόμβου του VPN."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbKeyDirection)
+#: openvpn.ui:262
+#, kde-format
+msgctxt "No \"Key Direction\""
+msgid "None"
+msgstr "Καμία"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbKeyDirection)
+#: openvpn.ui:267
+#, kde-format
+msgid "0"
+msgstr "0"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbKeyDirection)
+#: openvpn.ui:272
+#, kde-format
+msgid "1"
+msgstr "1"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel6)
+#: openvpn.ui:280
+#, kde-format
+msgid "Local IP Address:"
+msgstr "Τοπική διεύθυνση IP:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, pskLocalIp)
+#: openvpn.ui:293
+#, kde-format
+msgid "IP address of the remote VPN endpoint."
+msgstr "Διεύθυνση IP του απομακρυσμένου τελικού σημείου του VPN."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel7)
+#: openvpn.ui:303
+#, kde-format
+msgid "Remote IP Address:"
+msgstr "Απομακρυσμένη διεύθυνση IP:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, pskRemoteIp)
+#: openvpn.ui:316
+#, kde-format
+msgid "IP address of the local VPN endpoint."
+msgstr "Διεύθυνση IP του τοπικού τελικού σημείου του VPN."
+
+#. i18n: ectx: property (text), widget (QLabel, lblKeyDirection)
+#: openvpn.ui:350
+#, kde-format
+msgid ""
+"If key direction is used, it must be the opposite of that used on the VPN "
+"peer. For example, if the peer uses '1', this connection must use '0'. If "
+"you are unsure what value to use, contact your system administrator."
+msgstr ""
+"Αν χρησιμοποιείται κατεύθυνση κλειδιού, αυτό πρέπει να είναι το αντίθετο από "
+"αυτό που χρησιμοποιείται στον κόμβο του VPN. Π.χ., αν ο κόμβος χρησιμοποιεί "
+"'1', αυτή η σύνδεση πρέπει να χρησιμοποιεί '0'. Αν δεν είστε σίγουροι για "
+"την τιμή που χρησιμοποιείται, επικοινωνήστε με τον διαχειριστή."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel9)
+#. i18n: ectx: property (text), widget (QLabel, textLabel9_2)
+#: openvpn.ui:398 openvpn.ui:564
+#, kde-format
+msgctxt "like in Username for athentication"
+msgid "Username:"
+msgstr "Όνομα χρήστη:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, passUserName)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, x509PassUsername)
+#: openvpn.ui:414 openvpn.ui:577
+#, kde-format
+msgid "Username passed to OpenVPN when prompted for it."
+msgstr "Το όνομα χρήστη να περνά στο OpenVPN όταν ζητείται."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: openvpn.ui:424 openvpn.ui:587 openvpnauth.cpp:86 openvpnauth.cpp:110
+#: openvpnauth.cpp:117
+#, kde-format
+msgid "Password:"
+msgstr "Κωδικός πρόσβασης:"
+
+#. i18n: ectx: property (toolTip), widget (PasswordField, passPassword)
+#. i18n: ectx: property (toolTip), widget (PasswordField, x509PassPassword)
+#: openvpn.ui:439 openvpn.ui:599
+#, kde-format
+msgid "Password passed to OpenVPN when prompted for it."
+msgstr "Ο κωδικός χρήστη να περνά στο OpenVPN όταν ζητείται."
+
+#. i18n: ectx: property (text), widget (QPushButton, btnAdvanced)
+#: openvpn.ui:643
+#, kde-format
+msgid "Advanced…"
+msgstr "Για προχωρημένους…"
+
+#. i18n: ectx: attribute (title), widget (QWidget, generalTab)
+#: openvpnadvanced.ui:28
+#, kde-format
+msgid "General"
+msgstr "Γενικά"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkCustomPort)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbCustomPort)
+#: openvpnadvanced.ui:36 openvpnadvanced.ui:49
+#, kde-format
+msgid ""
+"TCP/UDP port number for peer. (Default value when there is no port for "
+"gateway)."
+msgstr ""
+"Αριθμός θύρας TCP/UDP του ομότιμου κόμβου. (Προεπιλογή όταν δεν έχει οριστεί "
+"θύρα στη δικτυακή πύλη.)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkCustomPort)
+#: openvpnadvanced.ui:39
+#, kde-format
+msgid "Use custom gateway port:"
+msgstr "Προσαρμοσμένη θύρα πύλης:"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, sbCustomPort)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, sbMtu)
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, sbCustomFragmentSize)
+#: openvpnadvanced.ui:52 openvpnadvanced.ui:263 openvpnadvanced.ui:299
+#, kde-format
+msgctxt "like in use Automatic configuration"
+msgid "Automatic"
+msgstr "Αυτόματη"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseCustomReneg)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbCustomReneg)
+#: openvpnadvanced.ui:72 openvpnadvanced.ui:85
+#, kde-format
+msgid "Renegotiate data channel key after the specified number of seconds."
+msgstr ""
+"Επαναδιαπραγμάτευση του κλειδιού καναλιού δεδομένων μετά από καθορισμένο "
+"αριθμό δευτερολέπτων."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseCustomReneg)
+#: openvpnadvanced.ui:75
+#, kde-format
+msgid "Use custom renegotiation interval:"
+msgstr "Χρήση προσαρμοσμένου διαστήματος αναδιαπραγμάτευσης:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseCompression)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbUseCompression)
+#: openvpnadvanced.ui:102 openvpnadvanced.ui:115
+#, fuzzy, kde-format
+#| msgid "Use LZO compression"
+msgid "Use compression."
+msgstr "Χρήση συμπίεσης LZO"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseCompression)
+#: openvpnadvanced.ui:105
+#, fuzzy, kde-format
+#| msgid "Use LZO compression"
+msgid "Use compression"
+msgstr "Χρήση συμπίεσης LZO"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMtuDisc)
+#: openvpnadvanced.ui:119 openvpnadvanced.ui:340
+#, kde-format
+msgid "No"
+msgstr "Όχι"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#: openvpnadvanced.ui:124
+#, kde-format
+msgid "LZO"
+msgstr "LZO"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#: openvpnadvanced.ui:129
+#, kde-format
+msgid "LZ4"
+msgstr "LZ4"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#: openvpnadvanced.ui:134
+#, kde-format
+msgid "LZ4 v2"
+msgstr "LZ4 v2"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#: openvpnadvanced.ui:139
+#, kde-format
+msgid "Adaptive"
+msgstr "Προσαρμοζόμενη"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbUseCompression)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, leVirtualDeviceName)
+#: openvpnadvanced.ui:144 openvpnadvanced.ui:236
+#, kde-format
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseAsymCompression)
+#: openvpnadvanced.ui:159
+#, fuzzy, kde-format
+#| msgid "Use fast LZO compression."
+msgid "Use asymetric compression"
+msgstr "Χρήση γρήγορης συμπίεσης LZO."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseTCP)
+#: openvpnadvanced.ui:168
+#, kde-format
+msgid "Use TCP for communicating with remote host."
+msgstr "Χρήση TCP για την επικοινωνία με τον απομακρυσμένο υπολογιστή."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseTCP)
+#: openvpnadvanced.ui:171
+#, kde-format
+msgid "Use a TCP connection"
+msgstr "Χρήση TCP σύνδεσης"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseVirtualDeviceType)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbDeviceType)
+#: openvpnadvanced.ui:180 openvpnadvanced.ui:193
+#, kde-format
+msgid "Explicitly set virtual device type (TUN/TAP)."
+msgstr "Σαφής καθορισμός τύπου εικονικής συσκευής (TUN/TAP)."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseVirtualDeviceType)
+#: openvpnadvanced.ui:183
+#, kde-format
+msgid "Set virtual device type:"
+msgstr "Καθορισμός τύπου εικονικής συσκευής:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbDeviceType)
+#: openvpnadvanced.ui:197
+#, kde-format
+msgid "TUN"
+msgstr "TUN"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbDeviceType)
+#: openvpnadvanced.ui:202
+#, kde-format
+msgid "TAP"
+msgstr "TAP"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseVirtualDeviceName)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, leVirtualDeviceName)
+#: openvpnadvanced.ui:214 openvpnadvanced.ui:233
+#, kde-format
+msgid ""
+"Use custom name for TUN/TAP virtual device (instead of default \"tun\" or "
+"\"tap\")."
+msgstr ""
+"Χρήση προσαρμοσμένου ονόματος εικονικής συσκευής TUN/TAP (αντί του "
+"προκαθορισμένου \"tun\" ή \"tap\")."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseVirtualDeviceName)
+#: openvpnadvanced.ui:217
+#, kde-format
+msgid "Set virtual device name:"
+msgstr "Καθορισμός ονόματος εικονικής συσκευής:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkMtu)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbMtu)
+#: openvpnadvanced.ui:247 openvpnadvanced.ui:260
+#, fuzzy, kde-format
+#| msgid ""
+#| "Take the TUN device MTU to be the specified value and derive the link MTU "
+#| "from it."
+msgid ""
+"Take the TUN device MTU to be specified value and derive the link MTU from "
+"it."
+msgstr ""
+"Το MTU της συσκευής TUN να έχει τη συγκεκριμένη τιμή και παραγωγή του "
+"συνδέσμου MTU από αυτό."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMtu)
+#: openvpnadvanced.ui:250
+#, kde-format
+msgid "Use custom tunnel Maximum Transmission Unit (MTU):"
+msgstr "Προσαρμοσμένη μέγιστη μονάδα μετάδοσης (MTU) σήραγγας:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkCustomFragmentSize)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbCustomFragmentSize)
+#: openvpnadvanced.ui:283 openvpnadvanced.ui:296
+#, kde-format
+msgid "Enable internal datagram fragmentation with this maximum size."
+msgstr ""
+"Ενεργοποίηση του κατακερματισμού εσωτερικού πακέτου δεδομένων με αυτό το "
+"μέγιστο μέγεθος."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkCustomFragmentSize)
+#: openvpnadvanced.ui:286
+#, fuzzy, kde-format
+#| msgid "Custom UDP fragment size:"
+msgid "Use custom UDP fragment size:"
+msgstr "Προσαρμοσμένο μέγεθος θραύσματος UDP:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkMssRestrict)
+#: openvpnadvanced.ui:314
+#, kde-format
+msgid "Restrict tunnel TCP maximum segment size."
+msgstr "Περιορισμός μέγιστου μεγέθους τμήματος TCP tunnel."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMssRestrict)
+#: openvpnadvanced.ui:317
+#, kde-format
+msgid "Restrict TCP maximum segment size (MSS)"
+msgstr "Περιορισμός μέγιστου μεγέθους τμήματος TCP (MSS)"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkMtuDisc)
+#: openvpnadvanced.ui:326
+#, kde-format
+msgid "Control Path MTU discovery behavior."
+msgstr "Έλεγχος της συμπεριφοράς ανίχνευσης MTU διαδρομής."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMtuDisc)
+#: openvpnadvanced.ui:329
+#, kde-format
+msgid "Specify Path MTU discovery:"
+msgstr "Ορισμός ανίχνευσης MTU διαδρομής:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMtuDisc)
+#: openvpnadvanced.ui:345
+#, kde-format
+msgid "Maybe"
+msgstr "Ίσως"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbMtuDisc)
+#: openvpnadvanced.ui:350
+#, kde-format
+msgid "Yes"
+msgstr "Ναι"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkRandRemHosts)
+#: openvpnadvanced.ui:361
+#, kde-format
+msgid ""
+"Randomize the order of gateways list (remote) as a kind of basic load-\n"
+"balancing measure."
+msgstr ""
+"Τυχαία σειρά ταξινόμησης των πυλών (απομακρυσμένων) σαν ένα είδος βασικής\n"
+"εξισορρόπησης φορτίου."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkRandRemHosts)
+#: openvpnadvanced.ui:364
+#, kde-format
+msgid "Randomize remote hosts"
+msgstr "Τυχαία σειρά απομακρυσμένων υπολογιστών"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkRandRemHostname)
+#: openvpnadvanced.ui:371
+#, kde-format
+msgid "Prefix remote DNS name with random string"
+msgstr "Προσθήκη τυχαίου προθέματος στο απομακρυσμένο όνομα DNS"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblConnectTimeout)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbConnectTimeout)
+#: openvpnadvanced.ui:380 openvpnadvanced.ui:396
+#, kde-format
+msgid "Time in seconds to wait for the initial connection before failing."
+msgstr ""
+"Χρόνος αναμονής για την αρχική σύνδεση, σε δευτερόλεπτα, πριν θεωρηθεί "
+"αποτυχημένη."
+
+#. i18n: ectx: property (text), widget (QLabel, lblConnectTimeout)
+#: openvpnadvanced.ui:383
+#, fuzzy, kde-format
+#| msgid "Connection type:"
+msgid "Connect timeout:"
+msgstr "Τύπος σύνδεσης:"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, sbConnectTimeout)
+#. i18n: ectx: property (text), item, widget (QComboBox, cboTLSMode)
+#: openvpnadvanced.ui:399 openvpnadvanced.ui:1075
+#, kde-format
+msgid "None"
+msgstr "Καμία"
+
+#. i18n: short for seconds
+#. i18n: ectx: property (suffix), widget (QSpinBox, sbConnectTimeout)
+#: openvpnadvanced.ui:402
+#, kde-format
+msgid "s"
+msgstr "δ."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkAllowPullFqdn)
+#: openvpnadvanced.ui:420
+#, kde-format
+msgid "Allow pulling of peer DNS names (FQDN) sent by the server."
+msgstr ""
+"Να επιτρέπεται η λήψη πλήρων ονομάτων DNS (FQDN) του ομότιμου κόμβου που "
+"στέλνει ο διακομιστής."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkAllowPullFqdn)
+#: openvpnadvanced.ui:423
+#, kde-format
+msgid "Allow pull of peer DNS names (FQDN)"
+msgstr "Να επιτρέπεται η λήψη πλήρων ονομάτων DNS (FQDN) του ομότιμου κόμβου"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkPushPeerInfo)
+#: openvpnadvanced.ui:430
+#, kde-format
+msgid "Push client information to the server for diagnostics."
+msgstr "Αποστολή πληροφοριών του πελάτη στον διακομιστή για διάγνωση."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkPushPeerInfo)
+#: openvpnadvanced.ui:433
+#, kde-format
+msgid "push peer info"
+msgstr "Αποστολή πληροφοριών ομότιμου κόμβου"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkIpv6TunLink)
+#: openvpnadvanced.ui:440
+#, kde-format
+msgid "Build a tun link capable of forwarding IPv6 traffic."
+msgstr "Δημιουργία ζεύξης TUN που μπορεί να προωθεί κίνηση IPv6."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkIpv6TunLink)
+#: openvpnadvanced.ui:443
+#, kde-format
+msgid "IPv6 tun link"
+msgstr "Ζεύξη IPv6 TUN"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkPingInterval)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbPingInterval)
+#: openvpnadvanced.ui:452 openvpnadvanced.ui:465
+#, kde-format
+msgid ""
+"Ping remote over the TCP/UDP control channel if no packets have been sent "
+"for at least n seconds."
+msgstr ""
+"Αποστολή ping στο απομακρυσμένο άκρο μέσω του καναλιού ελέγχου TCP/UDP, αν "
+"δεν έχουν σταλεί πακέτα για τουλάχιστον n δευτερόλεπτα."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkPingInterval)
+#: openvpnadvanced.ui:455
+#, kde-format
+msgid "Specify ping interval:"
+msgstr "Ορισμός διαστήματος ping:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkSpecifyExitRestartPing)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cbSpecifyExitRestartPing)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbSpecifyExitRestartPing)
+#: openvpnadvanced.ui:485 openvpnadvanced.ui:498 openvpnadvanced.ui:518
+#, kde-format
+msgid ""
+"Exit or restart after n seconds pass without reception of a ping or other "
+"packet from remote."
+msgstr ""
+"Έξοδος ή επανεκκίνηση αν περάσουν n δευτερόλεπτα χωρίς να ληφθεί ping ή άλλο "
+"πακέτο από το απομακρυσμένο άκρο."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkSpecifyExitRestartPing)
+#: openvpnadvanced.ui:488
+#, kde-format
+msgid "Specify exit or restart ping:"
+msgstr "Ορισμός ενέργειας εξόδου ή επανεκκίνησης για ping:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbSpecifyExitRestartPing)
+#: openvpnadvanced.ui:502
+#, kde-format
+msgid "ping-exit"
+msgstr "ping-exit"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbSpecifyExitRestartPing)
+#: openvpnadvanced.ui:507
+#, kde-format
+msgid "ping-restart"
+msgstr "ping-restart"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkAcceptAuthenticatedPackets)
+#: openvpnadvanced.ui:545
+#, kde-format
+msgid ""
+"Allow remote peer to change its IP address and/or port number such as due "
+"to\n"
+"DHCP (this is the default if --remote is not used). --float when specified "
+"with --remote\n"
+"allows an OpenVPN session to initially connect to a peer at a known "
+"address,\n"
+"however if packets arrive from a new address and pass all authentication "
+"tests, the\n"
+"new address will take control of the session. This is useful when you are "
+"connecting\n"
+"to a peer which holds a dynamic address such as a dial-in user or DHCP "
+"client.\n"
+"\n"
+"\n"
+"Essentially, --float tells OpenVPN to accept authenticated packets from any "
+"address,\n"
+"not only the address which was specified in the --remote option."
+msgstr ""
+"Επιτρέπει στον απομακρυσμένο κόμβο να αλλάξει διεύθυνση IP ή θύρα, για "
+"παράδειγμα λόγω\n"
+"DHCP (προεπιλογή όταν δεν χρησιμοποιείται --remote). Σε συνδυασμό με το --"
+"remote, το --float\n"
+"επιτρέπει στη συνεδρία OpenVPN να συνδεθεί αρχικά σε κόμβο γνωστής "
+"διεύθυνσης.\n"
+"Αν όμως φτάσουν πακέτα από νέα διεύθυνση και περάσουν όλους τους ελέγχους "
+"ταυτοποίησης,\n"
+"η νέα διεύθυνση αναλαμβάνει τη συνεδρία. Αυτό βοηθά κατά τη σύνδεση σε\n"
+"κόμβο με δυναμική διεύθυνση, όπως χρήστη μέσω κλήσης ή πελάτη DHCP.\n"
+"\n"
+"\n"
+"Το --float επιτρέπει στο OpenVPN να δέχεται πακέτα με ταυτοποίηση από κάθε "
+"διεύθυνση,\n"
+"πέρα από εκείνη που ορίστηκε με την επιλογή --remote."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkAcceptAuthenticatedPackets)
+#: openvpnadvanced.ui:548
+#, kde-format
+msgid "Accept authenticated packets from any address (Float)"
+msgstr "Αποδοχή πακέτων με ταυτοποίηση από οποιαδήποτε διεύθυνση (Float)"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkMaxRoutes)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbMaxRoutes)
+#: openvpnadvanced.ui:557 openvpnadvanced.ui:570
+#, kde-format
+msgid "Specify the maximum number of routes the server is allowed to specify."
+msgstr ""
+"Ορισμός του μέγιστου αριθμού διαδρομών που μπορεί να δηλώσει ο διακομιστής."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkMaxRoutes)
+#: openvpnadvanced.ui:560
+#, kde-format
+msgid "Specify max routes:"
+msgstr "Ορισμός μέγιστου αριθμού διαδρομών:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, securityTab)
+#: openvpnadvanced.ui:599
+#, kde-format
+msgid "Security"
+msgstr "Ασφάλεια"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_3)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cboCipher)
+#: openvpnadvanced.ui:608 openvpnadvanced.ui:634
+#, kde-format
+msgid ""
+"Encrypt packets with cipher algorithm. The default is BF-CBC (Blowfish in "
+"Cipher\n"
+"Block Chaining mode)."
+msgstr ""
+"Κρυπτογράφηση πακέτων με αλγόριθμο κρυπτογράφησης. Ο προκαθορισμένος είναι ο "
+"BF-CBC (Blowfish σε λειτουργία Cipher\n"
+"Block Chaining)."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: openvpnadvanced.ui:611
+#, kde-format
+msgid "Cipher:"
+msgstr "Κρυπτογράφηση:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboCipher)
+#. i18n: ectx: property (text), item, widget (QComboBox, cboDataCiphers)
+#. i18n: ectx: property (text), item, widget (QComboBox, cboDataCiphersFallback)
+#: openvpnadvanced.ui:638 openvpnadvanced.ui:670 openvpnadvanced.ui:702
+#, kde-format
+msgid "Obtaining available ciphers…"
+msgstr "Ανάκτηση διαθέσιμων αλγορίθμων κρυπτογράφησης…"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, labelDataCiphers)
+#: openvpnadvanced.ui:650
+#, kde-format
+msgid "Data channel cipher list to negotiate (OpenVPN 2.5+)."
+msgstr ""
+"Λίστα αλγορίθμων κρυπτογράφησης για διαπραγμάτευση στο κανάλι δεδομένων "
+"(OpenVPN 2.5+)."
+
+#. i18n: ectx: property (text), widget (QLabel, labelDataCiphers)
+#: openvpnadvanced.ui:653
+#, fuzzy, kde-format
+#| msgid "Cipher:"
+msgid "Data Ciphers:"
+msgstr "Κρυπτογράφηση:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, labelDataCiphersFallback)
+#: openvpnadvanced.ui:682
+#, kde-format
+msgid "Fallback data cipher if negotiation fails (OpenVPN 2.5+)."
+msgstr ""
+"Εφεδρικός αλγόριθμος κρυπτογράφησης δεδομένων αν αποτύχει η διαπραγμάτευση "
+"(OpenVPN 2.5+)."
+
+#. i18n: ectx: property (text), widget (QLabel, labelDataCiphersFallback)
+#: openvpnadvanced.ui:685
+#, kde-format
+msgid "Data Ciphers Fallback:"
+msgstr "Εφεδρικός αλγόριθμος κρυπτογράφησης δεδομένων:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkDisableCipherNegotiation)
+#: openvpnadvanced.ui:712
+#, kde-format
+msgid "Disable OpenVPN NCP (cipher negotiation). Requires OpenVPN 2.4+."
+msgstr ""
+"Απενεργοποίηση του NCP (διαπραγμάτευση αλγορίθμου κρυπτογράφησης). Απαιτεί "
+"OpenVPN 2.4+."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkDisableCipherNegotiation)
+#: openvpnadvanced.ui:715
+#, kde-format
+msgid "Disable cipher negotiation"
+msgstr "Απενεργοποίηση διαπραγμάτευσης αλγορίθμου κρυπτογράφησης"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseCustomCipherKey)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbCustomCipherKey)
+#: openvpnadvanced.ui:724 openvpnadvanced.ui:740
+#, kde-format
+msgid ""
+"Set cipher key size to a custom value. If unspecified, it defaults to cipher-"
+"specific size."
+msgstr ""
+"Καθορισμός προσαρμοσμένης τιμής για το μέγεθος του κλειδιού κρυπτογράφησης. "
+"Αν δεν καθοριστεί, χρησιμοποιείται η προκαθορισμένη τιμή μεγέθους."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseCustomCipherKey)
+#: openvpnadvanced.ui:730
+#, kde-format
+msgid "Use custom size of cipher key:"
+msgstr "Χρήση προσαρμοσμένου μεγέθους κλειδιού κρυπτογράφησης:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_4)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:760 openvpnadvanced.ui:782
+#, kde-format
+msgid ""
+"Authenticate packets with HMAC using message digest algorithm. The default "
+"is SHA1."
+msgstr " "
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: openvpnadvanced.ui:763
+#, kde-format
+msgid "HMAC Authentication:"
+msgstr "Ταυτοποίηση ΗMAC:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:786
+#, kde-format
+msgctxt "like in use Default configuration"
+msgid "Default"
+msgstr "Προκαθορισμένη"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#. i18n: ectx: property (text), item, widget (QComboBox, cboDirection)
+#: openvpnadvanced.ui:791 openvpnadvanced.ui:1172
+#, kde-format
+msgctxt "like in None setting selected"
+msgid "None"
+msgstr "Καμία"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:796
+#, kde-format
+msgid "MD-4"
+msgstr "MD-4"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:801
+#, kde-format
+msgid "MD-5"
+msgstr "MD-5"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:806
+#, kde-format
+msgid "SHA-1"
+msgstr "SHA-1"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:811
+#, kde-format
+msgid "SHA-224"
+msgstr "SHA-224"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:816
+#, kde-format
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:821
+#, kde-format
+msgid "SHA-384"
+msgstr "SHA-384"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:826
+#, kde-format
+msgid "SHA-512"
+msgstr "SHA-512"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboHmac)
+#: openvpnadvanced.ui:831
+#, kde-format
+msgid "RIPEMD-160"
+msgstr "RIPEMD-160"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tlsTab)
+#: openvpnadvanced.ui:855
+#, kde-format
+msgid "TLS Settings"
+msgstr "Ρυθμίσεις TLS"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblCertCheck)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:869 openvpnadvanced.ui:885
+#, kde-format
+msgid ""
+"Verify server certificate identification.\n"
+"\n"
+"When enabled, connection will only succeed if the server certificate "
+"matches\n"
+"some expected properties.\n"
+"Matching can either apply to the whole certificate subject (all the "
+"fields),\n"
+"or just the Common Name (CN field).\n"
+msgstr ""
+"Επαλήθευση της ταυτότητας του πιστοποιητικού διακομιστή.\n"
+"\n"
+"Όταν ενεργοποιηθεί, η σύνδεση επιτυγχάνει μόνο αν το πιστοποιητικό του "
+"διακομιστή\n"
+"έχει τις αναμενόμενες ιδιότητες.\n"
+"Ο έλεγχος μπορεί να αφορά όλο το θέμα του πιστοποιητικού (όλα τα πεδία)\n"
+"ή μόνο το κοινό όνομα (πεδίο CN).\n"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCertCheck)
+#: openvpnadvanced.ui:872
+#, fuzzy, kde-format
+#| msgid "User Certificate:"
+msgid "Server Certificate Check:"
+msgstr "Πιστοποιητικό χρήστη:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:889
+#, kde-format
+msgid "Don't verify certificate identification"
+msgstr "Χωρίς επαλήθευση της ταυτότητας του πιστοποιητικού"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:894
+#, kde-format
+msgid "Verify whole subject exactly"
+msgstr "Ακριβής επαλήθευση πλήρους θέματος"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:899
+#, kde-format
+msgid "Verify name exactly"
+msgstr "Ακριβής επαλήθευση ονόματος"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:904
+#, kde-format
+msgid "Verify name by prefix"
+msgstr "Επαλήθευση προθέματος ονόματος"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbCertCheck)
+#: openvpnadvanced.ui:909
+#, kde-format
+msgid "Verify subject partially (legacy mode, strongly discouraged)"
+msgstr "Μερική επαλήθευση θέματος (παλαιά λειτουργία, δεν συνιστάται)"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lbSubjectMatch)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, subjectMatch)
+#: openvpnadvanced.ui:924 openvpnadvanced.ui:940
+#, kde-format
+msgid ""
+"Subject or Common Name to verify server certificate information against."
+msgstr ""
+"Το θέμα ή το κοινό όνομα που θα χρησιμοποιηθεί για την επαλήθευση των "
+"στοιχείων του πιστοποιητικού του διακομιστή."
+
+#. i18n: ectx: property (text), widget (QLabel, lbSubjectMatch)
+#: openvpnadvanced.ui:927
+#, kde-format
+msgid "Subject Match:"
+msgstr "Ταίριασμα θέματος:"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, subjectMatch)
+#: openvpnadvanced.ui:943
+#, kde-format
+msgid ""
+"Connect only to servers whose certificate matches the given subject. "
+"Example: /CN=myvpn.company.com"
+msgstr ""
+"Να γίνεται σύνδεση μόνο σε εξυπηρετητές το πιστοποιητικό των οποίων "
+"ταιριάζει με το δοσμένο θέμα. Παράδειγμα: /CN=myvpn.company.com"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkRemoteCertTls)
+#. i18n: ectx: property (toolTip), widget (QLabel, labelRemoteCertTls)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbRemoteCertTls)
+#: openvpnadvanced.ui:956 openvpnadvanced.ui:972 openvpnadvanced.ui:986
+#, kde-format
+msgid ""
+"Require that peer certificate was signed with an explicit key usage and "
+"extended\n"
+"key usage based on RFC3280 TLS rules."
+msgstr ""
+"Απαίτηση το πιστοποιητικό κόμβου να έχει υπογραφεί με σαφή χρήση κλειδιού "
+"και εκτεταμένη\n"
+"χρήση κλειδιού βασισμένη σε κανόνες RFC3280 TLS."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkRemoteCertTls)
+#: openvpnadvanced.ui:959
+#, kde-format
+msgid "Verify peer (server) certificate usage signature"
+msgstr ""
+"Επαλήθευση υπογραφής χρήσης του πιστοποιητικού του κόμβου (εξυπηρετητή)"
+
+#. i18n: ectx: property (text), widget (QLabel, labelRemoteCertTls)
+#: openvpnadvanced.ui:975
+#, kde-format
+msgid "Remote peer certificate TLS type:"
+msgstr "Τύπος TLS πιστοποιητικού απομακρυσμένου κόμβου:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbRemoteCertTls)
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbNsCertType)
+#: openvpnadvanced.ui:990 openvpnadvanced.ui:1037
+#, kde-format
+msgid "Server"
+msgstr "Εξυπηρετητής"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbRemoteCertTls)
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbNsCertType)
+#: openvpnadvanced.ui:995 openvpnadvanced.ui:1042
+#, kde-format
+msgid "Client"
+msgstr "Πελάτης"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkNsCertType)
+#. i18n: ectx: property (toolTip), widget (QLabel, lblNsCertType)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbNsCertType)
+#: openvpnadvanced.ui:1005 openvpnadvanced.ui:1020 openvpnadvanced.ui:1033
+#, fuzzy, kde-format
+#| msgid ""
+#| "Require that peer certificate was signed with an explicit key usage and "
+#| "extended\n"
+#| "key usage based on RFC3280 TLS rules."
+msgid ""
+"Require that peer certificate was signed with an explicit nsCertType "
+"designation."
+msgstr ""
+"Απαίτηση το πιστοποιητικό κόμβου να έχει υπογραφεί με σαφή χρήση κλειδιού "
+"και εκτεταμένη\n"
+"χρήση κλειδιού βασισμένη σε κανόνες RFC3280 TLS."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkNsCertType)
+#: openvpnadvanced.ui:1008
+#, fuzzy, kde-format
+#| msgid "Verify peer (server) certificate usage signature"
+msgid "Verify peer (server) certificate nsCertType designation"
+msgstr ""
+"Επαλήθευση υπογραφής χρήσης του πιστοποιητικού του κόμβου (εξυπηρετητή)"
+
+#. i18n: ectx: property (text), widget (QLabel, lblNsCertType)
+#: openvpnadvanced.ui:1023
+#, fuzzy, kde-format
+#| msgid "Remote peer certificate TLS type:"
+msgid "Remote peer certificate nsCert designation:"
+msgstr "Τύπος TLS πιστοποιητικού απομακρυσμένου κόμβου:"
+
+#. i18n: ectx: property (toolTip), widget (QGroupBox, useExtraTlsAuth)
+#: openvpnadvanced.ui:1052
+#, kde-format
+msgid "Add an additional layer of HMAC authentication."
+msgstr "Προσθήκη επιπλέον επιπέδου για ταυτοποίηση HMAC."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: openvpnadvanced.ui:1067
+#, kde-format
+msgid "Mode:"
+msgstr "Λειτουργία:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboTLSMode)
+#: openvpnadvanced.ui:1080
+#, kde-format
+msgid "TLS-Auth"
+msgstr "TLS-Auth"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboTLSMode)
+#: openvpnadvanced.ui:1085
+#, kde-format
+msgid "TLS-Crypt"
+msgstr "TLS-Crypt"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboTLSMode)
+#: openvpnadvanced.ui:1090
+#, kde-format
+msgid "TLS-Crypt v2"
+msgstr "TLS-Crypt v2"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, textLabel4_3)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kurlTlsAuthKey)
+#: openvpnadvanced.ui:1099 openvpnadvanced.ui:1119
+#, kde-format
+msgid ""
+"Add an additional layer of HMAC authentication on top of the TLS control "
+"channel\n"
+"to protect against DoS attacks."
+msgstr ""
+"Προσθήκη επιπλέον επιπέδου ταυτοποίησης HMAC στο κανάλι έλεγχου TLS\n"
+"για προστασία από επιθέσεις DoS."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4_3)
+#: openvpnadvanced.ui:1102
+#, kde-format
+msgid "Key File:"
+msgstr "Αρχείο κλειδιού:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_extraCerts)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kurlExtraCerts)
+#: openvpnadvanced.ui:1126 openvpnadvanced.ui:1139
+#, kde-format
+msgid ""
+"Additional local certificate file to help verify the peer certificate chain."
+msgstr ""
+"Πρόσθετο τοπικό αρχείο πιστοποιητικού που βοηθά στην επαλήθευση της αλυσίδας "
+"πιστοποιητικών του ομότιμου κόμβου."
+
+#. i18n: ectx: property (text), widget (QLabel, label_extraCerts)
+#: openvpnadvanced.ui:1129
+#, fuzzy, kde-format
+#| msgid "Copy certificates"
+msgid "Extra certificates file:"
+msgstr "Αντιγραφή πιστοποιητικών"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, textLabel1)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cboDirection)
+#: openvpnadvanced.ui:1149 openvpnadvanced.ui:1168
+#, kde-format
+msgid "Direction parameter for static key mode."
+msgstr ""
+"Παράμετρος κατεύθυνσης για λειτουργία κρυπτογράφησης στατικού κλειδιού."
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboDirection)
+#: openvpnadvanced.ui:1177
+#, kde-format
+msgid "Server (0)"
+msgstr "Εξυπηρετητής (0)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cboDirection)
+#: openvpnadvanced.ui:1182
+#, kde-format
+msgid "Client (1)"
+msgstr "Πελάτης (1)"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblTlsVersionMin)
+#: openvpnadvanced.ui:1190
+#, kde-format
+msgid "Minimum TLS version (e.g. 1.2). Optional."
+msgstr "Ελάχιστη έκδοση TLS (π.χ. 1.2). Προαιρετικό."
+
+#. i18n: ectx: property (text), widget (QLabel, lblTlsVersionMin)
+#: openvpnadvanced.ui:1193
+#, kde-format
+msgid "TLS version minimum:"
+msgstr "Ελάχιστη έκδοση TLS:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, leTlsVersionMin)
+#: openvpnadvanced.ui:1205
+#, kde-format
+msgid "Minimum TLS version (e.g. 1.2). Leave empty for default."
+msgstr "Ελάχιστη έκδοση TLS (π.χ. 1.2). Αφήστε κενό για την προεπιλογή."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkTlsVersionMinOrHighest)
+#: openvpnadvanced.ui:1215
+#, kde-format
+msgid "Allow negotiating higher TLS version than the minimum."
+msgstr "Να επιτρέπεται η διαπραγμάτευση έκδοσης TLS νεότερης από την ελάχιστη."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkTlsVersionMinOrHighest)
+#: openvpnadvanced.ui:1218
+#, kde-format
+msgid "or highest"
+msgstr "ή η υψηλότερη"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblTlsVersionMax)
+#: openvpnadvanced.ui:1227
+#, kde-format
+msgid "Maximum TLS version (e.g. 1.3). Optional."
+msgstr "Μέγιστη έκδοση TLS (π.χ. 1.3). Προαιρετικό."
+
+#. i18n: ectx: property (text), widget (QLabel, lblTlsVersionMax)
+#: openvpnadvanced.ui:1230
+#, kde-format
+msgid "TLS version maximum:"
+msgstr "Μέγιστη έκδοση TLS:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, leTlsVersionMax)
+#: openvpnadvanced.ui:1240
+#, kde-format
+msgid "Maximum TLS version (e.g. 1.3). Leave empty for default."
+msgstr "Μέγιστη έκδοση TLS (π.χ. 1.3). Αφήστε κενό για την προεπιλογή."
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblCrlVerifyFile)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kurlCrlVerifyFile)
+#: openvpnadvanced.ui:1268 openvpnadvanced.ui:1281
+#, kde-format
+msgid ""
+"Path to a local Certificate Revocation List (CRL) file to verify peer "
+"certificates."
+msgstr ""
+"Διαδρομή σε τοπικό αρχείο λίστας ανάκλησης πιστοποιητικών (CRL) για "
+"επαλήθευση των πιστοποιητικών του ομότιμου κόμβου."
+
+#. i18n: ectx: property (text), widget (QLabel, lblCrlVerifyFile)
+#: openvpnadvanced.ui:1271
+#, kde-format
+msgid "CRL verify file:"
+msgstr "Αρχείο CRL για επαλήθευση:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, lblCrlVerifyDir)
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kurlCrlVerifyDir)
+#: openvpnadvanced.ui:1295 openvpnadvanced.ui:1308
+#, kde-format
+msgid ""
+"Path to a local directory containing Certificate Revocation List (CRL) files."
+msgstr ""
+"Διαδρομή στον τοπικό κατάλογο που περιέχει αρχεία λίστας ανάκλησης "
+"πιστοποιητικών (CRL)."
+
+#. i18n: ectx: property (text), widget (QLabel, lblCrlVerifyDir)
+#: openvpnadvanced.ui:1298
+#, kde-format
+msgid "CRL verify directory:"
+msgstr "Κατάλογος CRL για επαλήθευση:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, proxyTab)
+#: openvpnadvanced.ui:1321
+#, kde-format
+msgid "Proxies"
+msgstr "Διαμεσολαβητές"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_11)
+#. i18n: ectx: property (toolTip), widget (QComboBox, cmbProxyType)
+#: openvpnadvanced.ui:1333 openvpnadvanced.ui:1358
+#, kde-format
+msgid "Proxy type: HTTP or SOCKS"
+msgstr "Τύπος διαμεσολαβητή: HTTP ή SOCKS"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: openvpnadvanced.ui:1336
+#, kde-format
+msgid "Proxy Type:"
+msgstr "Τύπος διαμεσολαβητή:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbProxyType)
+#: openvpnadvanced.ui:1362
+#, kde-format
+msgid "Not Required"
+msgstr "Δεν απαιτείται"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbProxyType)
+#: openvpnadvanced.ui:1367
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cmbProxyType)
+#: openvpnadvanced.ui:1372
+#, kde-format
+msgid "SOCKS"
+msgstr "SOCKS"
+
+#. i18n: ectx: property (text), widget (QLabel, lbProxyType)
+#: openvpnadvanced.ui:1391
+#, kde-format
+msgid ""
+"Select this option if your organization requires the use of a proxy server "
+"to access the Internet."
+msgstr ""
+"Επιλέξτε αυτή την επιλογή αν ο οργανισμός σας απαιτεί τη χρήση διαμεσολαβητή "
+"για την πρόσβαση στο διαδίκτυο."
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_12)
+#. i18n: ectx: property (toolTip), widget (QLineEdit, proxyServerAddress)
+#: openvpnadvanced.ui:1401 openvpnadvanced.ui:1414
+#, kde-format
+msgid "Connect to remote host through a proxy with this address."
+msgstr ""
+"Σύνδεση με απομακρυσμένο υπολογιστή μέσω διαμεσολαβητή σε αυτήν τη διεύθυνση."
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: openvpnadvanced.ui:1404
+#, kde-format
+msgid "Server Address:"
+msgstr "Διεύθυνση εξυπηρετητή:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_13)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, sbProxyPort)
+#: openvpnadvanced.ui:1424 openvpnadvanced.ui:1443
+#, kde-format
+msgid "Connect to remote host through a proxy with this port."
+msgstr ""
+"Σύνδεση με απομακρυσμένο υπολογιστή μέσω διαμεσολαβητή σε αυτήν τη θύρα."
+
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: openvpnadvanced.ui:1427
+#, kde-format
+msgid "Port:"
+msgstr "Θύρα:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_14)
+#. i18n: ectx: property (toolTip), widget (PasswordField, proxyUsername)
+#: openvpnadvanced.ui:1453 openvpnadvanced.ui:1466
+#, kde-format
+msgid "HTTP/SOCKS proxy username passed to OpenVPN when prompted for it."
+msgstr ""
+"Πέρασμα ονόματος χρήστη για διαμεσολαβητή HTTP/SOCKS στο OpenVPN όταν "
+"ζητείται."
+
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: openvpnadvanced.ui:1456
+#, kde-format
+msgid "Proxy Username:"
+msgstr "Όνομα χρήστη διαμεσολαβητή:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_15)
+#. i18n: ectx: property (toolTip), widget (PasswordField, proxyPassword)
+#: openvpnadvanced.ui:1476 openvpnadvanced.ui:1491
+#, kde-format
+msgid "HTTP/SOCKS proxy password passed to OpenVPN when prompted for it."
+msgstr "Πέρασμα κωδικού διαμεσολαβητή HTTP/SOCKS στο OpenVPN όταν ζητείται."
+
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: openvpnadvanced.ui:1479 openvpnauth.cpp:84 openvpnauth.cpp:121
+#, kde-format
+msgid "Proxy Password:"
+msgstr "Κωδικός πρόσβασης διαμεσολαβητή:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkProxyRetry)
+#: openvpnadvanced.ui:1503
+#, kde-format
+msgid "Retry indefinitely on proxy errors. It simulates a SIGUSR1 reset."
+msgstr ""
+"Επανάληψη προσπαθειών στο διηνεκές όταν εμφανιστούν σφάλματα διακομιστή. "
+"Προσομοιώνει μια επαναφορά SIGUSR1."
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkProxyRetry)
+#: openvpnadvanced.ui:1506
+#, kde-format
+msgid "Retry indefinitely when errors occur"
+msgstr "Επανάληψη προσπαθειών στο διηνεκές όταν εμφανιστούν σφάλματα"
+
+#: openvpnadvancedwidget.cpp:83
+#, kde-format
+msgctxt "@title: window advanced openvpn properties"
+msgid "Advanced OpenVPN properties"
+msgstr "Ρυθμίσεις OpenVPN για προχωρημένους"
+
+#: openvpnadvancedwidget.cpp:163 openvpnadvancedwidget.cpp:165
+#: openvpnadvancedwidget.cpp:167 openvpnadvancedwidget.cpp:208
+#, kde-format
+msgctxt "@item:inlistbox Item added when OpenVPN cipher lookup failed"
+msgid "OpenVPN cipher lookup failed"
+msgstr "Η εξέταση κρυπτογράφησης του OpenVPN απέτυχε"
+
+#: openvpnadvancedwidget.cpp:176 openvpnadvancedwidget.cpp:177
+#: openvpnadvancedwidget.cpp:178
+#, kde-format
+msgctxt "@item::inlist Default openvpn cipher item"
+msgid "Default"
+msgstr "Προκαθορισμένο"
+
+#: openvpnadvancedwidget.cpp:202
+#, kde-format
+msgctxt "@item:inlistbox Item added when OpenVPN cipher lookup failed"
+msgid "No OpenVPN ciphers found"
+msgstr "Δεν βρέθηκαν OpenVPN κρυπτογραφήσεις"
+
+#: openvpnauth.cpp:82 openvpnauth.cpp:114
+#, kde-format
+msgid "Key Password:"
+msgstr "Κωδικός πρόσβασης κλειδιού:"
+
+#: openvpnauth.cpp:95
+#, fuzzy, kde-format
+#| msgid "TAP"
+msgid "OTP"
+msgstr "TAP"
+
+#: openvpnauth.cpp:95
+#, fuzzy, kde-format
+#| msgid "HMAC Authentication:"
+msgid "authenticator"
+msgstr "Ταυτοποίηση ΗMAC:"
+
+#: openvpnauth.cpp:95
+#, kde-format
+msgid "code"
+msgstr "κωδικός"
+
+#: openvpnauth.cpp:95
+#, kde-format
+msgid "token"
+msgstr "διακριτικό"
+
+#: openvpnauth.cpp:95
+#, fuzzy, kde-format
+#| msgid "Key password:"
+msgid "one-time password"
+msgstr "Κωδικός πρόσβασης κλειδιού:"
+
+#~ msgid "Error saving file %1: %2"
+#~ msgstr "Σφάλμα κατά την αποθήκευση του αρχείου %1: %2"
+
+#~ msgid "Error copying certificate to %1: %2"
+#~ msgstr "Σφάλμα κατά την αντιγραφή του πιστοποιητικού %1: %2"
+
+#~ msgid "*.pem *.crt *.key *.cer *.p12"
+#~ msgstr "*.pem *.crt *.key *.cer *.p12"
+
+#~ msgid "*.key"
+#~ msgstr "*.key"
+
+#~ msgid "*.pem *.crt *.key *.cer"
+#~ msgstr "*.pem *.crt *.key *.cer"
+
+#~ msgid "Could not open file"
+#~ msgstr "Αδυναμία ανοίγματος αρχείου"
+
+#~ msgid "Do you want to copy your certificates to %1?"
+#~ msgstr "Επιθυμείτε την αντιγραφή των πιστοποιητικών σας στο %1;"
+
+#~ msgid "Unknown option: %1"
+#~ msgstr "Άγνωστη επιλογή: %1"
+
+#~ msgid "Invalid number of arguments (expected 1) in option: %1"
+#~ msgstr "Μη έγκυρο πλήθος ορισμάτων (αναμένεται 1) στην επιλογή: %1"
+
+#~ msgid "Invalid size (should be between 0 and 0xFFFF) in option: %1"
+#~ msgstr ""
+#~ "Μη έγκυρο μέγεθος (πρέπει να είναι μεταξύ 0 και 0xFFFF) στην επιλογή: %1"
+
+#~ msgid "Invalid proxy option: %1"
+#~ msgstr "Μη έγκυρη επιλογή διαμεσολαβητή: %1"
+
+#~ msgid "Invalid port (should be between 1 and 65535) in option: %1"
+#~ msgstr ""
+#~ "Μη έγκυρη θύρα (πρέπει να είναι μεταξύ 1 και 65535) στην επιλογή: %1"
+
+#~ msgid "Invalid number of arguments (expected 2) in option: %1"
+#~ msgstr "Μη έγκυρο πλήθος ορισμάτων (αναμένονται 2) στην επιλογή: %1"
+
+#~ msgid "Invalid argument in option: %1"
+#~ msgstr "Μη έγκυρο όρισμα στην επιλογή: %1"
+
+#~ msgid "File %1 is not a valid OpenVPN's client configuration file"
+#~ msgstr "Το αρχείο %1 δεν είναι έγκυρο αρχείο διαμόρφωσης για πελάτη OpenVPN"
+
+#~ msgid "File %1 is not a valid OpenVPN configuration (no remote)."
+#~ msgstr ""
+#~ "Το αρχείο %1 δεν αποτελεί έγκυρη διαμόρφωση OpenVPN (χωρίς απομακρυσμένο "
+#~ "έλεγχο)."
+
+#~ msgid "Could not open file for writing"
+#~ msgstr "Αδυναμία ανοίγματος αρχείου για εγγραφή"
+
+#~ msgid "Invalid size (should be between 0 and 604800) in option: %1"
+#~ msgstr ""
+#~ "Μη έγκυρο μέγεθος (πρέπει να είναι μεταξύ 0 και 604800) στην επιλογή: %1"
+
+#~ msgid "Use additional TLS authentication"
+#~ msgstr "Χρήση πρόσθετης TLS ταυτοποίησης"
+
+#~ msgid "TCP/UDP port number for local-peer."
+#~ msgstr "Αριθμός θύρας TCP/UDP του τοπικού κόμβου."
+
+#~ msgid "Custom tunnel MTU:"
+#~ msgstr "Προσαρμοσμένη διοχέτευση MTU:"
+
+#~ msgid ""
+#~ "Accept connections only from a host with X509 name or common name equal "
+#~ "to\n"
+#~ "the specified one."
+#~ msgstr ""
+#~ "Αποδοχή συνδέσεων μόνο από υπολογιστές με όνομα X509 ή κοινό όνομα ίδιο "
+#~ "με αυτό\n"
+#~ "που έχει καθοριστεί."
+
+#~ msgid ""
+#~ "Connect only to servers whose certificate matches the given subject.\n"
+#~ "Example: /CN=myvpn.company.com"
+#~ msgstr ""
+#~ "Να γίνεται σύνδεση μόνο σε εξυπηρετητές το πιστοποιητικό των οποίων "
+#~ "ταιριάζει με το δοσμένο θέμα.\n"
+#~ "Παράδειγμα: /CN=myvpn.company.com"
+
+#~ msgid "Store"
+#~ msgstr "Αποθήκευση"
+
+#~ msgid "Always Ask"
+#~ msgstr "Ερώτηση πάντα"
+
+#~ msgid "X.509 Certificates"
+#~ msgstr "Πιστοποιητικά X.509"
+
+#~ msgid "X.509 With Password"
+#~ msgstr "X.509 με κωδικό πρόσβασης"
+
+#~ msgid "CA file:"
+#~ msgstr "Αρχείο CA:"
+
+#~ msgid "Key:"
+#~ msgstr "Κλειδί:"
+
+#~ msgid "Use TAP device"
+#~ msgstr "Χρήση συσκευής TAP"
+
+#~ msgid "Show Passwords"
+#~ msgstr "Εμφάνιση κωδικών πρόσβασης"
+
+#~ msgid "Show Password"
+#~ msgstr "Εμφάνιση κωδικού πρόσβασης"
+
+#~ msgid "Show passwords"
+#~ msgstr "Εμφάνιση κωδικών πρόσβασης"
+
+#~ msgid "&Key:"
+#~ msgstr "&Κλειδί:"
+
+#~ msgid "OpenVPNAuthentication"
+#~ msgstr "OpenVPNAuthentication"

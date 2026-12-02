@@ -1,0 +1,805 @@
+# Translation of plasmanetworkmanagement-kded.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmanetworkmanagement-kded\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-11 00:47+0000\n"
+"PO-Revision-Date: 2026-10-07 14:30+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: bluetoothmonitor.cpp:67
+#, kde-format
+msgid "Only 'dun' and 'nap' services are supported."
+msgstr "Podržani su samo DUN i NAP servisi."
+
+#: connectivitymonitor.cpp:61
+#, kde-format
+msgid "Network authentication"
+msgstr "Mrežna autentifikacija"
+
+#: connectivitymonitor.cpp:70
+#, kde-format
+msgid "You need to log into this network"
+msgstr "Morate da se prijavite na ovu mrežu"
+
+#: connectivitymonitor.cpp:72
+#, kde-format
+msgid "Log in"
+msgstr "Prijavi me"
+
+#: connectivitymonitor.cpp:97
+#, kde-format
+msgid "Limited Connectivity"
+msgstr "Ograničena povezivost"
+
+#: connectivitymonitor.cpp:98
+#, kde-format
+msgid ""
+"This device appears to be connected to a network but is unable to reach the "
+"Internet."
+msgstr ""
+"Izgleda da je ovaj uređaj povezan na mrežu, ali ne može da pristupi "
+"Internetu."
+
+#: modemmonitor.cpp:182
+#, kde-format
+msgctxt "Text in GSM PIN/PUK unlock error dialog"
+msgid "Error unlocking modem: %1"
+msgstr "Greška pri otključavanju modema: %1"
+
+#: modemmonitor.cpp:183
+#, kde-format
+msgctxt "Title for GSM PIN/PUK unlock error dialog"
+msgid "PIN/PUK unlock error"
+msgstr "Greška pri otključavanju PIN‑om/PUK‑om"
+
+#: notification.cpp:98
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ConfigFailedReason"
+msgid "The device could not be configured"
+msgstr "Uređaj ne može da se podesi."
+
+#: notification.cpp:101
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ConfigUnavailableReason"
+msgid "IP configuration was unavailable"
+msgstr "IP postava nije dostupna."
+
+#: notification.cpp:104
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ConfigExpiredReason"
+msgid "IP configuration expired"
+msgstr "IP postavi je prošao rok."
+
+#: notification.cpp:107
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to NoSecretsReason"
+msgid "No secrets were provided"
+msgstr "Nije zadata nijedna tajna."
+
+#: notification.cpp:110
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantDisconnectReason"
+msgid "Authorization supplicant disconnected"
+msgstr "Prekinuta veza sa pružaocem ovlašćivanja."
+
+#: notification.cpp:114
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantConfigFailedReason"
+msgid "Authorization supplicant's configuration failed"
+msgstr "Podešavanje pružaoca ovlašćivanja nije uspelo."
+
+#: notification.cpp:117
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantFailedReason"
+msgid "Authorization supplicant failed"
+msgstr "Pružalac ovlašćivanja nije uspeo."
+
+# rewrite-msgid: /timed out/timeout/
+#: notification.cpp:120
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AuthSupplicantTimeoutReason"
+msgid "Authorization supplicant timed out"
+msgstr "Isteklo je vreme pružaocu ovlašćivanja."
+
+#: notification.cpp:123
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppStartFailedReason"
+msgid "PPP failed to start"
+msgstr "Pokretanje PPP‑a nije uspelo."
+
+#: notification.cpp:126
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppDisconnectReason"
+msgid "PPP disconnected"
+msgstr "Prekinuta veza sa PPP‑om."
+
+#: notification.cpp:129
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to PppFailedReason"
+msgid "PPP failed"
+msgstr "PPP nije uspeo."
+
+#: notification.cpp:132
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpStartFailedReason"
+msgid "DHCP failed to start"
+msgstr "Pokretanje DHCP‑a nije uspelo."
+
+#: notification.cpp:135
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpErrorReason"
+msgid "A DHCP error occurred"
+msgstr "Greška DHCP‑a."
+
+#: notification.cpp:138
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DhcpFailedReason"
+msgid "DHCP failed "
+msgstr "DHCP nije uspeo."
+
+#: notification.cpp:141
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"SharedStartFailedReason"
+msgid "The shared service failed to start"
+msgstr "Pokretanje deljenog servisa nije uspelo."
+
+#: notification.cpp:144
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SharedFailedReason"
+msgid "The shared service failed"
+msgstr "Deljeni servis nije uspeo."
+
+#: notification.cpp:147
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"AutoIpStartFailedReason"
+msgid "The auto IP service failed to start"
+msgstr "Pokretanje automatskog IP servisa nije uspelo."
+
+#: notification.cpp:150
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to AutoIpErrorReason"
+msgid "The auto IP service reported an error"
+msgstr "Automatski IP servis prijavljuje grešku."
+
+#: notification.cpp:153
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to AutoIpFailedReason"
+msgid "The auto IP service failed"
+msgstr "Automatski IP servis nije uspeo."
+
+#: notification.cpp:156
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemBusyReason"
+msgid "The modem is busy"
+msgstr "Modem je zauzet."
+
+#: notification.cpp:159
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNoDialToneReason"
+msgid "The modem has no dial tone"
+msgstr "Modem ne daje ton biranja."
+
+#: notification.cpp:162
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNoCarrierReason"
+msgid "The modem shows no carrier"
+msgstr "Modem ne daje nosač."
+
+# rewrite-msgid: /timed out/timeout/
+#: notification.cpp:165
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ModemDialTimeoutReason"
+msgid "The modem dial timed out"
+msgstr "Isteklo je vreme za modemsko biranje."
+
+#: notification.cpp:168
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemDialFailedReason"
+msgid "The modem dial failed"
+msgstr "Modemsko biranje nije uspelo."
+
+#: notification.cpp:171
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemInitFailedReason"
+msgid "The modem could not be initialized"
+msgstr "Modem ne može da se pripremi."
+
+#: notification.cpp:174
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmApnSelectFailedReason"
+msgid "The GSM APN could not be selected"
+msgstr "GSM APN ne može da se izabere."
+
+#: notification.cpp:177
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmNotSearchingReason"
+msgid "The GSM modem is not searching"
+msgstr "GSM modem ne traži."
+
+#: notification.cpp:180
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationDeniedReason"
+msgid "GSM network registration was denied"
+msgstr "Odbijena registracija na GSM mrežu."
+
+# rewrite-msgid: /timed out/timeout/
+#: notification.cpp:183
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationTimeoutReason"
+msgid "GSM network registration timed out"
+msgstr "Isteklo je vreme za registraciju na GSM mrežu."
+
+#: notification.cpp:186
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmRegistrationFailedReason"
+msgid "GSM registration failed"
+msgstr "GSM registracija nije uspela."
+
+#: notification.cpp:189
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"GsmPinCheckFailedReason"
+msgid "The GSM PIN check failed"
+msgstr "Provera GSM PIN‑a nije uspela."
+
+#: notification.cpp:192
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to FirmwareMissingReason"
+msgid "Device firmware is missing"
+msgstr "Nedostaje firmver uređaja."
+
+#: notification.cpp:195
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DeviceRemovedReason"
+msgid "The device was removed"
+msgstr "Uređaj je uklonjen."
+
+#: notification.cpp:198
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SleepingReason"
+msgid "The networking system is now sleeping"
+msgstr "Sistem umrežavanja sada spava."
+
+#: notification.cpp:201
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ConnectionRemovedReason"
+msgid "The connection was removed"
+msgstr "Veza je uklonjena."
+
+#: notification.cpp:206
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to CarrierReason"
+msgid "The cable was disconnected"
+msgstr "Kabl je izvučen."
+
+#: notification.cpp:212
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemNotFoundReason"
+msgid "The modem could not be found"
+msgstr "Modem ne može da se nađe."
+
+# rewrite-msgid: /failed or timed out/failure or timeout/
+#: notification.cpp:215
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to BluetoothFailedReason"
+msgid "The bluetooth connection failed or timed out"
+msgstr "Bluetooth veza nije uspela ili je isteklo vreme."
+
+#: notification.cpp:218
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimNotInserted"
+msgid "GSM Modem's SIM Card not inserted"
+msgstr "Nije ubačena SIM kartica GSM modema."
+
+#: notification.cpp:221
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimPinRequired"
+msgid "GSM Modem's SIM Pin required"
+msgstr "Potreban PIN SIM‑a GSM modema."
+
+#: notification.cpp:224
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to GsmSimPukRequired"
+msgid "GSM Modem's SIM Puk required"
+msgstr "Potreban PUK SIM‑a GSM modema."
+
+#: notification.cpp:227
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to GsmSimWrong"
+msgid "GSM Modem's SIM wrong"
+msgstr "Pogrešan SIM GSM modema."
+
+#: notification.cpp:230
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to InfiniBandMode"
+msgid "InfiniBand device does not support connected mode"
+msgstr "InfiniBand uređaj ne podržava povezani režim."
+
+#: notification.cpp:233
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to DependencyFailed"
+msgid "A dependency of the connection failed"
+msgstr "Zavisnost veze nije uspela."
+
+#: notification.cpp:236
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to Br2684Failed"
+msgid "Problem with the RFC 2684 Ethernet over ADSL bridge"
+msgstr "Problem u Ethernetu preko ADSL mosta po RFC‑u 2684."
+
+#: notification.cpp:239
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"ModemManagerUnavailable"
+msgid "ModemManager not running"
+msgstr "Menadžer modema nije u pogonu."
+
+#: notification.cpp:245
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to "
+"SecondaryConnectionFailed"
+msgid "A secondary connection of the base connection failed"
+msgstr "Sekundarna veza bazne veze nije uspela."
+
+#: notification.cpp:248
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to DcbFcoeFailed"
+msgid "DCB or FCoE setup failed"
+msgstr "Postavljanje DCB‑a ili FCoE‑a nije uspelo."
+
+#: notification.cpp:251
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to TeamdControlFailed"
+msgid "teamd control failed"
+msgstr "Upravljanje preko teamd‑a nije uspelo."
+
+#: notification.cpp:254
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to ModemFailed"
+msgid "Modem failed or no longer available"
+msgstr "Modem nije uspeo ili više nije dostupan."
+
+#: notification.cpp:257
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ModemAvailable"
+msgid "Modem now ready and available"
+msgstr "Modem spreman i dostupan."
+
+#: notification.cpp:260
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to SimPinIncorrect"
+msgid "The SIM PIN was incorrect"
+msgstr "Loš PIN SIM‑a."
+
+#: notification.cpp:263
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to NewActivation"
+msgid "A new connection activation was enqueued"
+msgstr "Aktiviranje nove veze stavljeno u red."
+
+#: notification.cpp:266
+#, kde-format
+msgctxt "@info:status Notification when the device failed due to ParentChanged"
+msgid "The device's parent changed"
+msgstr "Roditelj uređaja promenjen."
+
+#: notification.cpp:269
+#, kde-format
+msgctxt ""
+"@info:status Notification when the device failed due to ParentManagedChanged"
+msgid "The device parent's management changed"
+msgstr "Upravljanje roditeljem uređaja promenjeno."
+
+#: notification.cpp:349
+#, kde-format
+msgid "Connection '%1' activated."
+msgstr "Veza „%1“ aktivirana."
+
+#: notification.cpp:377
+#, kde-format
+msgid "Connection '%1' deactivated."
+msgstr "Veza „%1“ deaktivirana."
+
+#: notification.cpp:436
+#, kde-format
+msgid "VPN connection '%1' activated."
+msgstr "VPN veza „%1“ aktivirana."
+
+#: notification.cpp:439
+#, kde-format
+msgid "VPN connection '%1' failed to activate."
+msgstr "Aktiviranje VPN veze „%1“ nije uspelo."
+
+#: notification.cpp:442 notification.cpp:452
+#, kde-format
+msgid "VPN connection '%1' deactivated."
+msgstr "VPN veza „%1“ deaktivirana."
+
+#: notification.cpp:455
+#, kde-format
+msgid ""
+"VPN connection '%1' was deactivated because the device it was using was "
+"disconnected."
+msgstr "VPN veza „%1“ je deaktivirana jer je uređaj koji je koristila nestao."
+
+#: notification.cpp:458
+#, kde-format
+msgid "The service providing the VPN connection '%1' was stopped."
+msgstr "Zaustavljen je servis koji pruža VPN vezu „%1“."
+
+#: notification.cpp:461
+#, kde-format
+msgid "The IP config of the VPN connection '%1', was invalid."
+msgstr "IP postava VPN veze „%1“ nije ispravna."
+
+# rewrite-msgid: /timed out/timeout/
+#: notification.cpp:464
+#, kde-format
+msgid "The connection attempt to the VPN service timed out."
+msgstr "Isteklo je vreme za pokušaj povezivanja sa VPN servisom."
+
+#: notification.cpp:467
+#, kde-format
+msgid ""
+"A timeout occurred while starting the service providing the VPN connection "
+"'%1'."
+msgstr "Prekovreme u pokretanju servisa koji pruža VPN vezu „%1“."
+
+#: notification.cpp:470
+#, kde-format
+msgid "Starting the service providing the VPN connection '%1' failed."
+msgstr "Pokretanje servisa koji pruža VPN vezu „%1“ nije uspelo."
+
+#: notification.cpp:473
+#, kde-format
+msgid "Necessary secrets for the VPN connection '%1' were not provided."
+msgstr "Neophodne tajne za VPN vezu „%1“ nisu zadate."
+
+#: notification.cpp:476
+#, kde-format
+msgid "Authentication to the VPN server failed."
+msgstr "Autentifikacija na VPN serveru nije uspela."
+
+#: notification.cpp:479
+#, kde-format
+msgid "The connection was deleted."
+msgstr "Veza je obrisana."
+
+#: notification.cpp:578
+#, kde-format
+msgid "No Network Connection"
+msgstr "Nema mrežne veze"
+
+#: notification.cpp:579
+#, kde-format
+msgid "You are no longer connected to a network."
+msgstr "Više niste povezani na mrežu."
+
+#: passworddialog.cpp:54
+#, kde-format
+msgid "Authenticate %1"
+msgstr "Autentifikuj %1"
+
+#: passworddialog.cpp:90
+#, kde-format
+msgctxt "@info:status 'secrets' means the authentication needed for a VPN"
+msgid "No secrets were requested"
+msgstr "Nije zatražena nijedna tajna"
+
+#: passworddialog.cpp:99
+#, kde-format
+msgid "Incorrect password for the Wi-Fi network \"%1\". Please try again."
+msgstr "Pogrešna lozinka za Wi‑Fi mrežu „%1“. Pokušajte ponovo."
+
+#: passworddialog.cpp:101
+#, kde-format
+msgid "Enter the password for the Wi-Fi network \"%1\":"
+msgstr "Unesite lozinku za Wi‑Fi mrežu „%1“:"
+
+#: passworddialog.cpp:105
+#, kde-format
+msgid "Incorrect password for the connection \"%1\". Please try again."
+msgstr "Pogrešna lozinka za vezu „%1“. Pokušajte ponovo."
+
+#: passworddialog.cpp:107
+#, kde-format
+msgid "Enter the password for the connection \"%1\":"
+msgstr "Unesite lozinku za vezu „%1“:"
+
+#: passworddialog.cpp:114
+#, kde-format
+msgctxt "@title:dialog The placeholder is the type of connection, e.g. 'Wi-Fi'"
+msgid "%1 Password"
+msgstr "%1 — lozinka"
+
+#: passworddialog.cpp:121
+#, kde-format
+msgctxt "@info:status"
+msgid "VPN settings are missing"
+msgstr "Nedostaju VPN postavke"
+
+#: passworddialog.cpp:135
+#, kde-format
+msgid "Provide the secrets for the VPN connection \"%1\":"
+msgstr "Unesite tajne za VPN vezu „%1“:"
+
+#: passworddialog.cpp:136
+#, kde-format
+msgid "VPN secrets (%1) dialog"
+msgstr "Dijalog za VPN tajne (%1)"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PasswordDialog)
+#: passworddialog.ui:26
+#, kde-format
+msgid "Connection Password"
+msgstr "Lozinka veze"
+
+#. i18n: ectx: property (text), widget (QLabel, labelPass)
+#: passworddialog.ui:92
+#, kde-format
+msgid "Password:"
+msgstr "Lozinka:"
+
+# >> @item
+#: pindialog.cpp:68
+#, kde-format
+msgid "SIM PUK"
+msgstr "PUK‑a SIM‑a"
+
+# >> @item
+#: pindialog.cpp:70
+#, kde-format
+msgid "SIM PUK2"
+msgstr "PUK2 SIM‑a"
+
+# >> @item
+# rewrite-msgid: /Service//
+#: pindialog.cpp:72
+#, kde-format
+msgid "Service provider PUK"
+msgstr "PUK provajdera"
+
+# >> @item
+#: pindialog.cpp:74
+#, kde-format
+msgid "Network PUK"
+msgstr "PUK mreže"
+
+# >> @item
+#: pindialog.cpp:76
+#, kde-format
+msgid "Corporate PUK"
+msgstr "kompanijski PUK"
+
+# >> @item
+#: pindialog.cpp:78
+#, kde-format
+msgid "PH-FSIM PUK"
+msgstr "PH‑FSIM PUK"
+
+# >> @item
+#: pindialog.cpp:80
+#, kde-format
+msgid "Network Subset PUK"
+msgstr "PUK mrežnog podskupa"
+
+#: pindialog.cpp:83 pindialog.cpp:115
+#, kde-format
+msgid "%1 unlock required"
+msgstr "Neophodno otključavanje: %1"
+
+#: pindialog.cpp:84 pindialog.cpp:116
+#, kde-format
+msgid "%1 Unlock Required"
+msgstr "Neophodno otključavanje: %1"
+
+# rewrite-msgid: /code//
+#: pindialog.cpp:85 pindialog.cpp:117
+#, kde-format
+msgid ""
+"The mobile broadband device '%1' requires a %2 code before it can be used."
+msgstr "Mobilni širokopojasni uređaj „%1“ zahteva %2 da bi se mogao koristiti."
+
+# rewrite-msgid: /code//
+#: pindialog.cpp:86 pindialog.cpp:118
+#, kde-format
+msgid "%1 code:"
+msgstr "%1:"
+
+#. i18n: ectx: property (text), widget (QLabel, pinLabel)
+#: pindialog.cpp:87 pinwidget.ui:153
+#, kde-format
+msgid "New PIN code:"
+msgstr "Novi PIN kod:"
+
+#: pindialog.cpp:88
+#, kde-format
+msgid "Re-enter new PIN code:"
+msgstr "Ponovite novi PIN kod:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkShowPass)
+#: pindialog.cpp:89 pinwidget.ui:193
+#, kde-format
+msgid "Show PIN/PUK code"
+msgstr "Prikaži PIN/PUK kod"
+
+# >> @item
+#: pindialog.cpp:99
+#, kde-format
+msgid "SIM PIN"
+msgstr "PIN SIM‑a"
+
+# >> @item
+#: pindialog.cpp:101
+#, kde-format
+msgid "SIM PIN2"
+msgstr "PIN2 SIM‑a"
+
+# >> @item
+# rewrite-msgid: /Service//
+#: pindialog.cpp:103
+#, kde-format
+msgid "Service provider PIN"
+msgstr "PIN provajdera"
+
+# >> @item
+#: pindialog.cpp:105
+#, kde-format
+msgid "Network PIN"
+msgstr "PIN mreže"
+
+# >> @item
+#: pindialog.cpp:107
+#, kde-format
+msgid "PIN"
+msgstr "PIN"
+
+# >> @item
+#: pindialog.cpp:109
+#, kde-format
+msgid "Corporate PIN"
+msgstr "kompanijski PIN"
+
+# >> @item
+#: pindialog.cpp:111
+#, kde-format
+msgid "PH-FSIM PIN"
+msgstr "PH‑FSIM PIN"
+
+# >> @item
+#: pindialog.cpp:113
+#, kde-format
+msgid "Network Subset PIN"
+msgstr "PIN mrežnog podskupa"
+
+#: pindialog.cpp:119
+#, kde-format
+msgid "Show PIN code"
+msgstr "Prikaži PIN kod"
+
+#: pindialog.cpp:203
+#, kde-format
+msgid "PIN code too short. It should be at least 4 digits."
+msgstr "PIN kod je prekratak, mora imati bar 4 cifre."
+
+#: pindialog.cpp:208
+#, kde-format
+msgid "The two PIN codes do not match"
+msgstr "Dva PIN koda se ne poklapaju."
+
+#: pindialog.cpp:213
+#, kde-format
+msgid "PUK code too short. It should be 8 digits."
+msgstr "PUK kod je prekratak. Mora imati 8 cifara."
+
+#: pindialog.cpp:218
+#, kde-format
+msgid "Unknown Error"
+msgstr "Nepoznata greška"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PinWidget)
+#. i18n: ectx: property (text), widget (QLabel, title)
+#: pinwidget.ui:14 pinwidget.ui:47
+#, kde-format
+msgid "SIM PIN unlock required"
+msgstr "Neophodno otključavanje SIM‑a PIN‑om"
+
+#. i18n: ectx: property (text), widget (QLabel, prompt)
+#: pinwidget.ui:76
+#, no-c-format, kde-format
+msgid ""
+"The mobile broadband device '%1' requires a SIM PIN code before it can be "
+"used."
+msgstr ""
+"Mobilni širokopojasni uređaj „%1“ traži PIN kô̂d SIM‑a da bi se mogao "
+"koristiti."
+
+#. i18n: ectx: property (text), widget (QLabel, pukLabel)
+#: pinwidget.ui:133
+#, kde-format
+msgid "PUK code:"
+msgstr "PUK kod:"
+
+#. i18n: ectx: property (text), widget (QLabel, pin2Label)
+#: pinwidget.ui:173
+#, kde-format
+msgid "Re-enter PIN code:"
+msgstr "Ponovite PIN kod:"
+
+#: secretagent.cpp:426
+#, kde-format
+msgid "Authentication to %1 failed. Wrong password?"
+msgstr "Autentifikacija za %1 nije uspela. Pogrešna lozinka?"
