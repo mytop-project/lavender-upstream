@@ -1,0 +1,299 @@
+# Translation of kcm_sddm.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_sddm\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"PO-Revision-Date: 2026-10-03 22:09+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
+msgid "Invalid theme package"
+msgstr "Лош пакет теме"
+
+#: sddmauthhelper.cpp:424
+msgid "Could not open file"
+msgstr "Не могу да отворим фајл"
+
+#: sddmauthhelper.cpp:453
+msgid "Could not decompress archive"
+msgstr "Не могу да распакујем архиву"
+
+#: sddmthemeinstaller.cpp:30
+#, kde-format
+msgid "SDDM theme installer"
+msgstr "Инсталатор тема за СДДМ"
+
+#: sddmthemeinstaller.cpp:37
+#, kde-format
+msgid "Install a theme."
+msgstr "Инсталирај тему."
+
+#: sddmthemeinstaller.cpp:38
+#, kde-format
+msgid "Uninstall a theme."
+msgstr "Деинсталирај тему."
+
+#: sddmthemeinstaller.cpp:40
+#, kde-format
+msgid "The theme to install, must be an existing archive file."
+msgstr "Тема за инсталирање, мора да буде постојећи фајл архиве."
+
+#: sddmthemeinstaller.cpp:75
+#, kde-format
+msgid "Unable to install theme"
+msgstr "Не могу да инсталирам тему"
+
+#: src/sddmkcm.cpp:169 src/sddmkcm.cpp:308
+msgid ""
+"Cannot proceed, user 'sddm' does not exist. Please check your SDDM install."
+msgstr ""
+"Не могу да наставим, корисник „sddm“ не постоји. Проверите инсталацију "
+"СДДМ‑а."
+
+#: src/sessionmodel.cpp:87
+#, kde-format
+msgctxt "%1 is the name of a session"
+msgid "%1 (Wayland)"
+msgstr "%1 (вејланд)"
+
+#: src/ui/Advanced.qml:17
+#, kde-format
+msgctxt "@title"
+msgid "Behavior"
+msgstr "Понашање"
+
+#: src/ui/Advanced.qml:23
+#, kde-format
+msgctxt "option:check"
+msgid "Automatically log in:"
+msgstr "Аутоматско пријављивање:"
+
+#: src/ui/Advanced.qml:28
+#, kde-format
+msgctxt ""
+"@label:listbox, the following combobox selects the user to log in "
+"automatically"
+msgid "as user:"
+msgstr "као корисник:"
+
+#: src/ui/Advanced.qml:100
+#, kde-format
+msgctxt ""
+"@label:listbox, the following combobox selects the session that is started "
+"automatically"
+msgid "with session"
+msgstr "са сесијом"
+
+#: src/ui/Advanced.qml:131
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Auto-login does not support unlocking your KDE Wallet automatically, so it "
+"will ask you to unlock it every time you log in.<nl/><nl/>To avoid this, you "
+"can change the wallet to have a blank password. Note that this is insecure "
+"and should only be done in a trusted environment."
+msgstr ""
+"Аутоматско пријављивање не подржава аутоматско откључавање К‑новчаника, па "
+"ће тражити да га откључате при сваком пријављивању.<nl/><nl/>Да бисте то "
+"избегли, можете новчанику поставити празну лозинку. Имајте на уму да то није "
+"безбедно и да треба да се ради само у поузданом окружењу."
+
+#: src/ui/Advanced.qml:136
+#, kde-format
+msgid "Open KDE Wallet Settings"
+msgstr "Отвори поставке К‑новчаника"
+
+#: src/ui/Advanced.qml:142
+#, kde-format
+msgctxt "@option:check"
+msgid "Log in again immediately after logging off"
+msgstr "Поново се пријави одмах после одјављивања"
+
+#: src/ui/Advanced.qml:155
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Minimum user UID:"
+msgstr "Најмањи кориснички УИД:"
+
+#: src/ui/Advanced.qml:167
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum user UID:"
+msgstr "Највећи кориснички УИД:"
+
+#: src/ui/Advanced.qml:182
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Halt Command:"
+msgstr "Наредба гашења:"
+
+# rewrite-msgid: /Reboot/Reset/
+#: src/ui/Advanced.qml:215
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Reboot Command:"
+msgstr "Наредба ресетовања:"
+
+#: src/ui/DetailsDialog.qml:28
+#, kde-format
+msgctxt "@title:window, %1 is the theme name, %2 the version"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/ui/DetailsDialog.qml:62
+#, kde-format
+msgid "No preview available"
+msgstr "Преглед није доступан."
+
+#: src/ui/DetailsDialog.qml:68
+#, kde-format
+msgctxt ""
+"%1 is a description of the theme, %2 are the authors, %3 is the license"
+msgid "%1, by %2 (%3)"
+msgstr "%1, аутори: %2 (%3)"
+
+#: src/ui/main.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Behavior…"
+msgstr "Понашање…"
+
+#: src/ui/main.qml:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply Plasma Settings…"
+msgstr "Примени поставке Плазме…"
+
+#: src/ui/main.qml:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Install From File…"
+msgstr "Инсталирај из фајла…"
+
+#: src/ui/main.qml:39
+#, kde-format
+msgctxt "@action:button as in, \"get new SDDM themes\""
+msgid "Get New…"
+msgstr "Добави нове…"
+
+#: src/ui/main.qml:88
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "View details"
+msgstr "Прикажи детаље"
+
+#: src/ui/main.qml:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Change background"
+msgstr "Промени позадину"
+
+#: src/ui/main.qml:115
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove login screen theme"
+msgstr "Уклони тему пријавног екрана"
+
+#: src/ui/main.qml:117
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active login screen theme"
+msgstr "Не могу да обришем активну тему пријавног екрана"
+
+#: src/ui/main.qml:119
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed login screen themes"
+msgstr "Не могу да обришем системски инсталиране теме пријавног екрана"
+
+#: src/ui/main.qml:146
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Plasma Settings"
+msgstr "Примена поставки Плазме"
+
+#: src/ui/main.qml:147
+#, kde-format
+msgid ""
+"This will make the SDDM login screen reflect your customizations to the "
+"following Plasma settings:"
+msgstr ""
+"Пријавни екран СДДМ‑а ће тиме одражавати ваше измене следећих поставки "
+"Плазме:"
+
+#: src/ui/main.qml:148
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><list><item>Color scheme</item><item>Cursor theme and size</"
+"item><item>Font and font rendering</item><item>NumLock preference</"
+"item><item>Plasma theme</item><item>Scaling DPI</item><item>Screen "
+"configuration (Wayland only)</item></list></para>"
+msgstr ""
+"<para><list><item>Шема боја</item><item>Тема и величина показивача</"
+"item><item>Фонт и рендеровање фонтова</item><item>Поставка тастера NumLock</"
+"item><item>Тема Плазме</item><item>Тпи за скалирање</item><item>Постава "
+"екрана (само вејланд)</item></list></para>"
+
+#: src/ui/main.qml:149
+#, kde-format
+msgid ""
+"Please note that theme files must be installed globally to be reflected on "
+"the SDDM login screen."
+msgstr ""
+"Имајте на уму да фајлови тема морају бити инсталирани глобално да би се "
+"видели на пријавном екрану СДДМ‑а."
+
+#: src/ui/main.qml:153
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Примени"
+
+#: src/ui/main.qml:158
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset to Default Settings"
+msgstr "Ресетуј на подразумеване поставке"
+
+#: src/ui/main.qml:170
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Background"
+msgstr "Промена позадине"
+
+#: src/ui/main.qml:256
+#, kde-format
+msgid "No image selected"
+msgstr "Није изабрана ниједна слика"
+
+#: src/ui/main.qml:261
+#, kde-format
+msgctxt "@option:check"
+msgid "Show clock"
+msgstr "Прикажи сат"
+
+#: src/ui/main.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Load From File…"
+msgstr "Учитај из фајла…"
+
+#: src/ui/main.qml:274
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Image"
+msgstr "Очисти слику"
