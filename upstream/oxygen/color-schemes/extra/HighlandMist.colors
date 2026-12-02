@@ -1,0 +1,128 @@
+[ColorEffects:Disabled]
+ColorAmount=0.2
+ColorEffect=1
+ContrastAmount=0.25
+ContrastEffect=2
+IntensityAmount=0.1
+IntensityEffect=3
+
+[ColorEffects:Inactive]
+Color=152,152,152
+ColorAmount=0.05
+ColorEffect=2
+ContrastAmount=0.25
+ContrastEffect=2
+IntensityAmount=0
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate=139,152,123
+BackgroundNormal=131,144,117
+DecorationFocus=72,120,144
+DecorationHover=177,209,224
+ForegroundActive=240,255,128
+ForegroundInactive=131,144,117
+ForegroundLink=0,87,174
+ForegroundNegative=191,3,97
+ForegroundNeutral=176,132,0
+ForegroundNormal=0,0,0
+ForegroundPositive=0,110,40
+ForegroundVisited=125,108,144
+
+[Colors:Selection]
+BackgroundAlternate=115,157,168
+BackgroundNormal=121,164,176
+DecorationFocus=72,120,144
+DecorationHover=177,209,224
+ForegroundActive=240,255,128
+ForegroundInactive=168,206,224
+ForegroundLink=0,87,174
+ForegroundNegative=191,3,97
+ForegroundNeutral=176,132,0
+ForegroundNormal=255,255,255
+ForegroundPositive=0,110,40
+ForegroundVisited=125,108,144
+
+[Colors:Tooltip]
+BackgroundAlternate=156,189,204
+BackgroundNormal=149,180,195
+DecorationFocus=72,120,144
+DecorationHover=177,209,224
+ForegroundActive=240,255,128
+ForegroundInactive=131,144,117
+ForegroundLink=0,87,174
+ForegroundNegative=191,3,97
+ForegroundNeutral=176,132,0
+ForegroundNormal=0,0,0
+ForegroundPositive=0,110,40
+ForegroundVisited=125,108,144
+
+[Colors:View]
+BackgroundAlternate=208,220,194
+BackgroundNormal=200,212,186
+DecorationFocus=72,120,144
+DecorationHover=177,209,224
+ForegroundActive=240,255,128
+ForegroundInactive=131,144,117
+ForegroundLink=0,87,174
+ForegroundNegative=191,3,97
+ForegroundNeutral=176,132,0
+ForegroundNormal=0,0,0
+ForegroundPositive=0,110,40
+ForegroundVisited=125,108,144
+
+[Colors:Window]
+BackgroundAlternate=171,184,156
+BackgroundNormal=162,175,148
+DecorationFocus=72,120,144
+DecorationHover=177,209,224
+ForegroundActive=240,255,128
+ForegroundInactive=131,144,117
+ForegroundLink=0,87,174
+ForegroundNegative=191,3,97
+ForegroundNeutral=176,132,0
+ForegroundNormal=0,0,0
+ForegroundPositive=0,110,40
+ForegroundVisited=125,108,144
+
+[General]
+Name=Highland Mist
+Name[ar]=ضباب المرتفعات
+Name[bg]=Highland Mist
+Name[ca]=Highland Mist
+Name[ca@valencia]=Highland Mist
+Name[cs]=Horská mlha
+Name[de]=Nebliges Hochland
+Name[es]=Niebla de las tierras altas
+Name[eu]=Lur garaietako lainoa
+Name[fi]=Ylämaan usva
+Name[fr]=Brume des Highlands
+Name[he]=ערפל גבעות
+Name[hu]=Hegyi köd
+Name[ia]=Highland Mist
+Name[it]=Nebbia delle Highland
+Name[ka]=მაღალმთიანი ნისლი
+Name[ko]=고원의 습기
+Name[lt]=Aukštumų rūkas
+Name[nl]=Highland mist
+Name[nn]=Høglandsdis
+Name[pt_BR]=Névoa das terras altas
+Name[ru]=Горная дымка
+Name[sk]=Horská hmla
+Name[sl]=Visokogorska megla
+Name[sr]=Планинска измаглица
+Name[sr@ijekavian]=Планинска измаглица
+Name[sr@ijekavianlatin]=Planinska izmaglica
+Name[sr@latin]=Planinska izmaglica
+Name[sv]=Höglandsdimma
+Name[tr]=Yayla Dumanı
+Name[ug]=ئېگىزلىكتىكى تۇمان
+Name[uk]=Високогірний туман
+Name[zh_CN]=Highland Mist 雾岭
+Name[zh_TW]=高地濃霧
+
+[WM]
+activeBackground=128,192,224
+activeForeground=255,255,255
+inactiveBackground=111,122,99
+inactiveForeground=255,255,255
