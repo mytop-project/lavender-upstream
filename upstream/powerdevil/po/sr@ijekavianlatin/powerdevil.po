@@ -1,0 +1,365 @@
+# Translation of powerdevil.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"PO-Revision-Date: 2026-10-02 11:27+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Associated-UI-Catalogs: powerdevilprofilesconfig kdelibs4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Časlav Ilić,Nemanja Hiršl"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: actions/bundled/dpms.cpp:60 actions/bundled/handlebuttonevents.cpp:46
+#: actions/bundled/keyboardbrightnesscontrol.cpp:47
+#: actions/bundled/powerprofile.cpp:67 powerdevilscreenbrightnessagent.cpp:139
+#, kde-format
+msgctxt "Name for powerdevil shortcuts category"
+msgid "Power Management"
+msgstr "Upravljanje napajanjem"
+
+# >> @item:inlistbox
+#: actions/bundled/dpms.cpp:63
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Turn Off Screen"
+msgstr "Ugasi ekran"
+
+#: actions/bundled/handlebuttonevents.cpp:51
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Suspend"
+msgstr "Suspenduj"
+
+#: actions/bundled/handlebuttonevents.cpp:56
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Hibernate"
+msgstr "U hibernaciju"
+
+#: actions/bundled/handlebuttonevents.cpp:61
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Power Off"
+msgstr "Ugasi"
+
+#: actions/bundled/handlebuttonevents.cpp:75
+#, kde-format
+msgctxt ""
+"@action:inmenu Global shortcut, used for long presses of the power button"
+msgid "Power Down"
+msgstr "Isključi"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:51
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Keyboard Brightness"
+msgstr "Povećaj osvjetljaj tastature"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:56
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Keyboard Brightness"
+msgstr "Smanji osvjetljaj tastature"
+
+#: actions/bundled/keyboardbrightnesscontrol.cpp:61
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Toggle Keyboard Backlight"
+msgstr "Obrni osvjetljenje tastature"
+
+#: actions/bundled/powerprofile.cpp:70
+#, kde-format
+msgid "Switch Power Profile"
+msgstr "Promijeni profil napajanja"
+
+#: controllers/backlightbrightness.cpp:190 controllers/kwinbrightness.cpp:51
+#, kde-format
+msgctxt "Display label"
+msgid "Built-in Screen"
+msgstr "Ugrađeni ekran"
+
+#: controllers/kwinbrightness.cpp:55
+#, kde-format
+msgctxt "Display label: vendor + product name"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: powerdevilapp.cpp:102
+#, kde-format
+msgid "KDE Power Management System"
+msgstr "KDE‑ov sistem za upravljanje napajanjem"
+
+#: powerdevilapp.cpp:104
+#, kde-format
+msgctxt "@title"
+msgid ""
+"PowerDevil, an advanced, modular and lightweight power management daemon"
+msgstr ""
+"Strujni đavo, napredan, modularan i lagan demon za upravljanje napajanjem"
+
+#: powerdevilapp.cpp:106
+#, kde-format
+msgctxt "@info:credit"
+msgid "© 2015–2019 Kai Uwe Broulik"
+msgstr "© 2015–2019, Kai Uve Broulik"
+
+#: powerdevilapp.cpp:107
+#, kde-format
+msgctxt "@info:credit"
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uve Broulik"
+
+#: powerdevilapp.cpp:107
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Održavalac"
+
+#: powerdevilapp.cpp:108
+#, kde-format
+msgctxt "@info:credit"
+msgid "Dario Freddi"
+msgstr "Dario Fredi"
+
+#: powerdevilapp.cpp:108
+#, kde-format
+msgctxt "@info:credit"
+msgid "Previous maintainer"
+msgstr "Prethodni održavalac"
+
+#: powerdevilapp.cpp:116
+#, kde-format
+msgid "Replace an existing instance"
+msgstr "Zamijeni postojeći primjerak"
+
+#: powerdevilcore.cpp:399 powerdevilcore.cpp:410
+#, kde-format
+msgid "Activity Manager"
+msgstr "Menadžer aktivnosti"
+
+#: powerdevilcore.cpp:400
+#, kde-format
+msgid "This activity's policies prevent the system from going to sleep"
+msgstr "Smjernice ove aktivnosti ne dopuštaju sistemu da ode na spavanje"
+
+#: powerdevilcore.cpp:411
+#, kde-format
+msgid "This activity's policies prevent screen power management"
+msgstr "Smjernice ove aktivnosti ne dopuštaju upravljanje napajanjem ekrana"
+
+#: powerdevilcore.cpp:471
+#, kde-format
+msgid "Extra Battery Added"
+msgstr "Dodata dopunska baterija"
+
+#: powerdevilcore.cpp:472
+#, kde-format
+msgid "The system will no longer go to sleep."
+msgstr "Sistem više neće odlaziti na spavanje."
+
+#: powerdevilcore.cpp:538
+#, kde-format
+msgctxt "%1 is vendor name, %2 is product name"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: powerdevilcore.cpp:541
+#, kde-format
+msgctxt "The battery in an external device"
+msgid "Device Battery Low (%1% Remaining)"
+msgstr "Baterija u uređaju pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:544
+#, kde-format
+msgctxt "Placeholder is device name"
+msgid "The battery in “%1” is running low. Please recharge the battery."
+msgstr "Baterija u uređaju „%1“ pri kraju je. Dopunite bateriju."
+
+#: powerdevilcore.cpp:546
+#, kde-format
+msgctxt "Placeholder is device name"
+msgid "The battery in “%1” is running low."
+msgstr "Baterija u uređaju „%1“ pri kraju je."
+
+#: powerdevilcore.cpp:552
+#, kde-format
+msgid "Mouse Battery Low (%1% Remaining)"
+msgstr "Baterija miša pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:556
+#, kde-format
+msgid "Keyboard Battery Low (%1% Remaining)"
+msgstr "Baterija tastature pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:566
+#, kde-format
+msgid "Phone Battery Low (%1% Remaining)"
+msgstr "Baterija telefona pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:570
+#, kde-format
+msgid "Bluetooth Device Battery Low (%1% Remaining)"
+msgstr "Baterija u bluetooth uređaju pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:610
+#, kde-format
+msgid ""
+"Ensure that the power cord is plugged in all the way and provides enough "
+"power."
+msgstr ""
+"Provjerite da li je kabl za napajanje utaknut do kraja i da li daje dovoljno "
+"struje."
+
+#: powerdevilcore.cpp:612
+#, kde-format
+msgid "Plug in the power cord."
+msgstr "Utaknite kabl za napajanje."
+
+#: powerdevilcore.cpp:636
+#, kde-format
+msgid "The system will shut down in 60 seconds."
+msgstr "Sistem će se ugasiti za 60 sekundi."
+
+# >> @item:inlistbox
+#: powerdevilcore.cpp:638
+#, kde-format
+msgctxt ""
+"@action:button Shut down without waiting for the battery critical timer"
+msgid "Shut Down Now"
+msgstr "Ugasi sada"
+
+#: powerdevilcore.cpp:644
+#, kde-format
+msgid "The system will hibernate in 60 seconds."
+msgstr "Sistem će preći u hibernaciju za 60 sekundi."
+
+# >> @item:inlistbox
+#: powerdevilcore.cpp:646
+#, kde-format
+msgctxt ""
+"@action:button Enter hibernation mode without waiting for the battery "
+"critical timer"
+msgid "Hibernate Now"
+msgstr "U hibernaciju sada"
+
+#: powerdevilcore.cpp:652
+#, kde-format
+msgid "The system will go to sleep in 60 seconds."
+msgstr "Sistem će otići na spavanje za 60 sekundi."
+
+# >> @item:inlistbox
+#: powerdevilcore.cpp:654
+#, kde-format
+msgctxt ""
+"@action:button Suspend to ram without waiting for the battery critical timer"
+msgid "Sleep Now"
+msgstr "Na spavanje sada"
+
+#: powerdevilcore.cpp:660
+#, kde-format
+msgid "Please save your work."
+msgstr "Sačuvajte svoj rad."
+
+#: powerdevilcore.cpp:666
+#, kde-format
+msgctxt ""
+"Cancel timeout that will automatically put system to sleep because of low "
+"battery"
+msgid "Cancel"
+msgstr "Odustani"
+
+#: powerdevilcore.cpp:681
+#, kde-format
+msgid "Battery Low (%1% Remaining)"
+msgstr "Baterija pri kraju (ostalo %1%)"
+
+#: powerdevilcore.cpp:688
+#, kde-format
+msgid "Battery Critical (%1% Remaining)"
+msgstr "Baterija kritična (ostalo %1%)"
+
+#: powerdevilcore.cpp:717
+#, kde-format
+msgid "Power Cord Plugged In"
+msgstr "Kabl za napajanje utaknut"
+
+#: powerdevilcore.cpp:718
+#, kde-format
+msgid "The computer will no longer go to sleep."
+msgstr "Računar više neće odlaziti na spavanje."
+
+#: powerdevilcore.cpp:720
+#, kde-format
+msgid "Running on AC Power"
+msgstr "Na zidnom napajanju"
+
+#: powerdevilcore.cpp:721
+#, kde-format
+msgid "The power cord has been plugged in."
+msgstr "Kabl za napajanje je utaknut."
+
+#: powerdevilcore.cpp:736
+#, kde-format
+msgid "Running on Battery Power"
+msgstr "Na baterijskom napajanju"
+
+#: powerdevilcore.cpp:737
+#, kde-format
+msgid "The power cord has been unplugged."
+msgstr "Kabl za napajanje je izvučen."
+
+#: powerdevilcore.cpp:802
+#, kde-format
+msgid "Charging Complete"
+msgstr "Punjenje dovršeno"
+
+#: powerdevilcore.cpp:802
+#, kde-format
+msgid "Battery now fully charged."
+msgstr "Baterija je sada potpuno napunjena."
+
+#: powerdevilscreenbrightnessagent.cpp:142
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Screen Brightness"
+msgstr "Povećaj osvjetljaj ekrana"
+
+#: powerdevilscreenbrightnessagent.cpp:149
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Increase Screen Brightness by 1%"
+msgstr "Povećaj osvjetljaj ekrana za 1%"
+
+#: powerdevilscreenbrightnessagent.cpp:156
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Screen Brightness"
+msgstr "Smanji osvjetljaj ekrana"
+
+#: powerdevilscreenbrightnessagent.cpp:163
+#, kde-format
+msgctxt "@action:inmenu Global shortcut"
+msgid "Decrease Screen Brightness by 1%"
+msgstr "Smanji osvjetljaj ekrana za 1%"
