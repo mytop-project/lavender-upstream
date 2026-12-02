@@ -1,0 +1,330 @@
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+#
+# SPDX-FileCopyrightText: 2021, 2023-2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-19 02:42+0000\n"
+"PO-Revision-Date: 2026-08-31 18:33+0200\n"
+"Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
+"Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Stefan Asserhäll"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "stefan.asserhall@gmail.com"
+
+#: ui/ColorSchemeSidebar.qml:23 ui/main.qml:87
+#, kde-format
+msgid "Color scheme"
+msgstr "Färgschema"
+
+#: ui/DatePicker.qml:38
+#, kde-format
+msgid "Year"
+msgstr "År"
+
+#: ui/DatePicker.qml:54
+#, kde-format
+msgid "Month"
+msgstr "Månad"
+
+#: ui/DatePicker.qml:70
+#, kde-format
+msgid "Day"
+msgstr "Dag"
+
+#: ui/DeviceTimeSettingsSidebar.qml:46
+#, kde-format
+msgid "Adjust Date and Time Settings"
+msgstr "Justera datum- och tidsinställningar"
+
+#: ui/DeviceTimeSettingsSidebar.qml:54
+#, kde-format
+msgid "Timezone"
+msgstr "Tidszon"
+
+#: ui/DeviceTimeSettingsSidebar.qml:66
+#, kde-format
+msgid "Set time automatically"
+msgstr "Ställ in tid automatiskt"
+
+#: ui/DeviceTimeSettingsSidebar.qml:84
+#, kde-format
+msgid "Time"
+msgstr "Tid"
+
+#: ui/DeviceTimeSettingsSidebar.qml:97
+#, kde-format
+msgid "Date"
+msgstr "Datum"
+
+#: ui/DeviceTimeSettingsSidebar.qml:126 ui/DeviceTimeSettingsSidebar.qml:204
+#: ui/DeviceTimeSettingsSidebar.qml:254
+#, kde-format
+msgid "Back"
+msgstr "Tillbaka"
+
+#: ui/DeviceTimeSettingsSidebar.qml:145
+#, kde-format
+msgid "Search City / Region"
+msgstr "Sök efter stad eller område"
+
+#: ui/DeviceTimeSettingsSidebar.qml:165
+#, kde-format
+msgid "Your local timezone is %1"
+msgstr "Din lokala tidszon är %1"
+
+#: ui/DeviceTimeSettingsSidebar.qml:166
+#, kde-format
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ui/main.qml:23 ui/main.qml:97
+#, kde-format
+msgid "System"
+msgstr "System"
+
+#: ui/main.qml:46
+#, kde-format
+msgid "Homescreen Appearance"
+msgstr "Hemskärmens utseende"
+
+#: ui/main.qml:59
+#, kde-format
+msgid "Colored tiles"
+msgstr "Färgade rutor"
+
+#: ui/main.qml:60
+#, kde-format
+msgid "Tile backgrounds will be colored based on the app's icon"
+msgstr "Rutbakgrunder färgläggs baserat på programmets ikon"
+
+#: ui/main.qml:73
+#, kde-format
+msgid "Wallpaper blur"
+msgstr "Suddigt skrivbordsunderlägg"
+
+#: ui/main.qml:74
+#, kde-format
+msgid "Apply a blur effect to the wallpaper on the homescreen"
+msgstr "Använd en suddighetseffekt på hemskärmens skrivbordsunderlägg"
+
+#: ui/main.qml:88
+#, kde-format
+msgid "Set the system colors"
+msgstr "Ställ in systemfärger"
+
+#: ui/main.qml:108
+#, kde-format
+msgid "Window decorations"
+msgstr "Fönsterdekorationer"
+
+#: ui/main.qml:109
+#, kde-format
+msgid ""
+"Have a window frame (minimize, maximize, close), for apps that request it"
+msgstr ""
+"Använd en fönsterram (minimera, maximera, stäng) för program som begär det"
+
+#: ui/main.qml:118
+#, kde-format
+msgid "Navigation sounds"
+msgstr "Navigeringsljud"
+
+#: ui/main.qml:119
+#, kde-format
+msgid "Play a sound when the selected item changes in system apps"
+msgstr "Spela upp ett ljud när det markerade objektet ändras i systemprogram"
+
+#: ui/main.qml:129
+#, kde-format
+msgid "Off"
+msgstr "Av"
+
+#: ui/main.qml:130
+#, kde-format
+msgid "Weak"
+msgstr "Svagt"
+
+#: ui/main.qml:131
+#, kde-format
+msgid "Medium"
+msgstr "Medium"
+
+#: ui/main.qml:132
+#, kde-format
+msgid "Strong"
+msgstr "Starkt"
+
+#: ui/main.qml:135
+#, kde-format
+msgid "Navigation rumble"
+msgstr "Navigeringsmuller"
+
+#: ui/main.qml:167
+#, kde-format
+msgid "Power inhibition"
+msgstr "Effektinhibering"
+
+#: ui/main.qml:168
+#, kde-format
+msgid "Prevent the system from automatically sleeping"
+msgstr "Förhindra att systemet automatiskt försätts i viloläge"
+
+#: ui/main.qml:178
+#, kde-format
+msgid "Adjust date and time"
+msgstr "Justera datum och tid"
+
+#: ui/main.qml:187
+#, kde-format
+msgid "Shortcuts"
+msgstr "Genvägar"
+
+#: ui/main.qml:198
+#, kde-format
+msgid "Open home overlay shortcut"
+msgstr "Öppna hemskärmsgenväg"
+
+#: ui/main.qml:219
+#, kde-format
+msgid "Open homescreen shortcut"
+msgstr "Öppna hemskärmsgenväg"
+
+#: ui/main.qml:240
+#, kde-format
+msgid "Open search shortcut"
+msgstr "Öppna sökgenväg"
+
+#: ui/main.qml:261
+#, kde-format
+msgid "Open settings shortcut"
+msgstr "Öppna inställningsgenväg"
+
+#: ui/main.qml:281
+#, kde-format
+msgid "Open tasks shortcut"
+msgstr "Öppna uppgiftsgenväg"
+
+#: ui/ShortcutsPickerSidebar.qml:38
+#, kde-format
+msgid "Shortcut currently set to"
+msgstr "Genväg för närvarande inställd till"
+
+#: ui/ShortcutsPickerSidebar.qml:45
+#, kde-format
+msgid "Reset to default"
+msgstr "Återställ till standardvärde"
+
+#: ui/ShortcutsPickerSidebar.qml:59
+#, kde-format
+msgid "Set Shortcut"
+msgstr "Ange genväg"
+
+#: ui/TimePicker.qml:40
+#, kde-format
+msgid "Hour"
+msgstr "Timma"
+
+#: ui/TimePicker.qml:56
+#, kde-format
+msgid "Minute"
+msgstr "Minut"
+
+#: ui/TimePicker.qml:72
+#, kde-format
+msgctxt "unit of time"
+msgid "Second"
+msgstr "Sekund"
+
+#: ui/TimePicker.qml:89
+#, kde-format
+msgid "AM/PM"
+msgstr "FM/EM"
+
+#~ msgid "Global theme"
+#~ msgstr "Globalt tema"
+
+#~ msgid "Time Display"
+#~ msgstr "Tidsvisning"
+
+#~ msgid "Press the [←] Back button to return to appearance settings"
+#~ msgstr ""
+#~ "Klicka på knappen [←] Bakåt för att återgå till utseendeinställningarna"
+
+#~ msgid ""
+#~ "Press the [←] Back button to save configuration and return to settings"
+#~ msgstr ""
+#~ "Klicka på knappen [←] Bakåt för att spara inställningen och återgå till "
+#~ "inställningarna"
+
+#~ msgid "Update Shortcut Keys"
+#~ msgstr "Uppdatera snabbtangenter"
+
+#~ msgid "Appearance"
+#~ msgstr "Utseende"
+
+#~ msgid "Expanding Tiles"
+#~ msgstr "Expanderande rutor"
+
+#~ msgid "Tiles will expand when selected"
+#~ msgstr "Rutor expanderar när de markeras"
+
+#~ msgid "Launcher Appearance"
+#~ msgstr "Startutseende"
+
+#~ msgid "Bigscreen Shortcuts"
+#~ msgstr "Genvägar för storbildsskärm"
+
+#~ msgid "Appearance & Personalization"
+#~ msgstr "Utseende och anpassning"
+
+#~ msgid "Jan"
+#~ msgstr "jan"
+
+#~ msgid "Feb"
+#~ msgstr "feb"
+
+#~ msgid "Mar"
+#~ msgstr "mar"
+
+#~ msgid "Apr"
+#~ msgstr "apr"
+
+#~ msgid "Jun"
+#~ msgstr "jun"
+
+#~ msgid "Jul"
+#~ msgstr "jul"
+
+#~ msgid "Aug"
+#~ msgstr "aug"
+
+#~ msgid "Sep"
+#~ msgstr "sep"
+
+#~ msgid "Oct"
+#~ msgstr "okt"
+
+#~ msgid "Nov"
+#~ msgstr "nov"
+
+#~ msgid "Dec"
+#~ msgstr "dec"
+
+#~ msgid "Exit"
+#~ msgstr "Avsluta"

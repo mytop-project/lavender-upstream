@@ -1,0 +1,243 @@
+# Copyright (C) 2025 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+#
+# SPDX-FileCopyrightText: 2025, 2026 Emir SARI <emir_sari@îcloud.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-10 03:19+0000\n"
+"PO-Revision-Date: 2026-03-02 11:42+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 25.12.2\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Emir SARI"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "emir_sari@icloud.com"
+
+#: main.cpp:52
+#, kde-format
+msgid "The user agent to browse with."
+msgstr "Tarama yapılacak kullanıcı aracısı"
+
+#: main.cpp:54
+#, kde-format
+msgid "The name of the web app"
+msgstr "Web uygulamasının adı"
+
+#: main.cpp:57
+#, kde-format
+msgid "link of website to launch"
+msgstr "Başlatılacak web sitesinin bağlantısı"
+
+#: main.cpp:74
+#, kde-format
+msgid "Webview"
+msgstr "Web Görünümü"
+
+#: main.cpp:76
+#, kde-format
+msgid "Plasma Bigscreen Webapp runtime"
+msgstr "Plasma BüyükEkran web uygulaması çalışma zamanı"
+
+#: main.cpp:78
+#, kde-format
+msgid "© 2025 Plasma developers"
+msgstr "© 2025 Plasma Geliştiricileri"
+
+#: qml/WebView.qml:190
+#, kde-format
+msgctxt "@info:status"
+msgid "Entered Full Screen mode"
+msgstr "Tam ekran kipine girildi"
+
+#: qml/WebView.qml:191
+#, kde-format
+msgctxt "@action:button"
+msgid "Exit Full Screen (Esc)"
+msgstr "Tam Ekrandan Çık (Esc)"
+
+#: qml/WebView.qml:304
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Play"
+msgstr "Çal/Oynat"
+
+#: qml/WebView.qml:305
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pause"
+msgstr "Duraklat"
+
+#: qml/WebView.qml:312
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unmute"
+msgstr "Sesi Aç"
+
+#: qml/WebView.qml:313
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Mute"
+msgstr "Sesi Kapat"
+
+#: qml/WebView.qml:323
+#, kde-format
+msgctxt "@label"
+msgid "Speed"
+msgstr "Hız"
+
+#: qml/WebView.qml:346
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Loop"
+msgstr "Döngü"
+
+#: qml/WebView.qml:353
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Exit Fullscreen"
+msgstr "Tam Ekrandan Çık"
+
+#: qml/WebView.qml:353
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Enter Fullscreen"
+msgstr "Tam Ekrana Gir"
+
+#: qml/WebView.qml:366
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Controls"
+msgstr "Denetimleri Gizle"
+
+#: qml/WebView.qml:367
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Controls"
+msgstr "Denetimleri Göster"
+
+#: qml/WebView.qml:375
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Video"
+msgstr "Video Aç"
+
+#: qml/WebView.qml:375
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Audio"
+msgstr "Ses Aç"
+
+#: qml/WebView.qml:376
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Video in New Tab"
+msgstr "Videoyu Yeni Sekmede Aç"
+
+#: qml/WebView.qml:376
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Audio in New Tab"
+msgstr "Sesi Yeni Sekmede Aç"
+
+#: qml/WebView.qml:384
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Video"
+msgstr "Videoyu Kaydet"
+
+#: qml/WebView.qml:390
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Video Link"
+msgstr "Video Bağlantısını Kopyala"
+
+#: qml/WebView.qml:396
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Image"
+msgstr "Görsel Aç"
+
+#: qml/WebView.qml:396
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Image in New Tab"
+msgstr "Görseli Yeni Sekmede Aç"
+
+#: qml/WebView.qml:404
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Image"
+msgstr "Görseli Kaydet"
+
+#: qml/WebView.qml:410
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Image"
+msgstr "Görseli Kopyala"
+
+#: qml/WebView.qml:416
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Image Link"
+msgstr "Görsel Bağlantısını Kopyala"
+
+#: qml/WebView.qml:422
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link"
+msgstr "Bağlantı Aç"
+
+#: qml/WebView.qml:422
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link in New Window"
+msgstr "Bağlantıyı Yeni Sekmede Aç"
+
+#: qml/WebView.qml:430
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Link"
+msgstr "Bağlantıyı Kaydet"
+
+#: qml/WebView.qml:436
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link"
+msgstr "Bağlantıyı Kopyala"
+
+#: qml/WebView.qml:443
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Kopyala"
+
+#: qml/WebView.qml:449
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Kes"
+
+#: qml/WebView.qml:455
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Yapıştır"
+
+#: webprofile.cpp:48
+#, kde-format
+msgid "Open"
+msgstr "Aç"

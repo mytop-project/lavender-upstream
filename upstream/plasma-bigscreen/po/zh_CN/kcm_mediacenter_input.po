@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeorg\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-29 00:47+0000\n"
+"PO-Revision-Date: 2026-06-08 19:02\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /kf6-stable/messages/plasma-bigscreen/kcm_mediacenter_input."
+"pot\n"
+"X-Crowdin-File-ID: 60471\n"
+
+#: ui/GameControllerSidebar.qml:36
+#, kde-format
+msgid "System navigation"
+msgstr "系统导航"
+
+#: ui/GameControllerSidebar.qml:51
+#, kde-format
+msgid "START button when suppressed"
+msgstr "START 键在阻止输入时有效"
+
+#: ui/GameControllerSidebar.qml:52
+#, kde-format
+msgid ""
+"Handle the START button even when input is suppressed (may conflict with "
+"some apps)"
+msgstr "即使阻止了输入，也处理 START 按钮 (可能与某些应用冲突)"
+
+#: ui/main.qml:17
+#, kde-format
+msgid "Input"
+msgstr "输入"
+
+#: ui/main.qml:105
+#, kde-format
+msgid "Input daemon is not running"
+msgstr "输入守护进程没有运行"
+
+#: ui/main.qml:106
+#, kde-format
+msgid ""
+"Controller and remote settings are only available when plasma-bigscreen-"
+"inputhandler is running"
+msgstr "游戏控制器和遥控器仅在 plasma-bigscreen-inputhandler 运行时可用"
+
+#: ui/main.qml:112
+#, kde-format
+msgid "System Navigation"
+msgstr "系统导航"
+
+#: ui/main.qml:113
+#, kde-format
+msgid ""
+"Navigate the system interface with connected controllers/remotes (apps can "
+"always still use them directly)"
+msgstr ""
+"使用连接的游戏控制器/遥控器进行系统界面导航 (应用仍然可以直接使用这些设备)"
+
+#: ui/main.qml:130
+#, kde-format
+msgid "TV remote"
+msgstr "电视遥控器"
+
+#: ui/main.qml:131
+#, kde-format
+msgid "Navigate the system interface with the connected TV remote (CEC)"
+msgstr "使用连接的电视遥控器进行系统界面导航 (CEC)"
+
+#: ui/main.qml:150
+#, kde-format
+msgid "Game Controllers"
+msgstr "游戏控制器"
+
+#: ui/main.qml:160
+#, kde-format
+msgid "Game controllers"
+msgstr "游戏控制器"
+
+#: ui/main.qml:161
+#, kde-format
+msgid "Use connected game controllers for system navigation"
+msgstr "使用连接的游戏控制器进行系统界面导航"
+
+#: ui/main.qml:180
+#, kde-format
+msgid "Automatic input suppression"
+msgstr "自动阻止输入"
+
+#: ui/main.qml:181
+#, kde-format
+msgid "Stop controller navigation while another app is using a controller"
+msgstr "在另一个应用正在使用控制器时停止游戏控制器导航操作"
+
+#: ui/main.qml:201
+#, kde-format
+msgid "No controllers connected"
+msgstr "没有连接游戏控制器"
+
+#: ui/main.qml:202
+#, kde-format
+msgid "Connect a game controller"
+msgstr "连接游戏控制器"

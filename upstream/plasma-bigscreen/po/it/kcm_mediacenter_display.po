@@ -1,0 +1,87 @@
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+# SPDX-FileCopyrightText: 2024-2026 Vincenzo Reale <smart2128vr@gmail.com>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 02:59+0000\n"
+"PO-Revision-Date: 2026-08-26 15:17+0200\n"
+"Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
+"Language-Team: Italian <kde-i18n-it@kde.org>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.0\n"
+
+#: ui/ConfirmDialog.qml:16
+#, kde-format
+msgid "Keep display configuration?"
+msgstr "Vuoi mantenere la configurazione dello schermo?"
+
+#: ui/ConfirmDialog.qml:62
+#, kde-format
+msgid "Will revert to previous configuration in %1 second."
+msgid_plural "Will revert to previous configuration in %1 seconds."
+msgstr[0] "La configurazione precedente sarà ripristinata in %1 secondo."
+msgstr[1] "La configurazione precedente sarà ripristinata in %1 secondi."
+
+#: ui/main.qml:22
+#, kde-format
+msgid "Display Configuration"
+msgstr "Configurazione dello schermo"
+
+#: ui/main.qml:42
+#, kde-format
+msgid "Selected display"
+msgstr "Schermo selezionato"
+
+#: ui/main.qml:74
+#, kde-format
+msgid "Display %1"
+msgstr "Schermo %1"
+
+#: ui/main.qml:82
+#, kde-format
+msgid "Enabled"
+msgstr "Abilitato"
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Screen mode (Resolution & Refresh Rate)"
+msgstr "Modalità schermo (risoluzione e frequenza di aggiornamento)"
+
+#: ui/main.qml:137 ui/ScaleDialog.qml:21
+#, kde-format
+msgid "Scale"
+msgstr "Scala"
+
+#: ui/main.qml:138 ui/ScaleDialog.qml:54
+#, kde-format
+msgctxt "Scale percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#~ msgid "New Resolution"
+#~ msgstr "Nuova risoluzione"
+
+#~ msgid "Accept"
+#~ msgstr "Accetta"
+
+#~ msgid "Cancel"
+#~ msgstr "Annulla"
+
+#~ msgid "Resolution: "
+#~ msgstr "Risoluzione: "
+
+#~ msgid "Refresh Rate: "
+#~ msgstr "Frequenza di aggiornamento: "
+
+#~ msgid "Mode: "
+#~ msgstr "Modalità: "
+
+#~ msgid "Available Resolutions"
+#~ msgstr "Risoluzioni disponibili"

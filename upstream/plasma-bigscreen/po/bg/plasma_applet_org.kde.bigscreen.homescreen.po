@@ -1,0 +1,258 @@
+# Bulgarian translations for plasma-bigscreen package.
+# Copyright (C) 2022 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+#
+# Automatically generated, 2022.
+# SPDX-FileCopyrightText: 2022, 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 03:02+0000\n"
+"PO-Revision-Date: 2026-10-28 16:34+0200\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
+"Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#: contents/ui/FavoritesManager.qml:20 contents/ui/indicators/Favorites.qml:17
+#, kde-format
+msgid "Edit Home Screen"
+msgstr "Редактиране на началния екран"
+
+#: contents/ui/FavoritesManager.qml:144
+#: contents/ui/launcher/LauncherHome.qml:164
+#, kde-format
+msgid "Favorites"
+msgstr "Предпочитани"
+
+#: contents/ui/FavoritesManager.qml:144 contents/ui/FavoritesManager.qml:294
+#, kde-format
+msgid "Launcher Sections"
+msgstr "Секции на стартовото меню"
+
+#: contents/ui/FavoritesManager.qml:224
+#, kde-format
+msgid "Add Favorites"
+msgstr "Добавяне в Предпочитани"
+
+#: contents/ui/FavoritesManager.qml:264
+#, kde-format
+msgid "Remove Favorites"
+msgstr "Премахване от Предпочитани"
+
+#: contents/ui/FavoritesManager.qml:308
+#, kde-format
+msgid "Show Recent"
+msgstr "Показване на Скорошни"
+
+#: contents/ui/FavoritesManager.qml:309
+#, kde-format
+msgid "Recently launched applications appear in a row on the home screen"
+msgstr ""
+"Наскоро стартираните приложения се се подреждат в хоризонтален ред на "
+"началния екран"
+
+#: contents/ui/FavoritesManager.qml:324
+#, kde-format
+msgid "Show Applications"
+msgstr "Показване на приложенията"
+
+#: contents/ui/FavoritesManager.qml:325
+#, kde-format
+msgid "Non-game applications appear in a row on the home screen"
+msgstr ""
+"Приложенията, които не са игри, се подреждат в хоризонтален ред на началния "
+"екран."
+
+#: contents/ui/FavoritesManager.qml:341
+#, kde-format
+msgid "Show Games"
+msgstr "Показване на игри"
+
+#: contents/ui/FavoritesManager.qml:342
+#, kde-format
+msgid "Applications in the Game category appear in a row on the home screen"
+msgstr ""
+"Приложенията в категория „Игри“ се изобразяват се подреждат в хоризонтален "
+"ред на началния екран"
+
+#: contents/ui/homeoverlay/ColumnActionsRow.qml:36
+#, kde-format
+msgid "Screenshot"
+msgstr "Снимка на екрана"
+
+#: contents/ui/homeoverlay/ColumnActionsRow.qml:50
+#, kde-format
+msgid "Audio"
+msgstr "Аудио"
+
+#: contents/ui/homeoverlay/ColumnActionsRow.qml:78
+#, kde-format
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: contents/ui/homeoverlay/ColumnActionsRow.qml:93
+#, kde-format
+msgid "Shutdown"
+msgstr "Изключване"
+
+#: contents/ui/homeoverlay/MainColumn.qml:165
+#, kde-format
+msgid "Home"
+msgstr "Начална страница"
+
+#: contents/ui/homeoverlay/MainColumn.qml:178
+#: contents/ui/indicators/Search.qml:16
+#, kde-format
+msgid "Search"
+msgstr "Търсене"
+
+#: contents/ui/homeoverlay/MainColumn.qml:195
+#, kde-format
+msgctxt "@action:button Opens an overview of all currently running apps"
+msgid "Tasks"
+msgstr "Задачи"
+
+#: contents/ui/homeoverlay/MainColumn.qml:218
+#, kde-format
+msgid "Controller"
+msgstr "Контролер"
+
+#: contents/ui/homeoverlay/MainColumn.qml:219
+#, kde-format
+msgid "Currently capturing keys…"
+msgstr "Засичане на бутони…"
+
+#: contents/ui/homeoverlay/MainColumn.qml:219
+#, kde-format
+msgid "Key capture off"
+msgstr "Засичането на бутони е изключено"
+
+#: contents/ui/homeoverlay/MainColumn.qml:237
+#, kde-format
+msgid "On-screen Keyboard"
+msgstr "Екранна клавиатура"
+
+#: contents/ui/homeoverlay/MainColumn.qml:256
+#: contents/ui/indicators/Settings.qml:18
+#, kde-format
+msgid "Settings"
+msgstr "Настройки"
+
+#: contents/ui/homeoverlay/TaskDelegate.qml:122
+#, kde-format
+msgid "Hold to close…"
+msgstr "Задръжте за затваряне…"
+
+#: contents/ui/homeoverlay/TasksView.qml:109
+#, kde-format
+msgctxt "As in: These apps are currently opened"
+msgid "Open Apps"
+msgstr "Отворени приложения"
+
+#: contents/ui/homeoverlay/TasksView.qml:160
+#, kde-format
+msgid "Close all apps"
+msgstr "Затваряне на всички приложения"
+
+#: contents/ui/indicators/Battery.qml:15
+#, kde-format
+msgid "Battery: %1%"
+msgstr "Батерия: %1% "
+
+#: contents/ui/indicators/KdeConnect.qml:20
+#, kde-format
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+#: contents/ui/indicators/PairWindow.qml:40
+#, kde-format
+msgid "Accept Pairing Request From %1?"
+msgstr "Приемане на заявка за сдвояване от %1?"
+
+#: contents/ui/indicators/Shutdown.qml:15
+#, kde-format
+msgid "Exit Bigscreen"
+msgstr "Излизане от Bigscreen"
+
+#: contents/ui/indicators/Shutdown.qml:15
+#, kde-format
+msgid "Power"
+msgstr "Захранване"
+
+#: contents/ui/indicators/Volume.qml:20
+#, kde-format
+msgid "Audio Settings"
+msgstr "Аудио настройки"
+
+#: contents/ui/indicators/Wifi.qml:19
+#, kde-format
+msgid "Internet Settings"
+msgstr "Настройки за интернет"
+
+#: contents/ui/launcher/delegates/IconDelegate.qml:275
+#, kde-format
+msgid "Running"
+msgstr "Изпълнява се"
+
+#: contents/ui/launcher/LauncherHome.qml:193
+#, kde-format
+msgid "Recent"
+msgstr "Скорошни"
+
+#: contents/ui/launcher/LauncherHome.qml:237
+#, kde-format
+msgid "Applications"
+msgstr "Приложения"
+
+#: contents/ui/launcher/LauncherHome.qml:270
+#, kde-format
+msgid "Games"
+msgstr "Игри"
+
+#: contents/ui/main.qml:122
+#, kde-format
+msgid "Controller added: %1"
+msgstr "Добавен е контролер: %1"
+
+#: contents/ui/main.qml:126
+#, kde-format
+msgid "Controller removed: %1"
+msgstr "Премахнат е контролер: %1"
+
+#: contents/ui/main.qml:130
+#, kde-format
+msgid "Remote added: %1"
+msgstr "Добавено е дистанционно: %1"
+
+#: contents/ui/main.qml:134
+#, kde-format
+msgid "Remote removed: %1"
+msgstr "Премахнато е дистанционно: %1"
+
+#: contents/ui/main.qml:138
+#, kde-format
+msgid "System taking over controller input"
+msgstr "Системата поема управлението на контролера"
+
+#: contents/ui/main.qml:141
+#, kde-format
+msgid "Application taking over controller input"
+msgstr "Приложението поема управлението на контролера"
+
+#: contents/ui/PowerManagementItem.qml:37
+#, kde-format
+msgctxt "@info"
+msgid "Plasma Bigscreen has enabled system-wide inhibition"
+msgstr "Plasma Bigscreen активира системно блокиране на спящия режим"
+
+#: contents/ui/search/SearchTextField.qml:24
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Търсене…"

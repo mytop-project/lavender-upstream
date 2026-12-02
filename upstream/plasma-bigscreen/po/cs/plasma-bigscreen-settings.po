@@ -1,0 +1,72 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+# SPDX-FileCopyrightText: 2026 Vít Pelčák <vit@pelcak.org>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-28 00:47+0000\n"
+"PO-Revision-Date: 2026-03-30 11:44+0200\n"
+"Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Vít Pelčák,Libor Filípek"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
+
+#: kcmslistmodel.cpp:112
+#, kde-format
+msgid "Desktop Settings"
+msgstr "Nastavení plochy"
+
+#: main.cpp:33
+#, kde-format
+msgid "Bigscreen Settings"
+msgstr "Nastavení Bigscreen"
+
+#: main.cpp:35
+#, kde-format
+msgid "Plasma Bigscreen Settings"
+msgstr "Nastavení Plasma Bigscreen"
+
+#: main.cpp:37
+#, kde-format
+msgid "© 2025 Plasma developers"
+msgstr "© 2025 Vývojáři Plasma"
+
+#: main.cpp:40
+#, kde-format
+msgid "Settings module to open"
+msgstr "Otevřít nastavení modulu"
+
+#: qml/ConfigWindowSidebar.qml:45
+#, kde-format
+msgid "Settings"
+msgstr "Nastavení"
+
+#: qml/ConfigWindowSidebar.qml:89
+#, kde-format
+msgid "Open desktop settings?"
+msgstr "Otevřít nastavení plochy?"
+
+#: qml/ConfigWindowSidebar.qml:94
+#, kde-format
+msgid ""
+"The desktop settings application does not support key navigation, a mouse "
+"may be required. However, it contains extra settings that may be useful."
+msgstr ""
+"Aplikace pro nastavení plochy nepodporuje ovládání pomocí kláves, může být "
+"tedy nutné použít myš. Obsahuje však další nastavení, která se mohou hodit."

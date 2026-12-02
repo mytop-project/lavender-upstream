@@ -1,0 +1,87 @@
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+# SPDX-FileCopyrightText: 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 02:59+0000\n"
+"PO-Revision-Date: 2026-10-05 15:23+0300\n"
+"Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
+"Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: ui/ConfirmDialog.qml:16
+#, kde-format
+msgid "Keep display configuration?"
+msgstr "Hyväksytäänkö näyttöasetukset?"
+
+#: ui/ConfirmDialog.qml:62
+#, kde-format
+msgid "Will revert to previous configuration in %1 second."
+msgid_plural "Will revert to previous configuration in %1 seconds."
+msgstr[0] "Edellinen asetus palautetaan %1 sekunnissa."
+msgstr[1] "Edellinen asetus palautetaan %1 sekunnissa."
+
+#: ui/main.qml:22
+#, kde-format
+msgid "Display Configuration"
+msgstr "Näyttöasetukset"
+
+#: ui/main.qml:42
+#, kde-format
+msgid "Selected display"
+msgstr "Valittu näyttö"
+
+#: ui/main.qml:74
+#, kde-format
+msgid "Display %1"
+msgstr "Näyttö %1"
+
+#: ui/main.qml:82
+#, kde-format
+msgid "Enabled"
+msgstr "Käytössä"
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Screen mode (Resolution & Refresh Rate)"
+msgstr "Näyttötila (tarkkuus ja virkistystaajuus)"
+
+#: ui/main.qml:137 ui/ScaleDialog.qml:21
+#, kde-format
+msgid "Scale"
+msgstr "Mittakaava"
+
+#: ui/main.qml:138 ui/ScaleDialog.qml:54
+#, kde-format
+msgctxt "Scale percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+#~ msgid "New Resolution"
+#~ msgstr "Uusi tarkkuus"
+
+#~ msgid "Accept"
+#~ msgstr "Hyväksy"
+
+#~ msgid "Cancel"
+#~ msgstr "Peru"
+
+#~ msgid "Resolution: "
+#~ msgstr "Tarkkuus:"
+
+#~ msgid "Refresh Rate: "
+#~ msgstr "Virkistystaajuus:"
+
+#~ msgid "Mode: "
+#~ msgstr "Tila:"
+
+#~ msgid "Available Resolutions"
+#~ msgstr "Käytettävissä olevat tarkkuudet"

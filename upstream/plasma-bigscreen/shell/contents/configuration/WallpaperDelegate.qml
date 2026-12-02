@@ -1,0 +1,21 @@
+/*
+    SPDX-FileCopyrightText: 2019 Marco Martin <mart@kde.org>
+
+    SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+import QtQuick 2.12
+import org.kde.plasma.core 2.0 as PlasmaCore
+
+import org.kde.kirigami as Kirigami
+import org.kde.bigscreen as Bigscreen
+
+Bigscreen.AbstractDelegate {
+    id: delegate
+    width: wallpapersView.cellWidth
+    height: wallpapersView.cellHeight
+
+    checked: wallpapersView.currentIndex === index
+
+    z: checked ? 2 : 0
+}

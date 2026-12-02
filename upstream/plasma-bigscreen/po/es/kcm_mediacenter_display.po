@@ -1,0 +1,67 @@
+# Spanish translations for kcm_mediacenter_display.po package.
+# Copyright (C) 2024-2026 This file is copyright:
+# This file is distributed under the same license as the plasma-bigscreen package.
+#
+# SPDX-FileCopyrightText: 2024-2026 Víctor Rodrigo Córdoba <vrcordoba@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_mediacenter_display\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 02:59+0000\n"
+"PO-Revision-Date: 2026-08-29 17:27+0100\n"
+"Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
+"Language-Team: Spanish <kde-l10n-es@kde.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: ui/ConfirmDialog.qml:16
+#, kde-format
+msgid "Keep display configuration?"
+msgstr "¿Mantener configuración de visualización?"
+
+#: ui/ConfirmDialog.qml:62
+#, kde-format
+msgid "Will revert to previous configuration in %1 second."
+msgid_plural "Will revert to previous configuration in %1 seconds."
+msgstr[0] "Retornará a la configuración previa en %1 segundo."
+msgstr[1] "Retornará a la configuración previa en %1 segundos."
+
+#: ui/main.qml:22
+#, kde-format
+msgid "Display Configuration"
+msgstr "Configuración de visualización"
+
+#: ui/main.qml:42
+#, kde-format
+msgid "Selected display"
+msgstr "Pantalla seleccionada"
+
+#: ui/main.qml:74
+#, kde-format
+msgid "Display %1"
+msgstr "Pantalla %1"
+
+#: ui/main.qml:82
+#, kde-format
+msgid "Enabled"
+msgstr "Activada"
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Screen mode (Resolution & Refresh Rate)"
+msgstr "Modo de pantalla (Resolución y tasa de refresco)"
+
+#: ui/main.qml:137 ui/ScaleDialog.qml:21
+#, kde-format
+msgid "Scale"
+msgstr "Escala"
+
+#: ui/main.qml:138 ui/ScaleDialog.qml:54
+#, kde-format
+msgctxt "Scale percentage"
+msgid "%1%"
+msgstr "%1%"
