@@ -1,0 +1,391 @@
+# Translation of kcm_energyinfo.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2015, 2016.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_energyinfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-29 03:08+0000\n"
+"PO-Revision-Date: 2026-10-03 22:09+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: ui/Graph.qml:180
+#, kde-format
+msgctxt "@info:status"
+msgid "No history information for this time span"
+msgstr "Нема података историјата за овај временски распон"
+
+#: ui/main.qml:31 ui/main.qml:243
+#, kde-format
+msgid "Battery"
+msgstr "Батерија"
+
+#: ui/main.qml:33
+#, kde-format
+msgid "Rechargeable"
+msgstr "Пуњива"
+
+#: ui/main.qml:34
+#, kde-format
+msgid "Charge state"
+msgstr "Попуњеност"
+
+#: ui/main.qml:35
+#, kde-format
+msgid "Current charge"
+msgstr "Тренутна попуњеност"
+
+#: ui/main.qml:36
+#, kde-format
+msgid "Health"
+msgstr "Здравље"
+
+#: ui/main.qml:37
+#, kde-format
+msgid "Charge Cycles"
+msgstr "Циклуси пуњења"
+
+#: ui/main.qml:38
+#, kde-format
+msgid "Vendor"
+msgstr "Издавач"
+
+#: ui/main.qml:39
+#, kde-format
+msgid "Model"
+msgstr "Модел"
+
+#: ui/main.qml:40
+#, kde-format
+msgid "Serial Number"
+msgstr "Серијски број"
+
+#: ui/main.qml:41
+#, kde-format
+msgid "Technology"
+msgstr "Технологија"
+
+#: ui/main.qml:45
+#, kde-format
+msgid "Energy"
+msgstr "Енергија"
+
+#: ui/main.qml:47
+#, kde-format
+msgctxt "current power draw from the battery in W"
+msgid "Consumption"
+msgstr "Потрошња"
+
+#: ui/main.qml:47
+#, kde-format
+msgctxt "Watt"
+msgid "W"
+msgstr "W"
+
+#: ui/main.qml:48
+#, kde-format
+msgid "Voltage"
+msgstr "Напон"
+
+#: ui/main.qml:48
+#, kde-format
+msgctxt "Volt"
+msgid "V"
+msgstr "V"
+
+#: ui/main.qml:49
+#, kde-format
+msgid "Remaining energy"
+msgstr "Преостала енергија"
+
+#: ui/main.qml:49 ui/main.qml:50 ui/main.qml:51
+#, kde-format
+msgctxt "Watt-hours"
+msgid "Wh"
+msgstr "Wh"
+
+#: ui/main.qml:50
+#, kde-format
+msgid "Last full charge"
+msgstr "Последње пуно пуњење"
+
+#: ui/main.qml:51
+#, kde-format
+msgid "Original charge capacity"
+msgstr "Првобитни капацитет"
+
+#: ui/main.qml:55
+#, kde-format
+msgid "Environment"
+msgstr "Окружење"
+
+# >> @item sensor description
+#: ui/main.qml:57
+#, kde-format
+msgid "Temperature"
+msgstr "Температура"
+
+# >> @item
+#: ui/main.qml:70
+#, kde-format
+msgctxt ""
+"@info:label The battery has a certain capability, such as `Rechargeable:`"
+msgid "Yes"
+msgstr "да"
+
+# >> @item
+#: ui/main.qml:71
+#, kde-format
+msgctxt ""
+"@info:label The battery doesn't have a certain capability, such as "
+"`Rechargeable:`"
+msgid "No"
+msgstr "не"
+
+#: ui/main.qml:75
+#, kde-format
+msgctxt "%1 is a percentage value"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:81
+#, kde-format
+msgctxt "%1 is value, %2 is unit"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ui/main.qml:88
+#, kde-format
+msgctxt "Degree Celsius"
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: ui/main.qml:96
+#, kde-format
+msgid "Not charging"
+msgstr "Не пуни се"
+
+#: ui/main.qml:97
+#, kde-format
+msgid "Charging"
+msgstr "Пуни се"
+
+#: ui/main.qml:98
+#, kde-format
+msgid "Discharging"
+msgstr "Празни се"
+
+#: ui/main.qml:99
+#, kde-format
+msgid "Fully charged"
+msgstr "Скроз пуна"
+
+#: ui/main.qml:105
+#, kde-format
+msgid "Lithium ion"
+msgstr "Литијум-јонска"
+
+#: ui/main.qml:106
+#, kde-format
+msgid "Lithium polymer"
+msgstr "Литијум-полимерска"
+
+#: ui/main.qml:107
+#, kde-format
+msgid "Lithium iron phosphate"
+msgstr "Литијум-гвожђе-фосфатна"
+
+#: ui/main.qml:108
+#, kde-format
+msgid "Lead acid"
+msgstr "Олово-киселинска"
+
+#: ui/main.qml:109
+#, kde-format
+msgid "Nickel cadmium"
+msgstr "Никл‑кадмијумска"
+
+#: ui/main.qml:110
+#, kde-format
+msgid "Nickel metal hydride"
+msgstr "Никл‑металхидридна"
+
+#: ui/main.qml:111
+#, kde-format
+msgid "Unknown technology"
+msgstr "Непозната технологија"
+
+#: ui/main.qml:127
+#, kde-format
+msgctxt "@info:status"
+msgid "No energy information available on this system"
+msgstr "Нема података о енергији на овом систему"
+
+#: ui/main.qml:228
+#, kde-format
+msgid "PDA Battery"
+msgstr "ПДА батерија"
+
+#: ui/main.qml:229
+#, kde-format
+msgid "UPS Battery"
+msgstr "УПС батерија"
+
+#: ui/main.qml:230
+#, kde-format
+msgid "Internal Battery"
+msgstr "Унутрашња батерија"
+
+#: ui/main.qml:231
+#, kde-format
+msgid "Mouse Battery"
+msgstr "Батерија миша"
+
+#: ui/main.qml:232
+#, kde-format
+msgid "Keyboard Battery"
+msgstr "Батерија тастатуре"
+
+#: ui/main.qml:233
+#, kde-format
+msgid "Keyboard/Mouse Battery"
+msgstr "Батерија тастатуре/миша"
+
+#: ui/main.qml:234
+#, kde-format
+msgid "Camera Battery"
+msgstr "Батерија фотоапарата"
+
+#: ui/main.qml:235
+#, kde-format
+msgid "Phone Battery"
+msgstr "Батерија телефона"
+
+#: ui/main.qml:236
+#, kde-format
+msgid "Monitor Battery"
+msgstr "Батерија монитора"
+
+#: ui/main.qml:237
+#, kde-format
+msgid "Gaming Input Battery"
+msgstr "Батерија контролора за игре"
+
+#: ui/main.qml:238
+#, kde-format
+msgid "Bluetooth Battery"
+msgstr "Блутут батерија"
+
+#: ui/main.qml:239
+#, kde-format
+msgid "Tablet Battery"
+msgstr "Батерија таблице"
+
+#: ui/main.qml:240
+#, kde-format
+msgid "Headphone Battery"
+msgstr "Батерија слушалица"
+
+#: ui/main.qml:241
+#, kde-format
+msgid "Headset Battery"
+msgstr "Батерија слушалица са микрофоном"
+
+#: ui/main.qml:242
+#, kde-format
+msgid "Touchpad Battery"
+msgstr "Батерија додирника"
+
+#: ui/main.qml:273
+#, kde-format
+msgctxt "Battery charge percentage"
+msgid "%1% (Charging)"
+msgstr "%1% (пуни се)"
+
+#: ui/main.qml:274
+#, kde-format
+msgctxt "Battery charge percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:314
+#, kde-format
+msgctxt "A format string with %1 as the short symbol for Watt"
+msgid "%.0f %1"
+msgstr "%.0f %1"
+
+#: ui/main.qml:315
+#, kde-format
+msgctxt "A format string with %1 as the percentage symbol '%'"
+msgid "%.0f %1"
+msgstr "%.0f %1"
+
+#: ui/main.qml:334
+#, kde-format
+msgid "Charge Percentage"
+msgstr "Проценат попуњености"
+
+#: ui/main.qml:344
+#, kde-format
+msgid "Energy Consumption"
+msgstr "Потрошња енергије"
+
+#: ui/main.qml:360
+#, kde-format
+msgid "Last hour"
+msgstr "Претходног сата"
+
+#: ui/main.qml:361
+#, kde-format
+msgid "Last 2 hours"
+msgstr "Претходна 2 сата"
+
+#: ui/main.qml:362
+#, kde-format
+msgid "Last 12 hours"
+msgstr "Претходних 12 сати"
+
+#: ui/main.qml:363
+#, kde-format
+msgid "Last 24 hours"
+msgstr "Претходних 24 сата"
+
+#: ui/main.qml:364
+#, kde-format
+msgid "Last 48 hours"
+msgstr "Претходних 48 сати"
+
+#: ui/main.qml:365
+#, kde-format
+msgid "Last 7 days"
+msgstr "Претходних 7 дана"
+
+#: ui/main.qml:373
+#, kde-format
+msgid "Timespan"
+msgstr "Временски распон"
+
+#: ui/main.qml:374
+#, kde-format
+msgid "Timespan of data to display"
+msgstr "Временски распон за приказ података"
+
+#: ui/main.qml:380
+#, kde-format
+msgid "Refresh"
+msgstr "Освежи"
+
+#: ui/main.qml:439
+#, kde-format
+msgid "%1:"
+msgstr "%1:"
