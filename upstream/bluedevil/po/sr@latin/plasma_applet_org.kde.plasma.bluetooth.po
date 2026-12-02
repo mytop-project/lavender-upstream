@@ -1,0 +1,325 @@
+# Translation of plasma_applet_org.kde.plasma.bluetooth.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2015, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.bluetooth\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-28 00:47+0000\n"
+"PO-Revision-Date: 2026-09-30 23:00+0200\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: devicesproxymodel.cpp:51
+#, kde-format
+msgctxt "@title:column Blocked Bluetooth devices"
+msgid "Blocked"
+msgstr "Blokirani"
+
+#: devicesproxymodel.cpp:54
+#, kde-format
+msgctxt "@title:column Connected Bluetooth devices"
+msgid "Connected"
+msgstr "Povezani"
+
+#: devicesproxymodel.cpp:56
+#, kde-format
+msgctxt "@title:column Available but not connected Bluetooth devices"
+msgid "Available"
+msgstr "Dostupni"
+
+#: devicesstateproxymodel.cpp:288
+#, kde-format
+msgctxt "@label %1 is the name of a Bluetooth device"
+msgid "Could not connect to device “%1”"
+msgstr "Ne mogu da se povežem sa uređajem „%1“"
+
+#: devicesstateproxymodel.cpp:303
+#, kde-format
+msgctxt "Notification when the connection failed due to Failed:HostIsDown"
+msgid "The device is unreachable"
+msgstr "Uređaj je nedostupan"
+
+#: devicesstateproxymodel.cpp:304
+#, kde-format
+msgctxt "Notification when the connection failed due to Failed"
+msgid "Connection to the device failed"
+msgstr "Povezivanje sa uređajem propalo"
+
+#: devicesstateproxymodel.cpp:307
+#, kde-format
+msgctxt "Notification when the connection failed due to NotReady"
+msgid "The device is not ready"
+msgstr "Uređaj nije spreman"
+
+#: qml/DeviceItem.qml:40
+#, kde-format
+msgid "Disconnect"
+msgstr "Prekini vezu"
+
+#: qml/DeviceItem.qml:40
+#, kde-format
+msgid "Connect"
+msgstr "Poveži se"
+
+#: qml/DeviceItem.qml:51
+#, kde-format
+msgid "Browse Files"
+msgstr "Pregledaj fajlove"
+
+#: qml/DeviceItem.qml:62
+#, kde-format
+msgid "Send File"
+msgstr "Pošalji fajl"
+
+#: qml/DeviceItem.qml:71
+#, kde-format
+msgctxt "@action:button Forget a Bluetooth device"
+msgid "Forget"
+msgstr "Zaboravi"
+
+#: qml/DeviceItem.qml:117
+#, kde-format
+msgid "Copy"
+msgstr "Kopiraj"
+
+#: qml/DeviceItem.qml:213
+#, kde-format
+msgid "Yes"
+msgstr "da"
+
+#: qml/DeviceItem.qml:213
+#, kde-format
+msgid "No"
+msgstr "ne"
+
+#: qml/DeviceItem.qml:219
+#, kde-format
+msgctxt "@label %1 is human-readable adapter name, %2 is HCI"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/DeviceItem.qml:227
+#, kde-format
+msgid "Remote Name"
+msgstr "Udaljeno ime"
+
+#: qml/DeviceItem.qml:231
+#, kde-format
+msgid "Address"
+msgstr "Adresa"
+
+#: qml/DeviceItem.qml:234
+#, kde-format
+msgid "Paired"
+msgstr "Uparen"
+
+#: qml/DeviceItem.qml:237
+#, kde-format
+msgid "Trusted"
+msgstr "Pouzdan"
+
+#: qml/DeviceItem.qml:240
+#, kde-format
+msgid "Adapter"
+msgstr "Adapter"
+
+# >> The device is connecting.
+#: qml/DeviceItem.qml:248
+#, kde-format
+msgid "Connecting"
+msgstr "Povezuje se"
+
+#: qml/DeviceItem.qml:250
+#, kde-format
+msgid "Disconnecting"
+msgstr "Prekidam vezu"
+
+#: qml/DeviceItem.qml:256
+#, kde-format
+msgid "Connection failed"
+msgstr "Povezivanje propalo"
+
+#: qml/DeviceItem.qml:260 qml/main.qml:74 qml/main.qml:83
+#, kde-format
+msgid "%1% Battery"
+msgstr "Baterija na %1%"
+
+#: qml/DeviceItem.qml:265
+#, kde-format
+msgid "Headset"
+msgstr "Slušalice sa mikrofonom"
+
+#: qml/DeviceItem.qml:271
+#, kde-format
+msgid "Audio device"
+msgstr "Audio uređaj"
+
+#: qml/DeviceItem.qml:275
+#, kde-format
+msgid "Keyboard"
+msgstr "Tastatura"
+
+#: qml/DeviceItem.qml:278
+#, kde-format
+msgid "Mouse"
+msgstr "Miš"
+
+#: qml/DeviceItem.qml:281
+#, kde-format
+msgid "Joypad"
+msgstr "Džojped"
+
+#: qml/DeviceItem.qml:284
+#, kde-format
+msgid "Drawing tablet"
+msgstr "Grafička tablica"
+
+#: qml/DeviceItem.qml:288
+#, kde-format
+msgid "Phone"
+msgstr "Telefon"
+
+#: qml/DeviceItem.qml:291
+#, kde-format
+msgid "Camera"
+msgstr "Fotoaparat"
+
+#: qml/DeviceItem.qml:294
+#, kde-format
+msgid "Printer"
+msgstr "Štampač"
+
+#: qml/DeviceItem.qml:301
+#, kde-format
+msgid "File transfer"
+msgstr "Prenos fajlova"
+
+#: qml/DeviceItem.qml:304
+#, kde-format
+msgid "Send file"
+msgstr "Slanje fajla"
+
+#: qml/DeviceItem.qml:307
+#, kde-format
+msgid "Input"
+msgstr "Ulaz"
+
+#: qml/DeviceItem.qml:310
+#, kde-format
+msgid "Audio"
+msgstr "Audio"
+
+#: qml/DeviceItem.qml:313
+#, kde-format
+msgid "Network"
+msgstr "Mreža"
+
+#: qml/DeviceItem.qml:318
+#, kde-format
+msgid "Other device"
+msgstr "Drugi uređaj"
+
+#: qml/FullRepresentation.qml:80
+#, kde-format
+msgid "Enable"
+msgstr "Uključi"
+
+#: qml/FullRepresentation.qml:156
+#, kde-format
+msgid "No Bluetooth adapters available"
+msgstr "Nema dostupnih bluetooth adaptera"
+
+#: qml/FullRepresentation.qml:158
+#, kde-format
+msgid "Bluetooth is disabled"
+msgstr "Bluetooth je isključen"
+
+#: qml/FullRepresentation.qml:160
+#, kde-format
+msgid "No devices paired"
+msgstr "Nema uparenih uređaja"
+
+#: qml/main.qml:51
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: qml/main.qml:55
+#, kde-format
+msgid "Bluetooth is disabled; middle-click to enable"
+msgstr "Bluetooth je isključen; srednji klik ga uključuje"
+
+#: qml/main.qml:59
+#, kde-format
+msgid "No adapters available"
+msgstr "Nema nijednog adaptera"
+
+#: qml/main.qml:61
+#, kde-format
+msgid "Bluetooth is offline"
+msgstr "Bluetooth je van veze"
+
+#: qml/main.qml:64
+#, kde-format
+msgid "Middle-click to disable Bluetooth"
+msgstr "Srednji klik isključuje Bluetooth"
+
+#: qml/main.qml:67
+#, kde-format
+msgid "No connected devices"
+msgstr "Nema povezanih uređaja"
+
+#: qml/main.qml:72
+#, kde-format
+msgid "%1 connected"
+msgstr "Povezano: %1"
+
+#: qml/main.qml:79
+#, kde-format
+msgctxt "Number of connected devices"
+msgid "%1 connected device"
+msgid_plural "%1 connected devices"
+msgstr[0] "%1 povezan uređaj"
+msgstr[1] "%1 povezana uređaja"
+msgstr[2] "%1 povezanih uređaja"
+msgstr[3] "%1 povezan uređaj"
+
+#: qml/main.qml:110
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Bluetooth"
+msgstr "Uključi Bluetooth"
+
+#: qml/main.qml:122
+#, kde-format
+msgctxt "@action:button"
+msgid "Pair Device…"
+msgstr "Upari uređaj…"
+
+#: qml/main.qml:130
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Show badge with number of connected devices"
+msgstr "Prikaži značku sa brojem povezanih uređaja"
+
+#: qml/main.qml:143
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure &Bluetooth…"
+msgstr "Podesi &Bluetooth…"
+
+#: qml/Toolbar.qml:73
+#, kde-format
+msgctxt "@action:button opens hamburger menu"
+msgid "More actions"
+msgstr "Više radnji"
