@@ -1,0 +1,38 @@
+LIST OF POSSIBLE PROVIDERS
+--------------------------
+
+* NASA Astronomy Picture of the Day (APOD) -----------  DONE
+https://apod.nasa.gov/apod/
+Note: sometimes, the webpage shows a YouTube video and picture cannot be fetched.
+
+* Flickr Interestingness  ----------------------------  DONE
+http://www.flickr.com/explore/interesting/
+API http://www.flickr.com/services/api/flickr.interestingness.getList.html
+
+* WCPoTD Wikimedia Commons Picture of The Day --------  DONE
+https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day
+
+* Today on Bing --------------------------------------- DONE
+https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1
+archive: https://bing.gifposter.com
+
+* Simon Stålenhag Wallpapers -------------------------- DONE
+https://github.com/a-andreyev/simonstalenhag-se-metadata/?tab=readme-ov-file
+
+* Wikipedia Picture of The Day
+http://en.wikipedia.org/wiki/Wikipedia:Picture_of_the_day#Including_the_POTD_on_your_user_page
+
+* NOAA
+Image Of the Day
+http://www.nnvl.noaa.gov/imageoftheday.php
+Recent posts have been mostly videos and animations.
+Note that this site might not be reliable with the current political turmoil in US research.
+
+* Earth.com POTD
+https://www.earth.com/gallery/images-of-the-day/
+
+* Copernicus.eu (ESA Earth obseervation) Image of the Day
+https://www.copernicus.eu/en/media/image-day
+
+* Astrobin.com Picture of the Day
+https://app.astrobin.com/explore/iotd-tp-archive#iotd
