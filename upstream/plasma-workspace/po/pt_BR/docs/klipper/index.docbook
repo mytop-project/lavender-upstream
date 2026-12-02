@@ -1,0 +1,521 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!ENTITY kappname "&klipper;">
+  <!ENTITY package "kdebase">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Brazilian-Portuguese "INCLUDE"
+> <!-- change language only here -->
+]>
+
+<book id="klipper" lang="&language;">
+<bookinfo>
+<title
+>Manual do &klipper; </title>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>09/09/2026</date>
+<releaseinfo
+>Plasma 6.8</releaseinfo>
+
+<abstract>
+<para
+>&klipper; é um utilitário de recortar e colar para área de transferência do &plasma;.</para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>Klipper</keyword>
+<keyword
+>kdebase</keyword>
+<keyword
+>área de transferência</keyword>
+</keywordset>
+</bookinfo>
+<chapter id="introduction">
+<title
+>Introdução</title>
+<para
+>O &klipper; é um utilitário de área de transferência do &plasma;. Ele armazena um histórico da área de transferência, e permite ligar tipos de conteúdo da área de transferência a ações de aplicativos. Por favor, comunique qualquer problema ou pedido de recurso no <ulink url="http://bugs.kde.org"
+>Sistema de rastreamento de bugs do KDE</ulink
+>.</para>
+</chapter>
+
+<chapter id="using-klipper">
+<title
+>Usando o &klipper;</title>
+
+<sect1 id="basic-usage">
+<title
+>Uso Básico</title>
+<para
+>Você pode usar o &klipper; na área de notificação como um widget do &plasma; ou como um aplicativo normal. Ambos compartilham a mesma funcionalidade, mas possuem uma interface diferente e mostram o último item do histórico ao passar o ponteiro do mouse sobre o ícone do &klipper; na área de notificação: </para>
+
+<screenshot>
+<screeninfo
+>O ícone do &klipper;.</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="screenshot.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>O ícone do &klipper;</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Para mostrar o histórico da área de transferência, clique no ícone do &klipper; na área de notificação.</para>
+
+<sect2 id="klipper-widget">
+<title
+>Widget do &klipper;</title>
+<screenshot>
+<screeninfo
+>O widget do &klipper;.</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="klipper-widget.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>O widget do &klipper;</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+<!-- TODO: Document starred functionality -->
+<para
+>Passe o ponteiro do mouse sobre um item para aparecerem quatro ícones, os quais lhe permitem efetuar uma ação, mostrar o código de barras, editar o conteúdo ou remover o item do histórico. Use o &spectacle; para capturar os códigos de barras e depois salvá-los. </para>
+
+<para
+>Você pode pesquisar no histórico da área de transferência digitando sua consulta no campo de pesquisa. Os resultados são atualizados à medida que você digita. Para limpar o histórico da área de transferência, clique no ícone à direita do campo de pesquisa. </para>
+
+<para
+>A ação <guilabel
+>Configurar área de transferência...</guilabel
+> no menu de contexto abre a <link linkend="preferences"
+>caixa de diálogo de configuração</link
+>. </para>
+
+</sect2>
+</sect1>
+
+<sect1 id="actions">
+<title
+>Ações</title>
+
+<para
+>O &klipper; pode realizar ações com o conteúdo da área de transferência, dependendo de ele corresponder a uma determinada expressão regular. Existe uma ação integrada que atua sobre endereços da web e arquivos. Ela permite enviar um endereço da web que comece com <quote
+>http://</quote
+> ou <quote
+>https://</quote
+> para um navegador, ou um arquivo — por exemplo, um <acronym
+>PDF</acronym
+> — para um aplicativo compatível, como o &okular;.</para>
+
+<para
+>Você pode criar suas próprias ações na página <guilabel
+>Configuração de ações</guilabel
+> da <link linkend="preferences"
+>janela de configurações</link
+>, onde também pode desativar a ação integrada por meio da opção <guilabel
+>Oferecer aplicativos para links e arquivos copiados</guilabel
+>. </para>
+
+<para
+>Você pode sempre acessar o menu de ações correspondente através de um botão ao lado do item no seu histórico. Também é possível optar por exibir um menu de ações sempre que um item for colocado na área de transferência, utilizando o atalho <guilabel
+>Menu de contexto de ação automática</guilabel
+> (que pode ser configurado na página <guilabel
+>Atalhos</guilabel
+>) ou marcando a opção <guilabel
+>Imediatamente após a seleção</guilabel
+> dentro de <guilabel
+>Mostrar menu de contexto de ações</guilabel
+>, na página <guilabel
+>Menu de ações</guilabel
+>. Nessa mesma página, através da opção <guilabel
+>Tempo para menu automático de ações</guilabel
+>, você também pode definir quanto tempo o menu automático leva para fechar sozinho caso nenhuma ação seja realizada.</para>
+
+<para
+>O conteúdo da área de transferência que corresponde a uma expressão regular também pode ser editado antes de executar uma ação sobre ele. Selecione <guimenuitem
+>Editar conteúdo...</guimenuitem
+> à direita do item da área de transferência, para que possa mudar o seu conteúdo na caixa de diálogo que aparece, antes de clicar no botão <guibutton
+>OK</guibutton
+> para executar a ação correspondente.</para>
+
+<para
+>Se você definir um atalho para <guilabel
+>Invocar manualmente a ação na área de transferência atual</guilabel
+>, pressionar esse atalho exibirá o menu pop-up apropriado.</para>
+
+</sect1>
+
+<sect1 id="clipboard-modes">
+<title
+>Comportamento da Área de Transferência/Seleção</title>
+
+<sect2 id="clipboard-modes-general">
+<title
+>Geral</title>
+<para
+>O &klipper; pode ser usado para configurar o comportamento da área de transferência e seleção no &plasma;. Para ajustar o comportamento deles, consulte <xref linkend="general-page"/>. </para>
+
+<note
+><para
+>Existem dois buffers separados de área de transferência: o de <quote
+>seleção</quote
+> e o da <quote
+>área de transferência</quote
+>. O texto é colocado no buffer de seleção simplesmente selecionando-o, e pode ser colado com o botão do meio do mouse. O texto deve ser explicitamente colocado no buffer da área de transferência selecionando-o e pressionado <keycombo
+>&Ctrl;<keycap
+>X</keycap
+> </keycombo
+> ou <keycombo
+>&Ctrl;<keycap
+>C</keycap
+> </keycombo
+>. O texto do buffer da área de transferência é colado usando o <keycombo
+>&Ctrl;<keycap
+>V</keycap
+> </keycombo
+> ou selecionando <guimenuitem
+>Colar</guimenuitem
+> no menu de contexto.</para>
+</note>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="preferences">
+<title
+>Configurando o &klipper;</title>
+
+<sect1 id="general-page">
+<title
+>Opções gerais</title>
+<note
+><para
+>As opções abaixo distinguem entre <emphasis
+>seleção</emphasis
+> e <emphasis
+>área de transferência</emphasis
+>. Para entender a diferença, consulte <xref linkend="clipboard-modes"/>. </para
+></note>
+
+
+<variablelist>
+
+<varlistentry
+><term
+><guilabel
+>Histórico da área de transferência: Salvar histórico entre sessões da área de trabalho</guilabel
+></term>
+<listitem
+><para
+>Alterna se o histórico da área de transferência é preservado ao fazer logoff ou desligar o computador.</para
+></listitem>
+</varlistentry>
+
+<varlistentry
+><term
+><guilabel
+>Tamanho do histórico</guilabel
+></term>
+<listitem
+><para
+>Configura o número de itens que serão armazenados no histórico da área de transferência. O valor pode estar entre 1 e 2048.</para
+></listitem>
+</varlistentry>
+
+<varlistentry
+><term
+><guilabel
+>Seleção e área de transferência: Manter a seleção e a área de transferência inalteradas</guilabel
+></term>
+<listitem
+><para
+>Quando ativada, esta opção mantém a seleção e a área de transferência iguais, de modo que qualquer seleção e área de transferência estejam imediatamente disponíveis para colar por qualquer meio. Se estiver desativada, a seleção ainda poderá ser salva no histórico da área de transferência (sujeito às opções abaixo), mas só poderá ser colada usando o botão do meio do mouse. </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Incluir no histórico: Texto selecionado com o ponteiro ou o teclado</guilabel
+></term>
+<listitem
+><para
+>Quando ativado, a seleção é salva no histórico. O conteúdo da área de transferência é sempre salvo. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Incluir no histórico: Dados de imagem copiados explicitamente</guilabel
+></term>
+<listitem
+><para
+>Quando essa opção está marcada, imagens copiadas como dados — como camadas e seleções copiadas em um editor de imagens, por exemplo — são salvas no histórico da área de transferência. Arquivos de imagem copiados de um gerenciador de arquivos são sempre salvos. No histórico, eles aparecem como imagens, mas tratam-se apenas de visualizações; internamente, são apenas nomes de arquivo. Capturas de tela salvas pelo &spectacle; também serão armazenadas se essa opção estiver configurada no programa. </para>
+</listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect1>
+
+<sect1 id="action-menu-page">
+<title
+>Menu de ações</title>
+
+<variablelist>
+
+<varlistentry>
+<term
+><guilabel
+>Para um item escolhido do histórico</guilabel
+></term>
+<listitem
+><para
+>Se esta opção estiver habilitada, selecionar um item do histórico fará com que o &klipper; exiba o menu de ações sobre este item, se necessário.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Tempo para menu automático de ações</guilabel
+></term>
+<listitem
+><para
+>Define quanto tempo o menu automático leva para fechar sozinho caso você não interaja com ele.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Remover espaços em branco</guilabel
+></term>
+<listitem
+><para
+>Se estiver selecionada, todos os caracteres em branco (espaços, tabulações, &etc;) no início e no fim do conteúdo da área de transferência serão removidos antes de passar o conteúdo da área de transferência para o aplicativo. O texto salvo no histórico não é afetado.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</sect1>
+
+<sect1 id="actions-configuration-page">
+<title
+>Configuração das ações</title>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Oferecer opções para links e arquivos copiados</guilabel
+></term>
+<listitem
+><para
+>Se selecionado, o menu de contexto oferece aplicativos capazes de abrir um arquivo ou link copiado (que comece com <quote
+>http://</quote
+> ou <quote
+>https://</quote
+>), mesmo quando não houver uma ação correspondente definida por você.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+>Editando Expressões/Ações</term>
+<listitem
+><para
+>Na página de <guilabel
+>Ações</guilabel
+>, dê um duplo-clique numa expressão regular ou ação que deseja editar ou selecione-a e pressione o botão <guibutton
+>Editar ação</guibutton
+>. Um diálogo aparecerá no qual o texto da expressão pode ser editado conforme você desejar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+>Adicionando Expressões/Ações</term>
+<listitem
+><para
+>Clique no botão <guibutton
+>Adicionar ação...</guibutton
+> para adicionar uma expressão regular para o &klipper; pesquisar. O &klipper; usa o <classname
+>QRegularExpression</classname
+> do &Qt;, que usa PCRE (Expressões Regulares Compatíveis com o Perl).</para>
+<para
+>Você pode adicionar uma descrição para o tipo da expressão regular (&eg; <quote
+>HTTP URL</quote
+>) através de um clique <mousebutton
+>esquerdo</mousebutton
+> na coluna <guilabel
+>Descrição</guilabel
+>.</para>
+
+<note
+><para
+>Você pode encontrar informações detalhadas sobre o uso de expressões regulares do <classname
+>QRegularExpression</classname
+> na <ulink url="https://doc.qt.io/qt-5/qregularexpression.html#details"
+>documentação do Qt</ulink
+>.</para
+></note>
+
+<para
+>Edita a expressão regular como descrito acima. Para adicionar o comando a ser executado, clique em <guimenuitem
+>Adicionar Comando</guimenuitem
+> e edite o comando na caixa de texto. Um duplo-clique no comando permitirá que você o edite.</para>
+
+<para
+>Observe que o <token
+>%s</token
+> na linha de comando é substituído pelo conteúdo da área de transferência, &eg; se sua definição de comando é <userinput
+><command
+>kwrite</command
+> <token
+>%s</token
+></userinput
+> e o conteúdo da área de transferência é <filename
+>/home/marcus/arquivotexto</filename
+>, o comando <userinput
+><command
+>kwrite</command
+> <filename
+>/home/marcus/arquivotexto</filename
+></userinput
+> será executado. Para incluir o <token
+>%s</token
+> na linha de comando, escape-o com uma barra invertida, como a seguir: <userinput
+>\%s</userinput
+>.</para>
+
+<para
+>As entradas <userinput
+><token
+>%0</token
+></userinput
+> até <userinput
+><token
+>%9</token
+></userinput
+> serão substituídas pelos textos correspondentes capturados do padrão de correspondência. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+
+<sect1 id="shortcuts-page">
+<title
+>Opções de Atalhos</title>
+
+<para
+>A página de atalhos permite mudar os atalhos de teclado que serão usado para acessar as funções do &klipper;. Você pode mudar o atalho para uma de três coisas:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Nenhum</guilabel
+></term>
+<listitem
+><para
+>A ação selecionada não será acessada diretamente do teclado</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Padrão</guilabel
+></term>
+<listitem
+><para
+>A ação selecionada usa a tecla padrão do &klipper;. Estas teclas estão relacionadas neste manual.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Personalizado</guilabel
+></term>
+<listitem
+><para
+>A ação selecionada será associada às teclas que você escolher.</para>
+<para
+>Para escolher uma tecla personalizada para ação que você selecionou, clique em <guilabel
+>Personalizado</guilabel
+> e então <guilabel
+>Nenhum</guilabel
+>. Agora digite a combinação desejada de teclas em seu teclado, como em qualquer aplicativo do &kde;. </para
+> </listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Se definir um atalho para <guilabel
+>Abrir o Klipper na posição do mouse</guilabel
+>, ao pressionar este atalho irá abrir o menu de contexto do &klipper; na posição do ponteiro do mouse, em vez da sua posição padrão (no Painel do &plasma;). É útil se você usar mais o mouse do que o teclado.</para>
+
+</sect1>
+</chapter>
+
+<chapter id="credits">
+<title
+>Créditos e licença</title>
+
+<para
+>&klipper; </para>
+<para
+>Programa copyright 1998 &Andrew.Stanley-Jones; <email
+>asj@cban.com</email
+> </para>
+<para
+>Direito de cópia do programa de 1998-2000 &Carsten.Pfeiffer; &Carsten.Pfeiffer.mail;</para>
+<para
+>Atualmente mantido pelos desenvolvedores do KDE &plasma;. </para>
+
+<para
+>Direito de cópia de documentação de 2000-2003, 2005 &Philip.Rodrigues; &Philip.Rodrigues.mail;</para>
+
+<para
+>Tradução de Marcus Gama <email
+>marcus.gama@kde.org</email
+> e André Marcelo Alvarenga <email
+>alvarenga@kde.org</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes: nil
+sgml-general-insert-case: lower
+sgml-indent-step: 0
+End:
+-->
+
+
+
+
+
+
+
+
+
+
