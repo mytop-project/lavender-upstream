@@ -1,0 +1,9 @@
+name: Commit hygiene
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  hygiene:
+    uses: mytop-project/droidtop-platforms/.github/workflows/commit-hygiene.yml@361b1c53c1bb7b05952f7dbc8fdea041675a793f
+    with:
+      first-parent: true
