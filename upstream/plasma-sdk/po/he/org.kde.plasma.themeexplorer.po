@@ -1,0 +1,363 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the plasma-sdk package.
+#
+# SPDX-FileCopyrightText: 2026 Yaron Shahrabani <sh.yaron@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-sdk\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:50+0000\n"
+"PO-Revision-Date: 2026-08-26 08:36+0300\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 26.04.3\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
+"n % 10 == 0) ? 2 : 3));\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "צוות התרגום של KDE ישראל"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kde-l10n-he@kde.org"
+
+#: src/main.cpp:31
+#, kde-format
+msgid "Plasma Theme Explorer"
+msgstr "סייר ערכות עיצוב של פלזמה"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "Explore and edit your Plasma themes"
+msgstr "סיור ועריכה בין ערכות העיצוב של הפלזמה שלך"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "The theme to open"
+msgstr "ערכת העיצוב לפתיחה"
+
+#: src/qml/ColorEditorDialog.qml:42
+#, kde-format
+msgid "Edit Colors"
+msgstr "עריכת צבעים"
+
+#: src/qml/ColorEditorDialog.qml:74
+#, kde-format
+msgid "Select Color"
+msgstr "בחירת צבע"
+
+#: src/qml/ColorEditorDialog.qml:104
+#, kde-format
+msgid "Normal text"
+msgstr "טקסט רגיל"
+
+#: src/qml/ColorEditorDialog.qml:110
+#, kde-format
+msgid "Link"
+msgstr "קישור"
+
+#: src/qml/ColorEditorDialog.qml:114
+#, kde-format
+msgid "Visited Link"
+msgstr "קישור בו ביקרת"
+
+#: src/qml/ColorEditorDialog.qml:137
+#, kde-format
+msgid "Complementary colors area:"
+msgstr "אזור צבעים משלימים:"
+
+#: src/qml/ColorEditorDialog.qml:152
+#, kde-format
+msgid "Label"
+msgstr "תווית"
+
+#: src/qml/ColorEditorDialog.qml:174
+#, kde-format
+msgid "Text color:"
+msgstr "צבע טקסט:"
+
+#: src/qml/ColorEditorDialog.qml:181
+#, kde-format
+msgid "Background color:"
+msgstr "צבע רקע:"
+
+#: src/qml/ColorEditorDialog.qml:188
+#, kde-format
+msgid "Highlight color:"
+msgstr "צבע הדגשה:"
+
+#: src/qml/ColorEditorDialog.qml:195
+#, kde-format
+msgid "Link color:"
+msgstr "צבע קישור:"
+
+#: src/qml/ColorEditorDialog.qml:202
+#, kde-format
+msgid "Visited link color:"
+msgstr "צבע קישור בו ביקרת:"
+
+#: src/qml/ColorEditorDialog.qml:210
+#, kde-format
+msgid "Button text color:"
+msgstr "צבע כתב כפתור:"
+
+#: src/qml/ColorEditorDialog.qml:217
+#, kde-format
+msgid "Button background color:"
+msgstr "צבע רקע כפתור:"
+
+#: src/qml/ColorEditorDialog.qml:224
+#, kde-format
+msgid "Button mouse over color:"
+msgstr "צבע מעבר עכבר על כפתור:"
+
+#: src/qml/ColorEditorDialog.qml:231
+#, kde-format
+msgid "Button focus color:"
+msgstr "צבע מיקוד כפתור:"
+
+#: src/qml/ColorEditorDialog.qml:239
+#, kde-format
+msgid "Text view text color:"
+msgstr "צבע כתב בתצוגת טקסט:"
+
+#: src/qml/ColorEditorDialog.qml:246
+#, kde-format
+msgid "Text view background color:"
+msgstr "צבע רקע בתצוגת טקסט:"
+
+#: src/qml/ColorEditorDialog.qml:253
+#, kde-format
+msgid "Text view mouse over color:"
+msgstr "צבע מעבר עכבר על תצוגת טקסט:"
+
+#: src/qml/ColorEditorDialog.qml:260
+#, kde-format
+msgid "Text view focus color:"
+msgstr "צבע מיקוד תצוגת טקסט:"
+
+#: src/qml/ColorEditorDialog.qml:268
+#, kde-format
+msgid "Complementary text color:"
+msgstr "צבע כתב משלים:"
+
+#: src/qml/ColorEditorDialog.qml:275
+#, kde-format
+msgid "Complementary background color:"
+msgstr "צבע רקע משלים:"
+
+#: src/qml/ColorEditorDialog.qml:282
+#, kde-format
+msgid "Complementary mouse over color:"
+msgstr "צבע מעבר עכבר על משלים:"
+
+#: src/qml/ColorEditorDialog.qml:289
+#, kde-format
+msgid "Complementary focus color:"
+msgstr "צבע מיקוד משלים:"
+
+#: src/qml/ColorEditorDialog.qml:301
+#, kde-format
+msgid "Ok"
+msgstr "אישור"
+
+#: src/qml/ColorEditorDialog.qml:306
+#, kde-format
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/qml/delegates/actionbutton.qml:38 src/qml/delegates/actionbutton.qml:42
+#: src/qml/delegates/checkmarks.qml:34 src/qml/delegates/checkmarks.qml:38
+#: src/qml/delegates/checkmarks.qml:42 src/qml/delegates/checkmarks.qml:46
+#, kde-format
+msgid "Option"
+msgstr "אפשרות"
+
+#: src/qml/delegates/button.qml:34
+#, kde-format
+msgid "ToolButton"
+msgstr "כפתור כלי"
+
+#: src/qml/delegates/button.qml:38 src/qml/fakecontrols/Button.qml:28
+#, kde-format
+msgid "Button"
+msgstr "כפתור"
+
+#: src/qml/delegates/tabbar.qml:32
+#, kde-format
+msgid "Tab1"
+msgstr "לשונית1"
+
+#: src/qml/delegates/tabbar.qml:35
+#, kde-format
+msgid "Tab2"
+msgstr "לשונית2"
+
+#: src/qml/delegates/tabbar.qml:38
+#, kde-format
+msgid "Tab3"
+msgstr "לשונית3"
+
+#: src/qml/delegates/textfield.qml:31
+#, kde-format
+msgid "Text"
+msgstr "טקסט"
+
+#: src/qml/fakecontrols/CheckBox.qml:69
+#, kde-format
+msgid "Checkbox"
+msgstr "תיבת סימון"
+
+#: src/qml/fakecontrols/LineEdit.qml:35
+#, kde-format
+msgid "Text input…"
+msgstr "קלט טקסט…"
+
+#: src/qml/Main.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Plasma Theme Explorer"
+msgstr "סייר ערכות עיצוב של פלזמה"
+
+#: src/qml/Main.qml:37
+#, kde-format
+msgid "New Theme…"
+msgstr "ערכת עיצוב חדשה…"
+
+#: src/qml/Main.qml:53
+#, kde-format
+msgid "Theme:"
+msgstr "ערכת עיצוב:"
+
+#: src/qml/Main.qml:64
+#, kde-format
+msgid "Open Folder"
+msgstr "פתיחת תיקייה"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Edit Metadata…"
+msgstr "עריכת נתוני־על…"
+
+#: src/qml/Main.qml:86
+#, kde-format
+msgid "Edit Colors…"
+msgstr "עריכת צבעים…"
+
+#: src/qml/Main.qml:99
+#, kde-format
+msgid "Help"
+msgstr "עזרה"
+
+#: src/qml/Main.qml:104
+#, kde-format
+msgid "Search…"
+msgstr "חיפוש…"
+
+#: src/qml/Main.qml:219
+#, kde-format
+msgid "Image path: %1"
+msgstr "נתיב לתמונה: %1"
+
+#: src/qml/Main.qml:224
+#, kde-format
+msgid "Description: %1"
+msgstr "תיאור: %1"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Missing from this theme"
+msgstr "חסר בערכת העיצוב הזאת"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Present in this theme"
+msgstr "קיים בערכת העיצוב הזאת"
+
+#: src/qml/Main.qml:234
+#, kde-format
+msgid "Show Margins"
+msgstr "הצגת גבולות"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Create with Editor…"
+msgstr "יצירה עם העורך…"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Open In Editor…"
+msgstr "פתיחה בעורך…"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "New Theme"
+msgstr "ערכת עיצוב חדשה"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Edit Theme"
+msgstr "עריכת ערכת עיצוב"
+
+#: src/qml/MetadataEditor.qml:55
+#, kde-format
+msgctxt "@info"
+msgid "Warning: don't change author or license for themes you don't own"
+msgstr "אזהרה: לא לשנות את היוצר או הרישיון לערכות עיצוב שאינן בבעלותך"
+
+#: src/qml/MetadataEditor.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "Theme Name:"
+msgstr "שם ערכת עיצוב:"
+
+#: src/qml/MetadataEditor.qml:82
+#, kde-format
+msgctxt "@info"
+msgid "This theme name already exists"
+msgstr "שם ערכת העיצוב הזה כבר קיים"
+
+#: src/qml/MetadataEditor.qml:91
+#, kde-format
+msgctxt "@label"
+msgid "Author:"
+msgstr "יצירה:"
+
+#: src/qml/MetadataEditor.qml:99
+#, kde-format
+msgctxt "@label"
+msgid "Email:"
+msgstr "דוא״ל:"
+
+#: src/qml/MetadataEditor.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "License:"
+msgstr "רישיון:"
+
+#: src/qml/MetadataEditor.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Website:"
+msgstr "אתר:"
+
+#~ msgid "OK"
+#~ msgstr "אישור"
+
+#~ msgid "This is a readonly, system wide installed theme"
+#~ msgstr "זאת ערכת עיצוב כלל־מערכתית לקריאה בלבד"
+
+#~ msgid "Preview:"
+#~ msgstr "תצוגה מקדימה:"
+
+#~ msgid "None"
+#~ msgstr "ללא"

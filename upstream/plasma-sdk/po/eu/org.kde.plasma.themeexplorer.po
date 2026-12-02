@@ -1,0 +1,373 @@
+# Translation for org.kde.plasma.themeexplorer.po to Euskara/Basque (eu).
+# Copyright (C) 2017-2026 This file is copyright:
+# This file is distributed under the same license as the plasma-sdk package.
+# SPDX-FileCopyrightText: 2026 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+#
+# Translators:
+# Osoitz <oelkoro@gmail.com>, 2017.
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2017, 2021, 2022, 2023, 2026.
+# Ander Elortondo <ander.elor@gmail.com>, 2017.
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-sdk\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:50+0000\n"
+"PO-Revision-Date: 2026-09-25 18:37+0200\n"
+"Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
+"Language-Team: Basque <kde-i18n-eu@kde.org>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.1\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Iñigo Salvador Azurmendi,Ander Elortondo"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "xalba@ni.eus,ander.elor@gmail.com"
+
+#: src/main.cpp:31
+#, kde-format
+msgid "Plasma Theme Explorer"
+msgstr "Plasma gaien esploratzailea"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "Explore and edit your Plasma themes"
+msgstr "Plasmako zure gaiak esploratu eta editatu"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "The theme to open"
+msgstr "Ireki beharreko gaia"
+
+#: src/qml/ColorEditorDialog.qml:42
+#, kde-format
+msgid "Edit Colors"
+msgstr "Editatu koloreak"
+
+#: src/qml/ColorEditorDialog.qml:74
+#, kde-format
+msgid "Select Color"
+msgstr "Hautatu kolorea"
+
+#: src/qml/ColorEditorDialog.qml:104
+#, kde-format
+msgid "Normal text"
+msgstr "Testu arrunta"
+
+#: src/qml/ColorEditorDialog.qml:110
+#, kde-format
+msgid "Link"
+msgstr "Esteka"
+
+#: src/qml/ColorEditorDialog.qml:114
+#, kde-format
+msgid "Visited Link"
+msgstr "Bisitatutako esteka"
+
+#: src/qml/ColorEditorDialog.qml:137
+#, kde-format
+msgid "Complementary colors area:"
+msgstr "Kolore osagarrien azalera:"
+
+#: src/qml/ColorEditorDialog.qml:152
+#, kde-format
+msgid "Label"
+msgstr "Etiketa"
+
+#: src/qml/ColorEditorDialog.qml:174
+#, kde-format
+msgid "Text color:"
+msgstr "Testuaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:181
+#, kde-format
+msgid "Background color:"
+msgstr "Atzeko planoaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:188
+#, kde-format
+msgid "Highlight color:"
+msgstr "Nabarmentzeko kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:195
+#, kde-format
+msgid "Link color:"
+msgstr "Estekaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:202
+#, kde-format
+msgid "Visited link color:"
+msgstr "Bisitatutako estekaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:210
+#, kde-format
+msgid "Button text color:"
+msgstr "Botoiko testuaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:217
+#, kde-format
+msgid "Button background color:"
+msgstr "Botoiaren atzeko planoaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:224
+#, kde-format
+msgid "Button mouse over color:"
+msgstr "Botoiaren kolorea sagua gainean duenean:"
+
+#: src/qml/ColorEditorDialog.qml:231
+#, kde-format
+msgid "Button focus color:"
+msgstr "Botoi fokudunaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:239
+#, kde-format
+msgid "Text view text color:"
+msgstr "Testu-ikuspegiko testu kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:246
+#, kde-format
+msgid "Text view background color:"
+msgstr "Testu-ikuspegiko atzeko planoko kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:253
+#, kde-format
+msgid "Text view mouse over color:"
+msgstr "Sagua testu-ikuspegi gainetiko kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:260
+#, kde-format
+msgid "Text view focus color:"
+msgstr "Testu-ikuspegi enfokatuaren kolorea:"
+
+#: src/qml/ColorEditorDialog.qml:268
+#, kde-format
+msgid "Complementary text color:"
+msgstr "Testu kolore osagarria:"
+
+#: src/qml/ColorEditorDialog.qml:275
+#, kde-format
+msgid "Complementary background color:"
+msgstr "Atzeko plano kolore osagarria:"
+
+#: src/qml/ColorEditorDialog.qml:282
+#, kde-format
+msgid "Complementary mouse over color:"
+msgstr "Sagua gainetiko kolore osagarria:"
+
+#: src/qml/ColorEditorDialog.qml:289
+#, kde-format
+msgid "Complementary focus color:"
+msgstr "Fokuaren kolore osagarria:"
+
+#: src/qml/ColorEditorDialog.qml:301
+#, kde-format
+msgid "Ok"
+msgstr "Ados"
+
+#: src/qml/ColorEditorDialog.qml:306
+#, kde-format
+msgid "Cancel"
+msgstr "Utzi"
+
+#: src/qml/delegates/actionbutton.qml:38 src/qml/delegates/actionbutton.qml:42
+#: src/qml/delegates/checkmarks.qml:34 src/qml/delegates/checkmarks.qml:38
+#: src/qml/delegates/checkmarks.qml:42 src/qml/delegates/checkmarks.qml:46
+#, kde-format
+msgid "Option"
+msgstr "Aukera"
+
+#: src/qml/delegates/button.qml:34
+#, kde-format
+msgid "ToolButton"
+msgstr "Tresna-botoia"
+
+#: src/qml/delegates/button.qml:38 src/qml/fakecontrols/Button.qml:28
+#, kde-format
+msgid "Button"
+msgstr "Botoia"
+
+#: src/qml/delegates/tabbar.qml:32
+#, kde-format
+msgid "Tab1"
+msgstr "1. fitxa"
+
+#: src/qml/delegates/tabbar.qml:35
+#, kde-format
+msgid "Tab2"
+msgstr "2. fitxa"
+
+#: src/qml/delegates/tabbar.qml:38
+#, kde-format
+msgid "Tab3"
+msgstr "3. fitxa"
+
+#: src/qml/delegates/textfield.qml:31
+#, kde-format
+msgid "Text"
+msgstr "Testua"
+
+#: src/qml/fakecontrols/CheckBox.qml:69
+#, kde-format
+msgid "Checkbox"
+msgstr "Kontrol-laukia"
+
+#: src/qml/fakecontrols/LineEdit.qml:35
+#, kde-format
+msgid "Text input…"
+msgstr "Testu sarrerakoa..."
+
+#: src/qml/Main.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Plasma Theme Explorer"
+msgstr "Plasmako gaien esploratzailea"
+
+#: src/qml/Main.qml:37
+#, kde-format
+msgid "New Theme…"
+msgstr "Gai berria..."
+
+#: src/qml/Main.qml:53
+#, kde-format
+msgid "Theme:"
+msgstr "Gaia:"
+
+#: src/qml/Main.qml:64
+#, kde-format
+msgid "Open Folder"
+msgstr "Ireki karpeta"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Edit Metadata…"
+msgstr "Editatu metadatuak..."
+
+#: src/qml/Main.qml:86
+#, kde-format
+msgid "Edit Colors…"
+msgstr "Editatu koloreak..."
+
+#: src/qml/Main.qml:99
+#, kde-format
+msgid "Help"
+msgstr "Laguntza"
+
+#: src/qml/Main.qml:104
+#, kde-format
+msgid "Search…"
+msgstr "Bilatu..."
+
+#: src/qml/Main.qml:219
+#, kde-format
+msgid "Image path: %1"
+msgstr "Irudiaren bidea-izena: %1"
+
+#: src/qml/Main.qml:224
+#, kde-format
+msgid "Description: %1"
+msgstr "Deskribapena: %1"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Missing from this theme"
+msgstr "Gai honetan falta da."
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Present in this theme"
+msgstr "Gai honetan dago."
+
+#: src/qml/Main.qml:234
+#, kde-format
+msgid "Show Margins"
+msgstr "Erakutsi marjinak"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Create with Editor…"
+msgstr "Sortu editorearekin..."
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Open In Editor…"
+msgstr "Ireki editorean..."
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "New Theme"
+msgstr "Gai berria"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Edit Theme"
+msgstr "Gaia editatu"
+
+#: src/qml/MetadataEditor.qml:55
+#, kde-format
+msgctxt "@info"
+msgid "Warning: don't change author or license for themes you don't own"
+msgstr "Abisua: Ez aldatu jabe ezagutzen ez dituzun gaien egilea edo lizentzia"
+
+#: src/qml/MetadataEditor.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "Theme Name:"
+msgstr "Gai-izena:"
+
+#: src/qml/MetadataEditor.qml:82
+#, kde-format
+msgctxt "@info"
+msgid "This theme name already exists"
+msgstr "Gai-izen hori lehendik ere badago"
+
+#: src/qml/MetadataEditor.qml:91
+#, kde-format
+msgctxt "@label"
+msgid "Author:"
+msgstr "Egilea:"
+
+#: src/qml/MetadataEditor.qml:99
+#, kde-format
+msgctxt "@label"
+msgid "Email:"
+msgstr "E-posta:"
+
+#: src/qml/MetadataEditor.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "License:"
+msgstr "Lizentzia:"
+
+#: src/qml/MetadataEditor.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Website:"
+msgstr "Webgunea:"
+
+#~ msgid "OK"
+#~ msgstr "Ados"
+
+#~ msgid "This is a readonly, system wide installed theme"
+#~ msgstr "Hau irakurtzeko soilik, sistema osorako instalatutako gai bat da."
+
+#~ msgid "Preview:"
+#~ msgstr "Aurrebista:"
+
+#~ msgid "None"
+#~ msgstr "Bat ere ez"
+
+#~ msgid "New Theme..."
+#~ msgstr "Gai berria..."
+
+#~ msgid "Edit Colors..."
+#~ msgstr "Editatu koloreak..."

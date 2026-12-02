@@ -1,0 +1,373 @@
+# Translation of org.kde.plasma.themeexplorer.po to Brazilian Portuguese
+# Copyright (C) 2015-2016 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+#
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2015, 2016.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2019, 2020, 2021.
+# Geraldo Simiao <geraldosimiao@fedoraproject.org>, 2023.
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@kde.org>
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.plasma.themeexplorer\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:50+0000\n"
+"PO-Revision-Date: 2026-08-07 06:49-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.04.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "André Marcelo Alvarenga"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "alvarenga@kde.org"
+
+#: src/main.cpp:31
+#, kde-format
+msgid "Plasma Theme Explorer"
+msgstr "Explorador de temas do Plasma"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "Explore and edit your Plasma themes"
+msgstr "Explore e edite os seus temas do Plasma"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "The theme to open"
+msgstr "O tema a abrir"
+
+#: src/qml/ColorEditorDialog.qml:42
+#, kde-format
+msgid "Edit Colors"
+msgstr "Editar as cores"
+
+#: src/qml/ColorEditorDialog.qml:74
+#, kde-format
+msgid "Select Color"
+msgstr "Selecionar a cor"
+
+#: src/qml/ColorEditorDialog.qml:104
+#, kde-format
+msgid "Normal text"
+msgstr "Texto normal"
+
+#: src/qml/ColorEditorDialog.qml:110
+#, kde-format
+msgid "Link"
+msgstr "Link"
+
+#: src/qml/ColorEditorDialog.qml:114
+#, kde-format
+msgid "Visited Link"
+msgstr "Link visitado"
+
+#: src/qml/ColorEditorDialog.qml:137
+#, kde-format
+msgid "Complementary colors area:"
+msgstr "Área de cores complementares:"
+
+#: src/qml/ColorEditorDialog.qml:152
+#, kde-format
+msgid "Label"
+msgstr "Legenda"
+
+#: src/qml/ColorEditorDialog.qml:174
+#, kde-format
+msgid "Text color:"
+msgstr "Cor do texto:"
+
+#: src/qml/ColorEditorDialog.qml:181
+#, kde-format
+msgid "Background color:"
+msgstr "Cor do plano de fundo:"
+
+#: src/qml/ColorEditorDialog.qml:188
+#, kde-format
+msgid "Highlight color:"
+msgstr "Cor de realce:"
+
+#: src/qml/ColorEditorDialog.qml:195
+#, kde-format
+msgid "Link color:"
+msgstr "Cor do link:"
+
+#: src/qml/ColorEditorDialog.qml:202
+#, kde-format
+msgid "Visited link color:"
+msgstr "Cor do link visitado:"
+
+#: src/qml/ColorEditorDialog.qml:210
+#, kde-format
+msgid "Button text color:"
+msgstr "Cor do texto dos botões:"
+
+#: src/qml/ColorEditorDialog.qml:217
+#, kde-format
+msgid "Button background color:"
+msgstr "Cor do plano de fundo dos botões:"
+
+#: src/qml/ColorEditorDialog.qml:224
+#, kde-format
+msgid "Button mouse over color:"
+msgstr "Cor dos botões ao passar o mouse:"
+
+#: src/qml/ColorEditorDialog.qml:231
+#, kde-format
+msgid "Button focus color:"
+msgstr "Cor de foco dos botões:"
+
+#: src/qml/ColorEditorDialog.qml:239
+#, kde-format
+msgid "Text view text color:"
+msgstr "Cor do texto da área de texto:"
+
+#: src/qml/ColorEditorDialog.qml:246
+#, kde-format
+msgid "Text view background color:"
+msgstr "Cor do plano de fundo da área de texto:"
+
+#: src/qml/ColorEditorDialog.qml:253
+#, kde-format
+msgid "Text view mouse over color:"
+msgstr "Cor ao passar o mouse da área de texto:"
+
+#: src/qml/ColorEditorDialog.qml:260
+#, kde-format
+msgid "Text view focus color:"
+msgstr "Cor do foco da área de texto:"
+
+#: src/qml/ColorEditorDialog.qml:268
+#, kde-format
+msgid "Complementary text color:"
+msgstr "Cor do texto complementar:"
+
+#: src/qml/ColorEditorDialog.qml:275
+#, kde-format
+msgid "Complementary background color:"
+msgstr "Cor do plano de fundo complementar:"
+
+#: src/qml/ColorEditorDialog.qml:282
+#, kde-format
+msgid "Complementary mouse over color:"
+msgstr "Cor ao passar o mouse complementar:"
+
+#: src/qml/ColorEditorDialog.qml:289
+#, kde-format
+msgid "Complementary focus color:"
+msgstr "Cor de foco complementar:"
+
+#: src/qml/ColorEditorDialog.qml:301
+#, kde-format
+msgid "Ok"
+msgstr "OK"
+
+#: src/qml/ColorEditorDialog.qml:306
+#, kde-format
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/qml/delegates/actionbutton.qml:38 src/qml/delegates/actionbutton.qml:42
+#: src/qml/delegates/checkmarks.qml:34 src/qml/delegates/checkmarks.qml:38
+#: src/qml/delegates/checkmarks.qml:42 src/qml/delegates/checkmarks.qml:46
+#, kde-format
+msgid "Option"
+msgstr "Opção"
+
+#: src/qml/delegates/button.qml:34
+#, kde-format
+msgid "ToolButton"
+msgstr "Botão de ferramentas"
+
+#: src/qml/delegates/button.qml:38 src/qml/fakecontrols/Button.qml:28
+#, kde-format
+msgid "Button"
+msgstr "Botão"
+
+#: src/qml/delegates/tabbar.qml:32
+#, kde-format
+msgid "Tab1"
+msgstr "Aba1"
+
+#: src/qml/delegates/tabbar.qml:35
+#, kde-format
+msgid "Tab2"
+msgstr "Aba2"
+
+#: src/qml/delegates/tabbar.qml:38
+#, kde-format
+msgid "Tab3"
+msgstr "Aba3"
+
+#: src/qml/delegates/textfield.qml:31
+#, kde-format
+msgid "Text"
+msgstr "Texto"
+
+#: src/qml/fakecontrols/CheckBox.qml:69
+#, kde-format
+msgid "Checkbox"
+msgstr "Opção"
+
+#: src/qml/fakecontrols/LineEdit.qml:35
+#, kde-format
+msgid "Text input…"
+msgstr "Introdução de texto…"
+
+#: src/qml/Main.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Plasma Theme Explorer"
+msgstr "Explorador de temas do Plasma"
+
+#: src/qml/Main.qml:37
+#, kde-format
+msgid "New Theme…"
+msgstr "Novo tema…"
+
+#: src/qml/Main.qml:53
+#, kde-format
+msgid "Theme:"
+msgstr "Tema:"
+
+#: src/qml/Main.qml:64
+#, kde-format
+msgid "Open Folder"
+msgstr "Abrir pasta"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Edit Metadata…"
+msgstr "Editar metadados…"
+
+#: src/qml/Main.qml:86
+#, kde-format
+msgid "Edit Colors…"
+msgstr "Editar as cores…"
+
+#: src/qml/Main.qml:99
+#, kde-format
+msgid "Help"
+msgstr "Ajuda"
+
+#: src/qml/Main.qml:104
+#, kde-format
+msgid "Search…"
+msgstr "Pesquisar…"
+
+#: src/qml/Main.qml:219
+#, kde-format
+msgid "Image path: %1"
+msgstr "Caminho da imagem: %1"
+
+#: src/qml/Main.qml:224
+#, kde-format
+msgid "Description: %1"
+msgstr "Descrição: %1"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Missing from this theme"
+msgstr "Ausente neste tema"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Present in this theme"
+msgstr "Presente neste tema"
+
+#: src/qml/Main.qml:234
+#, kde-format
+msgid "Show Margins"
+msgstr "Mostrar margens"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Create with Editor…"
+msgstr "Criar com o editor…"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Open In Editor…"
+msgstr "Abrir no editor…"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "New Theme"
+msgstr "Novo tema"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Edit Theme"
+msgstr "Editar tema"
+
+#: src/qml/MetadataEditor.qml:55
+#, kde-format
+msgctxt "@info"
+msgid "Warning: don't change author or license for themes you don't own"
+msgstr "Atenção: Não altere o autor ou a licença dos temas que não sejam seus"
+
+#: src/qml/MetadataEditor.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "Theme Name:"
+msgstr "Nome do tema:"
+
+#: src/qml/MetadataEditor.qml:82
+#, kde-format
+msgctxt "@info"
+msgid "This theme name already exists"
+msgstr "Este nome de tema já existe"
+
+#: src/qml/MetadataEditor.qml:91
+#, kde-format
+msgctxt "@label"
+msgid "Author:"
+msgstr "Autor:"
+
+#: src/qml/MetadataEditor.qml:99
+#, kde-format
+msgctxt "@label"
+msgid "Email:"
+msgstr "E-mail:"
+
+#: src/qml/MetadataEditor.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "License:"
+msgstr "Licença:"
+
+#: src/qml/MetadataEditor.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Website:"
+msgstr "Site:"
+
+#~ msgid "OK"
+#~ msgstr "OK"
+
+#~ msgid "This is a readonly, system wide installed theme"
+#~ msgstr "Este é um tema de sistema e apenas para leitura"
+
+#~ msgid "Preview:"
+#~ msgstr "Visualização:"
+
+#~ msgid "None"
+#~ msgstr "Nenhum"
+
+#~ msgid "New Theme..."
+#~ msgstr "Novo tema..."
+
+#~ msgid "Edit Colors..."
+#~ msgstr "Editar cores..."

@@ -1,0 +1,374 @@
+# Lithuanian translations for trunk-kf package.
+# Copyright (C) 2015 This_file_is_part_of_KDE
+# This file is distributed under the same license as the trunk-kf package.
+#
+# Automatically generated, 2015.
+# Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2016.
+msgid ""
+msgstr ""
+"Project-Id-Version: trunk-kf 5\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:50+0000\n"
+"PO-Revision-Date: 2026-08-11 16:45+0300\n"
+"Last-Translator: Moo\n"
+"Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
+"%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
+"X-Generator: Poedit 3.9\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Moo"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "<>"
+
+#: src/main.cpp:31
+#, kde-format
+msgid "Plasma Theme Explorer"
+msgstr "Plasma apipavidalinimų tyrinėtojas"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "Explore and edit your Plasma themes"
+msgstr "Tyrinėti ir taisyti Plasma apipavidalinimus"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "The theme to open"
+msgstr "Apipavidalinimas, kurį atverti"
+
+#: src/qml/ColorEditorDialog.qml:42
+#, kde-format
+msgid "Edit Colors"
+msgstr "Taisyti spalvas"
+
+#: src/qml/ColorEditorDialog.qml:74
+#, kde-format
+msgid "Select Color"
+msgstr "Pasirinkti spalvą"
+
+#: src/qml/ColorEditorDialog.qml:104
+#, kde-format
+msgid "Normal text"
+msgstr "Normalus tekstas"
+
+#: src/qml/ColorEditorDialog.qml:110
+#, kde-format
+msgid "Link"
+msgstr "Nuoroda"
+
+#: src/qml/ColorEditorDialog.qml:114
+#, kde-format
+msgid "Visited Link"
+msgstr "Aplankyta nuoroda"
+
+#: src/qml/ColorEditorDialog.qml:137
+#, kde-format
+msgid "Complementary colors area:"
+msgstr "Papildančiųjų spalvų sritis:"
+
+#: src/qml/ColorEditorDialog.qml:152
+#, kde-format
+msgid "Label"
+msgstr "Etiketė"
+
+#: src/qml/ColorEditorDialog.qml:174
+#, kde-format
+msgid "Text color:"
+msgstr "Teksto spalva:"
+
+#: src/qml/ColorEditorDialog.qml:181
+#, kde-format
+msgid "Background color:"
+msgstr "Fono spalva:"
+
+#: src/qml/ColorEditorDialog.qml:188
+#, kde-format
+msgid "Highlight color:"
+msgstr "Paryškinimo spalva:"
+
+#: src/qml/ColorEditorDialog.qml:195
+#, kde-format
+msgid "Link color:"
+msgstr "Nuorodos spalva:"
+
+#: src/qml/ColorEditorDialog.qml:202
+#, kde-format
+msgid "Visited link color:"
+msgstr "Aplankytos nuorodos spalva:"
+
+#: src/qml/ColorEditorDialog.qml:210
+#, kde-format
+msgid "Button text color:"
+msgstr "Mygtuko teksto spalva:"
+
+#: src/qml/ColorEditorDialog.qml:217
+#, kde-format
+msgid "Button background color:"
+msgstr "Mygtuko fono spalva:"
+
+#: src/qml/ColorEditorDialog.qml:224
+#, kde-format
+msgid "Button mouse over color:"
+msgstr "Mygtuko spalva užvedus ant jo pelę:"
+
+#: src/qml/ColorEditorDialog.qml:231
+#, kde-format
+msgid "Button focus color:"
+msgstr "Fokusuoto mygtuko spalva:"
+
+#: src/qml/ColorEditorDialog.qml:239
+#, kde-format
+msgid "Text view text color:"
+msgstr "Teksto spalva teksto rodinyje:"
+
+#: src/qml/ColorEditorDialog.qml:246
+#, kde-format
+msgid "Text view background color:"
+msgstr "Fono spalva teksto rodinyje:"
+
+#: src/qml/ColorEditorDialog.qml:253
+#, kde-format
+msgid "Text view mouse over color:"
+msgstr "Teksto rodinio spalva užvedus ant jo pelę:"
+
+#: src/qml/ColorEditorDialog.qml:260
+#, kde-format
+msgid "Text view focus color:"
+msgstr "Fokusuoto teksto rodinio spalva:"
+
+#: src/qml/ColorEditorDialog.qml:268
+#, kde-format
+msgid "Complementary text color:"
+msgstr "Papildančiųjų teksto spalva:"
+
+#: src/qml/ColorEditorDialog.qml:275
+#, kde-format
+msgid "Complementary background color:"
+msgstr "Papildančiųjų fono spalva:"
+
+#: src/qml/ColorEditorDialog.qml:282
+#, kde-format
+msgid "Complementary mouse over color:"
+msgstr "Papildančiųjų spalva užvedus ant jų pelę:"
+
+#: src/qml/ColorEditorDialog.qml:289
+#, kde-format
+msgid "Complementary focus color:"
+msgstr "Fokusuotų papildančiųjų spalva:"
+
+#: src/qml/ColorEditorDialog.qml:301
+#, kde-format
+msgid "Ok"
+msgstr "Gerai"
+
+#: src/qml/ColorEditorDialog.qml:306
+#, kde-format
+msgid "Cancel"
+msgstr "Atsisakyti"
+
+#: src/qml/delegates/actionbutton.qml:38 src/qml/delegates/actionbutton.qml:42
+#: src/qml/delegates/checkmarks.qml:34 src/qml/delegates/checkmarks.qml:38
+#: src/qml/delegates/checkmarks.qml:42 src/qml/delegates/checkmarks.qml:46
+#, kde-format
+msgid "Option"
+msgstr "Parinktis"
+
+#: src/qml/delegates/button.qml:34
+#, kde-format
+msgid "ToolButton"
+msgstr "Įrankių mygutkas"
+
+#: src/qml/delegates/button.qml:38 src/qml/fakecontrols/Button.qml:28
+#, kde-format
+msgid "Button"
+msgstr "Mygtukas"
+
+#: src/qml/delegates/tabbar.qml:32
+#, kde-format
+msgid "Tab1"
+msgstr "Kortelė1"
+
+#: src/qml/delegates/tabbar.qml:35
+#, kde-format
+msgid "Tab2"
+msgstr "Kortelė2"
+
+#: src/qml/delegates/tabbar.qml:38
+#, kde-format
+msgid "Tab3"
+msgstr "Kortelė3"
+
+#: src/qml/delegates/textfield.qml:31
+#, kde-format
+msgid "Text"
+msgstr "Tekstas"
+
+#: src/qml/fakecontrols/CheckBox.qml:69
+#, kde-format
+msgid "Checkbox"
+msgstr "Žymimasis langelis"
+
+#: src/qml/fakecontrols/LineEdit.qml:35
+#, kde-format
+msgid "Text input…"
+msgstr "Teksto įvestis…"
+
+#: src/qml/Main.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Plasma Theme Explorer"
+msgstr "Plasma apipavidalinimų tyrinėtojas"
+
+#: src/qml/Main.qml:37
+#, kde-format
+msgid "New Theme…"
+msgstr "Naujas apipavidalinimas…"
+
+#: src/qml/Main.qml:53
+#, kde-format
+msgid "Theme:"
+msgstr "Apipavidalinimas:"
+
+#: src/qml/Main.qml:64
+#, kde-format
+msgid "Open Folder"
+msgstr "Atverti aplanką"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Edit Metadata…"
+msgstr "Taisyti metaduomenis…"
+
+#: src/qml/Main.qml:86
+#, kde-format
+msgid "Edit Colors…"
+msgstr "Taisyti spalvas…"
+
+#: src/qml/Main.qml:99
+#, kde-format
+msgid "Help"
+msgstr "Pagalba"
+
+#: src/qml/Main.qml:104
+#, kde-format
+msgid "Search…"
+msgstr "Ieškoti…"
+
+#: src/qml/Main.qml:219
+#, kde-format
+msgid "Image path: %1"
+msgstr "Paveikslo kelias: %1"
+
+#: src/qml/Main.qml:224
+#, kde-format
+msgid "Description: %1"
+msgstr "Aprašas: %1"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Missing from this theme"
+msgstr "Šiame apipavidalinime nėra"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Present in this theme"
+msgstr "Šiame apipavidalinime yra"
+
+#: src/qml/Main.qml:234
+#, kde-format
+msgid "Show Margins"
+msgstr "Rodyti paraštes"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Create with Editor…"
+msgstr "Sukurti naudojant redaktorių…"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Open In Editor…"
+msgstr "Atverti redaktoriuje…"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "New Theme"
+msgstr "Naujas apipavidalinimas"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Edit Theme"
+msgstr "Taisyti apipavidalinimą"
+
+#: src/qml/MetadataEditor.qml:55
+#, kde-format
+msgctxt "@info"
+msgid "Warning: don't change author or license for themes you don't own"
+msgstr ""
+"Įspėjimas: nekeiskite autoriaus ar licencijos tų apipavidalinimų, kurie jums "
+"nepriklauso"
+
+#: src/qml/MetadataEditor.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "Theme Name:"
+msgstr "Apipavidalinimo pavadinimas:"
+
+#: src/qml/MetadataEditor.qml:82
+#, kde-format
+msgctxt "@info"
+msgid "This theme name already exists"
+msgstr "Apipavidalinimas tokiu pavadinimu jau yra"
+
+#: src/qml/MetadataEditor.qml:91
+#, kde-format
+msgctxt "@label"
+msgid "Author:"
+msgstr "Autorius:"
+
+#: src/qml/MetadataEditor.qml:99
+#, kde-format
+msgctxt "@label"
+msgid "Email:"
+msgstr "El. paštas:"
+
+#: src/qml/MetadataEditor.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "License:"
+msgstr "Licencija:"
+
+#: src/qml/MetadataEditor.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Website:"
+msgstr "Internetinė svetainė:"
+
+#~ msgid "OK"
+#~ msgstr "Gerai"
+
+#~ msgid "This is a readonly, system wide installed theme"
+#~ msgstr ""
+#~ "Tai yra tik skaitymui skirtas, sistemos mastu įdiegtas, apipavidalinimas"
+
+#~ msgid "Preview:"
+#~ msgstr "Peržiūra:"
+
+#~ msgid "None"
+#~ msgstr "Nėra"
+
+#~ msgid "New Theme..."
+#~ msgstr "Naujas apipavidalinimas..."
+
+#~ msgid "Edit Colors..."
+#~ msgstr "Taisyti spalvas..."
