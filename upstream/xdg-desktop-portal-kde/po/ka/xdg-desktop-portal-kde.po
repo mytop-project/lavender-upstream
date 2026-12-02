@@ -1,0 +1,1171 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the xdg-desktop-portal-kde package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xdg-desktop-portal-kde\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"PO-Revision-Date: 2026-11-25 15:37+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Temuri Doghonadze"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "Temuri.doghonadze@gmail.com"
+
+#: src/accessdialog.cpp:26
+#, kde-format
+msgid "Request device access"
+msgstr "მოწყობილობასთან წვდომის მოთხოვნა"
+
+#: src/appchooser.cpp:101
+#, kde-format
+msgctxt "count of files to open"
+msgid "%1 files"
+msgstr "%1 ფაილი"
+
+#: src/appchooserdialog.cpp:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Application"
+msgstr "აირჩიეთ აპლიკაცია"
+
+#: src/appchooserdialog.cpp:48
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Choose an application to open <filename>%1</filename>"
+msgstr "აირჩიეთ <filename>%1</filename>-ის გასახსნელი აპლიკაცია"
+
+#: src/AppChooserDialog.qml:35
+#, kde-format
+msgctxt ""
+"Find some more apps that can open this content using the Discover app store"
+msgid "Find More in Discover…"
+msgstr "იპოვეთ მეტი Discover-ში…"
+
+#: src/AppChooserDialog.qml:40
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr "გახსნა"
+
+#: src/AppChooserDialog.qml:48
+#, kde-format
+msgctxt "@option:check %1 is description of a file type, like 'PNG image'"
+msgid "Set as default app to open %1 files"
+msgstr "ნაგულისხმევ აპად დაყენება %1 ფაილების გასახსნელად"
+
+#: src/AppChooserDialog.qml:122
+#, kde-format
+msgid "Show All Installed Applications"
+msgstr "ყველა დაყენებული აპლიკაციის ჩვენება"
+
+#: src/AppChooserDialog.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Other…"
+msgstr "სხვის არჩევა…"
+
+#: src/AppChooserDialog.qml:194
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1<nl/><emphasis>Default app for this file type</emphasis>"
+msgstr "%1<nl/><emphasis>ნაგულისხმევი აპი ამ ფაილის ტიპისთვის</emphasis>"
+
+#: src/AppChooserDialog.qml:196
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1<nl/><emphasis>Last used app for this file type</emphasis>"
+msgstr "%1<nl/><emphasis>ბოლოს გამოყენებული აპი ამ ფაილის ტიპისთვის</emphasis>"
+
+#: src/AppChooserDialog.qml:199
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1"
+msgstr "%1"
+
+#: src/AppChooserDialog.qml:219
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Open with <command>%1</command>?"
+msgstr "გავხსნა <command>%1</command>-ით?"
+
+#: src/AppChooserDialog.qml:221
+#, kde-format
+msgid "No matches"
+msgstr "დათხვევა არ არსებობს"
+
+#: src/AppChooserDialog.qml:223
+#, kde-kuit-format
+msgctxt "@info"
+msgid "No installed applications can open <filename>%1</filename>"
+msgstr ""
+"<filename>%1</filename>-ის გახსნა ამჟამად დაყენებულ არც ერთ აპლიკაციას არ "
+"შეუძლია"
+
+#: src/AppChooserDialog.qml:242
+#, kde-format
+msgctxt "@option:check"
+msgid "Run in terminal"
+msgstr "ტერმინალში გაშვება"
+
+#: src/AppChooserDialog.qml:250
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not close when command exits"
+msgstr "არ დახურო ბრძანების დასრულებისას"
+
+#: src/background.cpp:134
+#, kde-format
+msgid "Background Activity"
+msgstr "ფონური აქტივობა"
+
+#: src/background.cpp:137
+#, kde-format
+msgctxt "@info %1 is the name of an application"
+msgid ""
+"%1 wants to remain running when it has no visible windows. If you deny this "
+"request, the application will quit when its last window is closed."
+msgstr ""
+"%1-ს უნდა, გაშვებულად დარჩეს მაშინ, როცა მას ხილული ფანჯრები არ გააჩნია. თუ "
+"ამას აკრძალავთ, ბოლო ფანჯრის დახურვის შემდეგ აპლიკაცია მუშაობას დაასრულებს."
+
+#: src/background.cpp:143 src/background.cpp:160
+#, kde-format
+msgctxt ""
+"@action:button Allow the application to keep running with no open windows"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/background.cpp:150
+#, kde-format
+msgctxt ""
+"@action:button Don't allow the application to keep running without any open "
+"windows"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/background.cpp:154
+#, kde-format
+msgctxt ""
+"@title title of a dialog to confirm whether to allow an application to "
+"remain running with no visible windows"
+msgid "Deny Background Usage?"
+msgstr "უარი ფონურ მუშაობაზე?"
+
+#: src/background.cpp:156
+#, kde-format
+msgctxt "@info %1 is the name of an application"
+msgid ""
+"This will force %1 to quit when its last window is closed. This could cause "
+"data loss if the application has any unsaved changes when it happens."
+msgstr ""
+"გაითვალისწინეთ, რომ ეს გათიშავს %1-ს, როცა ბოლო ფანჯარას დახურავთ. ამან, თუ "
+"ცვლილებებს არ შეინახავთ, შეიძლება თქვენი ცვლილებების კარგვა გამოიწვიოს."
+
+#: src/background.cpp:161
+#, kde-format
+msgctxt ""
+"@action:button Don't allow the application to keep running without any open "
+"windows"
+msgid "Deny Anyway"
+msgstr "მაინც უარი"
+
+#: src/dynamiclauncher.cpp:78
+#, kde-format
+msgctxt "@info"
+msgid "Create Web Application Launcher?"
+msgstr "შეიქმნას ვებპროგრამის გამშვები?"
+
+#: src/dynamiclauncher.cpp:83
+#, kde-format
+msgctxt "@info"
+msgid "Create Application Launcher?"
+msgstr "შეიქმნას აპლიკაციის გამშვები?"
+
+#: src/dynamiclauncher.cpp:90
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A launcher to open the following website will appear in application "
+"launchers:"
+msgstr ""
+"გამშვები, რომ გაიხსნას შემდეგი ვებსაიტი, გამოჩნდება აპლიკაციის გამშვებებში:"
+
+#: src/dynamiclauncher.cpp:95
+#, kde-format
+msgctxt "@info"
+msgid ""
+"A launcher to open the following application will appear in application "
+"launchers:"
+msgstr ""
+"გამშვები, რომ გაიხსნას შემდეგი აპლიკაცია, გამოჩნდება აპლიკაციის გამშვებებში:"
+
+#: src/DynamicLauncherDialog.qml:73
+#, kde-format
+msgctxt "@label name of a launcher/application"
+msgid "Name"
+msgstr "სახელი"
+
+#: src/DynamicLauncherDialog.qml:85
+#, kde-format
+msgctxt "@title Something asked to create a launcher for an app or a website"
+msgid "Launcher Requested"
+msgstr "მოთხოვნილია გამშვები"
+
+#: src/DynamicLauncherDialog.qml:100
+#, kde-format
+msgctxt "@action edit launcher name/icon"
+msgid "Edit Info…"
+msgstr "ინფორმაციის ჩასწორება…"
+
+#: src/DynamicLauncherDialog.qml:106
+#, kde-format
+msgctxt "@action accept dialog and create launcher"
+msgid "Create"
+msgstr "შექმნა"
+
+#: src/DynamicLauncherDialog.qml:111
+#, kde-format
+msgctxt "@action"
+msgid "Cancel"
+msgstr "შეწყვეტა"
+
+#: src/filechooser.cpp:477
+#, kde-format
+msgid "Open"
+msgstr "გახსნა"
+
+#: src/globalshortcuts.cpp:107
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"The shortcut is already assigned to the action <interface>%1</interface> of "
+"<application>%2</application>. Re-enter it here to override that action."
+msgstr ""
+"მალსახმობი უკვე მინიჭებულია ქმედებაზე <interface>%1</interface> "
+"აპლიკაციისთვის <application>%2</application>. შეიყვანეთ ის აქ თავიდან, რომ "
+"ის ქმედება გადაფაროთ."
+
+#: src/globalshortcuts.cpp:114
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"The shortcut is already assigned to the <interface>%1</interface> standard "
+"action."
+msgstr ""
+"მალსახმობი უკვე მინიჭებულია სტანდარტულ ქმედებაზე <interface>%1</interface>."
+
+#: src/globalshortcuts.cpp:128
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is a list of actions"
+msgid ""
+"The shortcut is assigned to multiple actions (<interface>%1</interface>)"
+msgstr ""
+"ეს მალსახმობი მინიჭებულია ერთზე მეტ ქმედებაზე (<interface>%1</interface>)"
+
+#: src/globalshortcuts.cpp:506
+#, kde-format
+msgid ", "
+msgstr ", "
+
+#: src/GlobalShortcutsDialog.qml:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Global Shortcuts Requested"
+msgstr "მოთხოვნილი გლობალური მალსახმობები"
+
+#: src/GlobalShortcutsDialog.qml:29
+#, kde-format
+msgctxt "@info"
+msgid "An unidentifiable application wants to register the following shortcut."
+msgid_plural ""
+"An unidentifiable application wants to register the following %1 shortcuts."
+msgstr[0] "უცნობ აპლიკაციას სურს შემდეგი მალსახმობის რეგისტრაცია."
+msgstr[1] "უცნობ აპლიკაციას სურს შემდეგი %1 მალსახმობის რეგისტრაცია."
+
+#: src/GlobalShortcutsDialog.qml:31
+#, kde-format
+msgctxt "@info %2 is the name of the application"
+msgid "%2 wants to register the following shortcut:"
+msgid_plural "%2 wants to register the following %1 shortcuts:"
+msgstr[0] "%2-ს სურს, დაარეგისტრიროს შემდეგი მალსახმობი:"
+msgstr[1] "%2-ს სურს, დაარეგისტრიროს შემდეგი %1 მალსახმობი:"
+
+#: src/GlobalShortcutsDialog.qml:91
+#, kde-format
+msgctxt "@action:button"
+msgid "See Other Shortcuts…"
+msgstr "სხვა მალსახმობების ნახვა…"
+
+#: src/GlobalShortcutsDialog.qml:92
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "View other shortcuts registered by this application"
+msgstr "ამ აპლიკაციის მიერ რეგისტრირებული სხვა მალსახმობების ნახვა"
+
+#: src/inputcapture.cpp:116
+#, kde-format
+msgctxt "@title:notification"
+msgid "Input Capture Started"
+msgstr "შეყვანის ჩაჭერა დაიწყო"
+
+#: src/inputcapture.cpp:119
+#, kde-kuit-format
+msgctxt "@info %1 is the name of the application"
+msgid ""
+"%1 has taken over the pointer and keyboard. Press <shortcut>%2</shortcut> to "
+"stop this."
+msgstr ""
+"თაგუნას კურსორს და კლავიატურას მართავს პროგრამა %1. გასათიშად დაწექით "
+"<shortcut>%2</shortcut>."
+
+#: src/inputcapture.cpp:124
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"An unidentifiable application has taken over the pointer and keyboard. Press "
+"<shortcut>%1</shortcut> to stop this."
+msgstr ""
+"თაგუნას კურსორს და კლავიატურას მართავს უცნობი პროგრამა. გასათიშად დაწექით "
+"<shortcut>%1</shortcut>."
+
+#: src/inputcapture.cpp:225
+#, kde-format
+msgctxt "@title:nofication"
+msgid "Input Capture Approved"
+msgstr "შეყვანის ჩაჭერა დადასტურებულია"
+
+#: src/inputcapture.cpp:227
+#, kde-format
+msgctxt "@info"
+msgid ""
+"An unidentifiable application will be able to take over the pointer and "
+"keyboard in the future."
+msgstr ""
+"უცნობ აპლიკაციას ექნება საშუალება, მომავალშიც მართოს თაგუნას კურსორი და "
+"კლავიატურა."
+
+#: src/inputcapture.cpp:228
+#, kde-format
+msgctxt "@info"
+msgid "%1 will be able to take over the pointer and keyboard in the future."
+msgstr ""
+"%1-ს ექნება საშუალება, მომავალში, თაგუნას კურსორი და კლავიატურა მართოს."
+
+#: src/InputCaptureDialog.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Input Capture Requested"
+msgstr "მოთხოვნილია შეყვანის გადაღება"
+
+#: src/InputCaptureDialog.qml:20
+#, kde-format
+msgctxt "@info"
+msgid ""
+"An unidentifiable application wants to take over the pointer and keyboard."
+msgstr "უცნობ აპლიკაციას სურს, მართოს თაგუნას კურსორი და კლავიატურა."
+
+#: src/InputCaptureDialog.qml:21
+#, kde-format
+msgctxt "@info %1 is the name of the application"
+msgid "%1 wants take over the pointer and keyboard."
+msgstr "%1-ს სურს, მართოს თაგუნას კურსორი და კლავიატურა."
+
+#: src/InputCaptureDialog.qml:23
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"While the application is capturing input, you will not be able to move the "
+"pointer yourself or type on the keyboard.<nl/><nl/>Only allow if you know "
+"which application made the request."
+msgstr ""
+"სანამ აპლიკაცია აკონტროლებს შეყვანის მექანიზმებს, თაგუნას კურსორს ვერ "
+"გაარხევთ და ვერც კლავიატურაზე აკრეფთ.<nl/><nl/>დაუშვით ეს, მხოლოდ, მაშინ, თუ "
+"იცით, რომელმა აპლიკაციამ გააკეთა მოთხოვნა."
+
+#: src/InputCaptureDialog.qml:24
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"While the application is capturing input, you will not be able to move the "
+"pointer yourself or type on the keyboard."
+msgstr ""
+"სანამ აპლიკაცია აკონტროლებს შეყვანის მექანიზმებს, თაგუნას კურსორს ვერ "
+"გაარხევთ და ვერც კლავიატურაზე აკრეფთ."
+
+#: src/InputCaptureDialog.qml:29 src/RemoteDesktopDialog.qml:32
+#: src/ScreenChooserDialog.qml:194
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow the application to do this without asking next time"
+msgstr ""
+"აპლიკაციისთვის უფლების მიცემა, ეს, შემდეგ ჯერზე, კითხვის გარეშე გააკეთოს"
+
+#: src/InputCaptureDialog.qml:36
+#, kde-format
+msgctxt "@action:button Allow the application to monitor input"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/InputCaptureDialog.qml:37
+#, kde-format
+msgctxt "@action:button Deny the application's request to monitor input"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/kirigami-filepicker/api/mobilefiledialog.cpp:113
+#, kde-format
+msgid "Select Folder"
+msgstr "აირჩიეთ საქაღალდე"
+
+#: src/kirigami-filepicker/api/mobilefiledialog.cpp:116
+#, kde-format
+msgid "Open File"
+msgstr "ფაილის გახსნა"
+
+#: src/kirigami-filepicker/api/mobilefiledialog.cpp:118
+#, kde-format
+msgid "Save File"
+msgstr "ფაილის შენახვა"
+
+#: src/kirigami-filepicker/declarative/CreateDirectorySheet.qml:17
+#, kde-format
+msgid "Create New Folder"
+msgstr "ახალი საქაღალდის შექმნა"
+
+#: src/kirigami-filepicker/declarative/CreateDirectorySheet.qml:32
+#, kde-format
+msgid "Folder name"
+msgstr "საქაღალდის სახელი"
+
+#: src/kirigami-filepicker/declarative/FilePicker.qml:101
+#, kde-format
+msgid "File name"
+msgstr "ფაილის სახელი"
+
+#: src/kirigami-filepicker/declarative/FilePicker.qml:117
+#, kde-format
+msgid "Create Folder"
+msgstr "საქაღალდის შექმნა"
+
+#: src/kirigami-filepicker/declarative/FilePicker.qml:127
+#, kde-format
+msgid "Filter Filetype"
+msgstr "ფაილის ტიპის გაფილტვრა"
+
+#: src/kirigami-filepicker/declarative/FilePicker.qml:131
+#, kde-format
+msgid "Show Hidden Files"
+msgstr "დამალული ფაილების ჩვენება"
+
+#: src/kirigami-filepicker/declarative/FilePicker.qml:139
+#, kde-format
+msgid "Select"
+msgstr "აირჩიეთ"
+
+#: src/outputsmodel.cpp:83
+#, kde-format
+msgid "Share region"
+msgstr "რეგიონის გაზიარება"
+
+#: src/outputsmodel.cpp:87
+#, kde-format
+msgid "Share virtual screen"
+msgstr "ვირტუალური ეკრანის გაზიარება"
+
+#: src/outputsmodel.cpp:98 src/screencast.cpp:360
+#, kde-format
+msgid "Share full Workspace"
+msgstr "სრული სამუშაო სივრცის გაზიარება"
+
+#: src/outputsmodel.cpp:133
+#, kde-format
+msgid "Laptop screen"
+msgstr "ნოუთბუქის ეკრანი"
+
+#: src/outputsmodel.cpp:374
+#, kde-format
+msgctxt "@info"
+msgid "Share the entire workspace across all screens"
+msgstr "სამუშაო სივრცის სრულად გაზიარება ყველა ეკრანზე"
+
+#: src/outputsmodel.cpp:376
+#, kde-format
+msgctxt "@info"
+msgid "Create a virtual screen, then share"
+msgstr "ვირტუალური ეკრანის შექმნა, შემდეგ კი გაზიარება"
+
+#: src/outputsmodel.cpp:378
+#, kde-format
+msgctxt "@info"
+msgid "Crops a specific area of your screens"
+msgstr "ამოჭრის თქვენი ეკრანების მითითებულ ადგილს"
+
+#: src/PipeWireDelegate.qml:166
+#, kde-format
+msgctxt "@label:listbox size of a screen, width($1) x height($2"
+msgid "Resolution:"
+msgstr "გარჩევადობა:"
+
+#: src/PipeWireDelegate.qml:200
+#, kde-format
+msgctxt "size of a screen, width($1) x height($2)"
+msgid "%1 × %2"
+msgstr "%1 × %2"
+
+#: src/PipeWireDelegate.qml:287
+#, kde-format
+msgctxt "@info:status"
+msgid "No windows open"
+msgstr "ღია ფანჯრების გარეშე"
+
+#: src/PipeWireDelegate.qml:292
+#, kde-format
+msgctxt "%1 is a number of elided icon entries"
+msgid "+%1"
+msgstr "+%1"
+
+#: src/PipeWireDelegate.qml:305
+#, kde-format
+msgctxt "@title %1 refers to a screen name"
+msgid "Share “%1”"
+msgstr "“%1”-ის გაზიარება"
+
+#: src/region-select/RegionSelectOverlay.qml:150
+#, kde-format
+msgid "Start streaming:"
+msgstr "ნაკადის გაშვება:"
+
+#: src/region-select/RegionSelectOverlay.qml:154
+#, kde-format
+msgid "Clear selection:"
+msgstr "მონიშნულის გასუფთავება:"
+
+#: src/region-select/RegionSelectOverlay.qml:158
+#: src/region-select/RegionSelectOverlay.qml:202
+#, kde-format
+msgid "Cancel:"
+msgstr "გაუქმება:"
+
+#: src/region-select/RegionSelectOverlay.qml:164
+#, kde-format
+msgctxt "Mouse action"
+msgid "Release left-click"
+msgstr "გაუშვით მარცხენა წკაპს"
+
+#: src/region-select/RegionSelectOverlay.qml:168
+#, kde-format
+msgctxt "Mouse action"
+msgid "Right-click"
+msgstr "მარჯვენა-წკაპი"
+
+#: src/region-select/RegionSelectOverlay.qml:172
+#: src/region-select/RegionSelectOverlay.qml:212
+#, kde-format
+msgctxt "Keyboard action"
+msgid "Escape"
+msgstr "Escape"
+
+#: src/region-select/RegionSelectOverlay.qml:198
+#, kde-format
+msgid "Create selection:"
+msgstr "მონიშნულის შექმნა:"
+
+#: src/region-select/RegionSelectOverlay.qml:208
+#, kde-format
+msgctxt "Mouse action"
+msgid "Left-click and drag"
+msgstr "მარცხენა-წკაპი და გადათრევა"
+
+#: src/remotedesktop.cpp:118
+#, kde-format
+msgctxt "@title:window"
+msgid "Remote Desktop Not Available"
+msgstr "დაშორებული სამუშაო მაგიდა ხელმისაწვდომი არაა"
+
+#: src/remotedesktop.cpp:120
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The application <application>%1</application> tried to start a remote "
+"desktop session, but remote desktop is not available on this system. Please "
+"ensure you are running a Wayland session with a compatible window manager "
+"such as KWin."
+msgstr ""
+"აპლიკაციამ <application>%1</application> სცადა, გაეშვა დაშორებული სამუშაო "
+"მაგიდის სესია, მაგრამ ამ სისტემაზე დაშორებული სამუშაო მაგიდა ხელმისაწვდომი "
+"არაა. დარწმუნდით, რომ გაშვებული გაქვთ Wayland-ის სესია ისეთი თავსებადი "
+"ფანჯრების მმართველიც, როგორიცაა KWin."
+
+#: src/remotedesktop.cpp:124
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The application <application>%1</application> tried to start a remote "
+"desktop session, but remote desktop is not available in X11 sessions. Please "
+"switch to a Wayland session and try again."
+msgstr ""
+"აპლიკაციამ <application>%1</application> სცადა, გაეშვა დაშორებული მაგიდის "
+"სესია, მაგრამ ის ხელმისაწვდომი არაა X11-ის სესიებში. გადაერთეთ Wayland-ის "
+"სესიაზე და თავიდან სცადეთ."
+
+#: src/remotedesktop.cpp:188 src/screencast.cpp:235
+#, kde-format
+msgid "Virtual Output"
+msgstr "ვირტუალური გამოტანა"
+
+#: src/remotedesktop.cpp:189 src/screencast.cpp:236
+#, kde-format
+msgctxt "%1 is the application name"
+msgid "Virtual Output (shared with %1)"
+msgstr "ვირტუალური გამოტანა (გაზიარებულია %1-სთან)"
+
+#: src/remotedesktop.cpp:301
+#, kde-format
+msgctxt "@title:window title of notification about input systems taken over"
+msgid "Remote Control Started"
+msgstr "დაშორებული მართვა დაიწყო"
+
+#: src/remotedesktop.cpp:601
+#, kde-format
+msgctxt ""
+"SNI title that indicates there's a process remotely controlling the system"
+msgid "Remote Control"
+msgstr "დაშორებული მართვა"
+
+#: src/remotedesktopdialog.cpp:26
+#, kde-format
+msgctxt "Title of the dialog that requests remote input privileges"
+msgid "Remote Control Requested"
+msgstr "დაშორებული მართვა მოთხოვნილია"
+
+#: src/remotedesktopdialog.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "Allow an unidentifiable application to gain remote control privileges?"
+msgstr "მივცე უცნობ აპლიკაციას, მიიღოს დაშორებული მართვის პრივილეგიები?"
+
+#: src/remotedesktopdialog.cpp:43
+#, kde-format
+msgctxt "@info"
+msgid "Allow %1 to gain remote control privileges?"
+msgstr "მივცე %1-ს უფლება, მიიღოს დაშორებული მართვის პრივილეგიები?"
+
+#: src/remotedesktopdialog.cpp:49 src/ScreenshotDialog.qml:30
+#: src/UsbDialog.qml:26 src/WallpaperDialog.qml:42
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Only allow if you know which application made the request."
+msgstr "დაუშვით, მხოლოდ, მაშინ, თუ იცით, რომელმა აპლიკაციამ გააკეთა მოთხოვნა."
+
+#: src/remotedesktopdialog.cpp:56
+#, kde-format
+msgctxt "@info"
+msgid "The application will be able to:"
+msgstr "აპლიკაციას ექნება საშუალება:"
+
+#: src/remotedesktopdialog.cpp:56
+#, kde-format
+msgctxt "@info"
+msgid "%1 will be able to:"
+msgstr "%1-ს ექნება უფლება:"
+
+#: src/remotedesktopdialog.cpp:60
+#, kde-format
+msgctxt ""
+"@info As in, 'an application requested access to see what’s on the screen'. "
+"'-' is Markdown, do not translate"
+msgid ""
+"\n"
+" - See what’s on the screen"
+msgstr ""
+"\n"
+" - ნახვა, რა არის ეკრანზე"
+
+#: src/remotedesktopdialog.cpp:64
+#, kde-format
+msgctxt ""
+"@info As in, 'an application requested access to control input devices'. '-' "
+"is Markdown, do not translate"
+msgid ""
+"\n"
+" - Move the pointer and type keystrokes"
+msgstr ""
+"\n"
+" - გაარხიოს თაგუნას კურსორი და დააჭიროს ღილაკებს"
+
+#: src/remotedesktopdialog.cpp:72
+#, kde-format
+msgctxt "@info"
+msgid "An unidentifiable application is exercising remote control privileges:"
+msgstr "უცნობი აპლიკაცია იყენებს დაშორებული მართვის პრივილეგიებს:"
+
+#: src/remotedesktopdialog.cpp:73
+#, kde-format
+msgctxt "@info"
+msgid "%1 is exercising remote control privileges:"
+msgstr "%1 იყენებს დაშორებული მართვის პრივილეგიებს:"
+
+#: src/remotedesktopdialog.cpp:77
+#, kde-format
+msgctxt ""
+"@info As in, 'an application is exercising privileges to access to see "
+"what’s on the screen'. '-' is Markdown, do not translate"
+msgid ""
+"\n"
+" - See what’s on the screen"
+msgstr ""
+"\n"
+" - ნახვა, რა არის ეკრანზე"
+
+#: src/remotedesktopdialog.cpp:81
+#, kde-format
+msgctxt ""
+"@info As in, 'an application is exercising privileges to control input "
+"devices'. '-' is Markdown, do not translate"
+msgid ""
+"\n"
+" - Move the pointer and type keystrokes"
+msgstr ""
+"\n"
+" - გაარხიოს თაგუნას კურსორი და დააჭიროს ღილაკებს"
+
+#: src/RemoteDesktopDialog.qml:36
+#, kde-format
+msgctxt "@action:button Allow the application to gain extra privileges"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/RemoteDesktopDialog.qml:37
+#, kde-format
+msgctxt "@action:button Deny the application gaining extra privileges"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/screencast.cpp:154
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Sharing Not Available"
+msgstr "ეკრანის გაზიარება ხელმისაწვდომი არაა"
+
+#: src/screencast.cpp:156
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The application <application>%1</application> tried to start a screen "
+"sharing session but screen sharing is not available on this system. Please "
+"ensure you are running a Wayland session with a compatible window manager "
+"such as KWin."
+msgstr ""
+"აპლიკაციამ <application>%1</application> სცადა, ეკრანის გაზიარების სესია "
+"დაეწყო, მაგრამ ეკრანის გაზიარება ამ სისტემაზე ხელმისაწვდომი არაა. "
+"დარწმუნდით, რომ გაშვებული გაქვთ Wayland-ის სესია ისეთი თავსებადი ფანჯრების "
+"მმართველით, როგორიცაა KWin."
+
+#: src/screencast.cpp:160
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The application <application>%1</application> tried to start a screen "
+"sharing session but screen sharing is not available in X11 sessions. Please "
+"switch to a Wayland session and try again."
+msgstr ""
+"აპლიკაციამ <application>%1</application> სცადა, გაეშვა ეკრანის გაზიარების "
+"სესია, მაგრამ ის ხელმისაწვდომი არაა X11-ის სესიებში. გადაერთეთ Wayland-ის "
+"სესიაზე და თავიდან სცადეთ."
+
+#: src/screencast.cpp:304
+#, kde-format
+msgctxt "Do not disturb mode is enabled because..."
+msgid "Screen sharing in progress"
+msgstr "მიმდინარეობს ეკრანის გაზიარება"
+
+#: src/screencast.cpp:473
+#, kde-format
+msgctxt "@action:inmenu stops screen/window sharing"
+msgid "End"
+msgstr "დასრულება"
+
+#: src/screencast.cpp:487
+#, kde-format
+msgctxt "@info:tooltip %1 the app that receives the screencast"
+msgid "Sharing contents to %1"
+msgstr "შემცველობის გაზიარება %1-სთან"
+
+#: src/screencast.cpp:488
+#, kde-format
+msgctxt ""
+"SNI title that indicates there's a process seeing our windows or screens"
+msgid "Screen casting"
+msgstr "ეკრანის გაზიარება"
+
+#: src/screenchooserdialog.cpp:201
+#, kde-format
+msgid "Share this screen with an unidentifiable application?"
+msgstr "გავუზიარო ეს ეკრანი უცნობ აპლიკაციას?"
+
+#: src/screenchooserdialog.cpp:203
+#, kde-format
+msgid "Share this screen with %1?"
+msgstr "გავუზიარო ეს ეკრანი %1-ს?"
+
+#: src/screenchooserdialog.cpp:208
+#, kde-format
+msgid "Choose screens to share with an unidentifiable application:"
+msgstr "აირჩიეთ ეკრანები, რომლის გაზიარებაც გსურთ უცნობი აპლიკაციისთვის:"
+
+#: src/screenchooserdialog.cpp:210
+#, kde-format
+msgid "Choose screens to share with %1:"
+msgstr "აირჩიეთ, ეკრანები, რომლის %1-სთან გაზიარებაც გსურთ:"
+
+#: src/screenchooserdialog.cpp:214
+#, kde-format
+msgid "Choose a screen to share with an unidentifiable application:"
+msgstr "აირჩიეთ ეკრანი, რომლის გაზიარებაც გსურთ უცნობი აპლიკაციისთვის:"
+
+#: src/screenchooserdialog.cpp:216
+#, kde-format
+msgid "Choose a screen to share with %1:"
+msgstr "აირჩიეთ, ეკრანი, რომლის %1-სთან გაზიარებაც გსურთ:"
+
+#: src/screenchooserdialog.cpp:225
+#, kde-format
+msgid "Share this window with an unidentifiable application?"
+msgstr "გავუზიარო ეს ფანჯარა უცნობ აპლიკაციას?"
+
+#: src/screenchooserdialog.cpp:227
+#, kde-format
+msgid "Share this window with %1?"
+msgstr "გავუზიარო ეს ფანჯარა %1-ს?"
+
+#: src/screenchooserdialog.cpp:232
+#, kde-format
+msgid "Choose windows to share with an unidentifiable application:"
+msgstr "აირჩიეთ, რომელი ფანჯრების გაზიარება გსურთ უცნობი აპლიკაციისთვის:"
+
+#: src/screenchooserdialog.cpp:234
+#, kde-format
+msgid "Choose windows to share with %1:"
+msgstr "აირჩიეთ, რომელი ფანჯრების გაზიარება გსურთ %1-ისთვის:"
+
+#: src/screenchooserdialog.cpp:238
+#, kde-format
+msgid "Choose a window to share with an unidentifiable application:"
+msgstr "აირჩიეთ, რომელი ფანჯრის გაზიარება გსურთ უცნობი აპლიკაციისთვის:"
+
+#: src/screenchooserdialog.cpp:240
+#, kde-format
+msgid "Choose a window to share with %1:"
+msgstr "აირჩიეთ, რომელი ფანჯრის გაზიარება გსურთ %1-ისთვის:"
+
+#: src/screenchooserdialog.cpp:247
+#, kde-format
+msgid ""
+"Create a new virtual display to share with an unidentifiable application:"
+msgstr ""
+"ახალი ვირტუალური ეკრანის შექმნა მოთხოვნილი უცნობი აპლიკაციისთან "
+"გასაზიარებლად:"
+
+#: src/screenchooserdialog.cpp:249
+#, kde-format
+msgid "Create a new virtual display to share with %1:"
+msgstr "ახალი ვირტუალური ეკრანის შექმნა %1-სთვის გასაზიარებლად:"
+
+#: src/screenchooserdialog.cpp:255
+#, kde-format
+msgid "Choose what to share with an unidentifiable application:"
+msgstr "აირჩიეთ, რისი გაზიარება გსურთ უცნობი აპლიკაციისთვის:"
+
+#: src/screenchooserdialog.cpp:257
+#, kde-format
+msgid "Choose what to share with %1:"
+msgstr "აირჩიეთ, რისი გაზიარება გსურთ %1-ისთვის:"
+
+#: src/screenchooserdialog.cpp:263
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Only share anything if you know which application made the request."
+msgstr ""
+"გაუზიარეტ, მხოლოდ, მაშინ, თუ იცით, რომელმა აპლიკაციამ გააკეთა მოთხოვნა."
+
+#: src/ScreenChooserDialog.qml:121
+#, kde-format
+msgctxt "placeholder text for searchfield"
+msgid "Search…"
+msgstr "ძებნა…"
+
+#: src/ScreenChooserDialog.qml:167
+#, kde-format
+msgctxt ""
+"@label separator line label between screen selection and window selection"
+msgid "Windows"
+msgstr "ფანჯრები"
+
+#: src/ScreenChooserDialog.qml:186
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Sharing Requested"
+msgstr "მოთხოვნილია ეკრანის გაზიარება"
+
+#: src/ScreenChooserDialog.qml:199
+#, kde-format
+msgid "Share"
+msgstr "ზიარი"
+
+#: src/screenshotdialog.cpp:117
+#, kde-format
+msgid "Full Screen"
+msgstr "სრულეკრანიანი რეჟიმი"
+
+#: src/screenshotdialog.cpp:118
+#, kde-format
+msgid "Current Screen"
+msgstr "მიმდინარე ეკრანი"
+
+#: src/screenshotdialog.cpp:119
+#, kde-format
+msgid "Active Window"
+msgstr "აქტიური ფანჯარა"
+
+#: src/ScreenshotDialog.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Screenshot Requested"
+msgstr "მოთხოვნილია ეკრანის ანაბეჭდი"
+
+#: src/ScreenshotDialog.qml:28
+#, kde-format
+msgctxt "@info"
+msgid "Allow an unidentifiable application to take a screenshot?"
+msgstr "მივცე უცნობ აპლიკაციას ნებართვა, ეკრანის ანაბეჭდი გადაიღოს?"
+
+#: src/ScreenshotDialog.qml:29
+#, kde-format
+msgctxt "@info %1 is the name of an application"
+msgid "Allow %1 to take a screenshot?"
+msgstr "მივცე %1-ს ნებართვა, ეკრანის ანაბეჭდი გადაიღოს?"
+
+#: src/ScreenshotDialog.qml:42
+#, kde-format
+msgid "Capture Mode"
+msgstr "ჩაჭერის რეჟიმი"
+
+#: src/ScreenshotDialog.qml:46
+#, kde-format
+msgid "Area:"
+msgstr "ფართობი:"
+
+#: src/ScreenshotDialog.qml:51
+#, kde-format
+msgid "Delay:"
+msgstr "დაყოვნება:"
+
+#: src/ScreenshotDialog.qml:55
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 წამი"
+msgstr[1] "%1 წამი"
+
+#: src/ScreenshotDialog.qml:60
+#, kde-format
+msgid "Content Options"
+msgstr "შემცველობის პარამეტრები"
+
+#: src/ScreenshotDialog.qml:64
+#, kde-format
+msgctxt "@option:check Refers to the on-screen 'mouse pointer'"
+msgid "Include pointer"
+msgstr "კურსორის ჩათვლით"
+
+#: src/ScreenshotDialog.qml:69
+#, kde-format
+msgid "Include window borders"
+msgstr "ფანჯრის საზღვრების ჩათვლით"
+
+#: src/ScreenshotDialog.qml:83
+#, kde-format
+msgctxt "@action:button Allow the application to use the screenshot"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/ScreenshotDialog.qml:84
+#, kde-format
+msgctxt "@action:button Deny the application's request to take a screenshot"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/ScreenshotDialog.qml:94
+#, kde-format
+msgctxt "@action:button"
+msgid "Take Screenshot"
+msgstr "ეკრანის ანაბეჭდის გადაღება"
+
+#: src/UsbDialog.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Device Access Requested"
+msgstr "მოთხოვნილია წვდომა მოწყობილობაზე"
+
+#: src/UsbDialog.qml:23
+#, kde-format
+msgctxt "@info"
+msgid "Allow an unidentifiable application to access the following device?"
+msgid_plural ""
+"Allow an unidentifiable application to access the following devices?"
+msgstr[0] "მივცე უცნობ აპლიკაციას უფლება, ჰქონდეს წვდომა შემდეგ მოწყობილობაზე?"
+msgstr[1] ""
+"მივცე უცნობ აპლიკაციას უფლება, ჰქონდეს წვდომა შემდეგ მოწყობილობებზე?"
+
+#: src/UsbDialog.qml:24
+#, kde-format
+msgctxt "@info %2 is the name of the application"
+msgid "Allow %2 to access the following device?"
+msgid_plural "Allow %2 to access the following devices?"
+msgstr[0] "დართავთ ნებას %2-ს, ჰქონდეს წვდომა შემდეგ მოწყობილობაზე?"
+msgstr[1] "დართავთ ნებას %2-ს, ჰქონდეს წვდომა შემდეგ მოწყობილობებზე?"
+
+#: src/UsbDialog.qml:67
+#, kde-format
+msgctxt "@action:button Allow the application to access devices"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/UsbDialog.qml:68
+#, kde-format
+msgctxt "@action:button Deny the application's request to access devices"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/userinfodialog.cpp:52
+#, kde-format
+msgctxt "@title"
+msgid "Share user info with %1?"
+msgstr "გავუზიარო მომხმარებლის ინფორმაცია %1-ს?"
+
+#: src/userinfodialog.cpp:56
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"The application will be able to see your username, full name, and profile "
+"picture.<nl/><nl/>The application did not provide a reason."
+msgstr ""
+"საშუალებას აძლევს აპლიკაციას, დაინახოს თქვენი მომხმარებლის სახელი, სრული "
+"სახელი და პროფილის სურათი.<nl/><nl/>აპლიკაციას მიზეზი არ მოუწოდებია."
+
+#: src/userinfodialog.cpp:57
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"The application will be able to see your username, full name, and profile "
+"picture.<nl/><nl/>Reason: “%1”"
+msgstr ""
+"საშუალებას აძლევს აპლიკაციას, დაინახოს თქვენი მომხმარებლის სახელი, სრული "
+"სახელი და პროფილის სურათი.<nl/><nl/>მიზეზი: \"%1\""
+
+#: src/UserInfoDialog.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "User Information Requested"
+msgstr "მოთხოვნილია ინფორმაცია მომხმარებელზე"
+
+#: src/UserInfoDialog.qml:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Share"
+msgstr "გაზიარება"
+
+#: src/WallpaperDialog.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Wallpaper Change Requested"
+msgstr "მოთხოვნილია ფონის სურათის შეცვლა"
+
+#: src/WallpaperDialog.qml:25
+#, kde-format
+msgctxt "@info"
+msgid "Allow an unidentifiable application to change the desktop wallpaper?"
+msgstr "მივცე უცნობ აპლიკაციას უფლება, სამუშაო მაგიდის ფონის სურათი შეცვალოს?"
+
+#: src/WallpaperDialog.qml:27
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Allow an unidentifiable application to change the lock screen wallpaper?"
+msgstr ""
+"მივცე უცნობ აპლიკაციას ნებართვა, ჩაკეტილი ეკრანის ფონის სურათი შეცვალოს?"
+
+#: src/WallpaperDialog.qml:29
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Allow an unidentifiable application to change desktop and lock screen "
+"wallpapers?"
+msgstr ""
+"მივცე უცნობ აპლიკაციას ნებართვა, სამუშაო მაგიდის და ჩაკეტილი ეკრანის ფონი "
+"შეცვალოს?"
+
+#: src/WallpaperDialog.qml:34
+#, kde-format
+msgctxt "@info %1 is the application name"
+msgid "Allow %1 to change the desktop wallpaper?"
+msgstr "მივცე %1-ს ნებართვა, სამუშაო მაგიდის ფონის სურათი შეცვალოს?"
+
+#: src/WallpaperDialog.qml:36
+#, kde-format
+msgctxt "@info %1 is the application name"
+msgid "Allow %1 to change the lock screen wallpaper?"
+msgstr "მივცე %1-ს ნებართვა, ჩაკეტილი ეკრანის ფონის სურათ შეცვალოს?"
+
+#: src/WallpaperDialog.qml:38
+#, kde-format
+msgctxt "@info %1 is the application name"
+msgid "Allow %1 to change desktop and lock screen wallpapers?"
+msgstr ""
+"მივცე %1-ს ნებართვა, შეცვალოს ჩაკეტილი ეკრანის და სამუშაო მაგიდის ფონის "
+"სურათი?"
+
+#: src/WallpaperDialog.qml:55
+#, kde-format
+msgctxt "@action:button Allow the application to change the wallpaper"
+msgid "Allow"
+msgstr "დაშვება"
+
+#: src/WallpaperDialog.qml:56
+#, kde-format
+msgctxt ""
+"@action:button Deny the applicatinon's request to change the wallpaper"
+msgid "Deny"
+msgstr "უარყოფა"
+
+#: src/waylandintegration.cpp:217 src/waylandintegration.cpp:260
+#, kde-format
+msgid "Failed to start screencasting"
+msgstr "ეკრანის გადაცემის დაწყების შეცდომა"
+
+#: src/waylandintegration.cpp:381
+#, kde-format
+msgid "Remote desktop"
+msgstr "დაშორებული სამუშაო მაგიდა"
+
+#~ msgctxt "@info"
+#~ msgid "Only allow if you know which application made the request."
+#~ msgstr ""
+#~ "დაუშვით, მხოლოდ, მაშინ, თუ იცით, რომელმა აპლიკაციამ გააკეთა მოთხოვნა."
