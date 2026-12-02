@@ -1,0 +1,846 @@
+# translation of kcm_printer_manager.po to Slovak
+# SPDX-FileCopyrightText: 2023 Roman Paholík <wizzardsk@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_printer_manager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-18 00:47+0000\n"
+"PO-Revision-Date: 2023-12-09 08:55+0100\n"
+"Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
+"Language-Team: Slovak <kde-sk@linux.sk>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 23.08.3\n"
+
+#: printermanager.cpp:100
+#, kde-format
+msgid "Add a new printer"
+msgstr "Pridať tlačiareň"
+
+#: printermanager.cpp:102
+#, kde-format
+msgid "Add a new printer group"
+msgstr "Pridať novú skupinu tlačiarní"
+
+#: printermanager.cpp:104 printermanager.cpp:106
+#, kde-format
+msgid "Configure a printer"
+msgstr "Nastaviť..."
+
+#: printermanager.cpp:325
+#, kde-format
+msgctxt "@list:item"
+msgid "IPP Everywhere™"
+msgstr "IPP Everywhere™"
+
+#: printermanager.cpp:352
+#, kde-format
+msgctxt "@list:item"
+msgid "Driverless"
+msgstr "Driverless"
+
+#: printermanager.cpp:355
+#, kde-format
+msgctxt "@list:item"
+msgid "PPD File"
+msgstr "PPD File"
+
+#: printermanager.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid "Failed to get server settings: %1"
+msgstr "Zlyhalo získanie nastavení servera: %1"
+
+#: printermanager.cpp:434
+#, kde-format
+msgctxt "@info"
+msgid "Server Settings Not Saved: (%1): %2"
+msgstr "Chyba servera: (%1): %2"
+
+#: printermanager.cpp:441
+#, kde-format
+msgctxt "@info"
+msgid "Fatal Save Server Settings: (%1): %2"
+msgstr "Fatal Save Server Settings: (%1): %2"
+
+#: scpinstaller.cpp:71
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Install Error (package: %1)\n"
+"Check authentication credentials and make sure PackageKit is installed "
+"properly."
+msgstr ""
+"Install Error (package: %1)\n"
+"Zaškrtnite authentication credentials and make sure PackageKit is installed "
+"properly."
+
+#: ui/components/AddressExamples.qml:26
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Example Addresses"
+msgstr "Example Addresses"
+
+#: ui/components/BaseDevice.qml:86
+#, kde-format
+msgctxt "@label:title"
+msgid "Printing Device"
+msgstr "Otvoriť tlačovú frontu..."
+
+#: ui/components/BaseDevice.qml:116
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Address:"
+msgstr "Adresa:"
+
+#: ui/components/BaseDevice.qml:126
+#, kde-format
+msgctxt "@info The printer/device address"
+msgid "Enter device address"
+msgstr "Zadajte device address"
+
+#: ui/components/Direct.qml:25
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Choose a device connection"
+msgstr "Vyberte a device connection"
+
+#: ui/components/Drivers.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Recommended Driver"
+msgstr "Vyberte Recommended Driver"
+
+#: ui/components/Drivers.qml:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Recommended drivers are based on printer make/model and connection type"
+msgstr ""
+"Odporúčané ovládače sú určené na základe výrobcu/modelu tlačiarne a typu "
+"pripojenia."
+
+#: ui/components/Drivers.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Manual Driver Search…"
+msgstr "Manual Driver Search…"
+
+#: ui/components/Drivers.qml:78
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Search for and select a driver based on printer make/model"
+msgstr "Vyhľadať a vybrať ovládač na základe značky/modelu tlačiarne"
+
+#: ui/components/Lpd.qml:22
+#, kde-format
+msgctxt "@title:group"
+msgid "Line Printer Daemon (LPD) Protocol"
+msgstr "Line Printer Daemon (LPD) Protocol"
+
+#: ui/components/Lpd.qml:23
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the LPD device"
+msgstr "Zadajte the address of the LPD device"
+
+#: ui/components/Lpd.qml:63
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Queue:"
+msgstr "Poradie:"
+
+#: ui/components/Lpd.qml:68
+#, kde-format
+msgctxt "@info:placeholder The LPD device queue name"
+msgid "LPD queue name"
+msgstr "LPD queue name"
+
+#: ui/components/Lpd.qml:75 ui/components/ManualUri.qml:82
+#: ui/components/Socket.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue with Address…"
+msgstr "Continue with Address…"
+
+#: ui/components/Lpd.qml:92
+#, kde-format
+msgctxt "@info:status"
+msgid "Invalid LPD URL: %1"
+msgstr "Invalid LPD URL: %1"
+
+#: ui/components/ManualUri.qml:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Find remote printing devices"
+msgstr "Find remote printing devices"
+
+#: ui/components/ManualUri.qml:24
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the remote host/device"
+msgstr "Zadajte the address of the remote host/device"
+
+#: ui/components/ManualUri.qml:57
+#, kde-format
+msgctxt "@info:status"
+msgid "No Printers found at host: %1"
+msgstr "No Printers found at host: %1"
+
+#: ui/components/ManualUri.qml:62
+#, kde-format
+msgctxt "@info:status"
+msgid "CUPS request error (%1): %2"
+msgstr "CUPS request chyba (%1): %2"
+
+#: ui/components/ManualUri.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Printer…"
+msgstr "Pridať tlačiareň"
+
+#: ui/components/ManualUri.qml:93
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If the printer address is known, enter it and choose <interface>Continue</"
+"interface>.  If the printer is on a remote host, enter that address and "
+"choose <interface>Search</interface>."
+msgstr ""
+"If the printer address is known, enter it and choose <interface>Continue</"
+"interface>.  If the printer is on a remote host, enter that address and "
+"choose <interface>Search</interface>."
+
+#: ui/components/Smb.qml:16
+#, kde-format
+msgctxt "@title:group"
+msgid "Set up a printer on a Windows Network"
+msgstr "Nastaviť tlačiareň v sieti Windows"
+
+#: ui/components/Smb.qml:17
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the Windows Printer"
+msgstr "Zadajte adresu tlačiarne Windows"
+
+#: ui/components/Smb.qml:45
+#, kde-format
+msgctxt "@label:textbox Authentication user name"
+msgid "Username:"
+msgstr "Používateľské meno:"
+
+#: ui/components/Smb.qml:50
+#, kde-format
+msgctxt "@label:textbox Authentication password"
+msgid "Password:"
+msgstr "Heslo:"
+
+#: ui/components/Smb.qml:54
+#, kde-format
+msgctxt "@action:button Accept current values and continue"
+msgid "Save Printer…"
+msgstr "Pridať tlačiareň"
+
+#: ui/components/Smb.qml:76
+#, kde-format
+msgctxt "@info:status"
+msgid "Invalid Printer URL: %1"
+msgstr "Neplatná URL tlačiarne: %1"
+
+#: ui/components/Socket.qml:19
+#, kde-format
+msgctxt "@title:group"
+msgid "AppSocket Protocol (aka JetDirect)"
+msgstr "AppSocket Protocol (aka JetDirect)"
+
+#: ui/components/Socket.qml:20
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter the address of the AppSocket device"
+msgstr "Zadajte the address of the AppSocket device"
+
+#: ui/components/Socket.qml:65
+#, kde-format
+msgid "Invalid Socket URL: %1"
+msgstr "Neplatná adresa URL soketu: %1"
+
+#: ui/FindPrinter.qml:128
+#, kde-format
+msgctxt "@title:window"
+msgid "Set up a Printer Connection"
+msgstr "Nastaviť up a Printer Connection"
+
+#: ui/FindPrinter.qml:132 ui/main.qml:276
+#, kde-format
+msgctxt "@action:button"
+msgid "Refresh"
+msgstr "Obnoviť"
+
+#: ui/FindPrinter.qml:142
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Detected Devices"
+msgstr "Show Detected Devices"
+
+#: ui/FindPrinter.qml:143
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Manual Options"
+msgstr "Show Manual Options"
+
+#: ui/FindPrinter.qml:219
+#, kde-format
+msgctxt "@info:status"
+msgid "This feature is not available (%1)"
+msgstr "This feature nie je dostupný (%1)"
+
+#: ui/FindPrinter.qml:228
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to automatically discover any printing devices"
+msgstr "Unschopný automatically discover any printing devices"
+
+#: ui/FindPrinter.qml:229
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"Choose \"Refresh\" to try again or choose a manual configuration option from "
+"the list"
+msgstr ""
+"Vyberte \"Refresh\" to try again or choose a manual configuration option "
+"from the list"
+
+#: ui/FindPrinter.qml:238
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Choose a manual configuration option from the list"
+msgstr "Vyberte a manual configuration option from the list"
+
+#: ui/Global.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "CUPS Server Settings"
+msgstr "CUPS Server Settings"
+
+#: ui/Global.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "CUPS Print Server Admin"
+msgstr "CUPS Print Server Admin"
+
+#: ui/Global.qml:31
+#, kde-format
+msgctxt "@action:button Reset to current settings"
+msgid "Reset"
+msgstr "Obnoviť"
+
+#: ui/Global.qml:37
+#, kde-format
+msgctxt "@action:button Apply new settings"
+msgid "Apply"
+msgstr "Použiť"
+
+#: ui/Global.qml:89
+#, kde-format
+msgid "Please wait while the CUPS server restarts"
+msgstr "Počkajte, kým sa server CUPS reštartuje"
+
+#: ui/Global.qml:127
+#, kde-format
+msgctxt "@option:check"
+msgid "Share printers connected to this system"
+msgstr "Zdieľať tlačiarne pripojené k tomuto systému"
+
+#: ui/Global.qml:139
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow printing from the Internet"
+msgstr "Povoliť tlač z Internetu"
+
+#: ui/Global.qml:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow remote administration"
+msgstr "Povoliť vzdialenú správu"
+
+#: ui/Global.qml:150
+#, kde-format
+msgctxt "@option:check"
+msgid "Allow users to cancel any job (not just their own)"
+msgstr "Povoliť užívateľom zrušenie akejkoľvek úlohy (nie iba ich vlastnej)"
+
+#: ui/InstallDialog.qml:15
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Setup Helpers"
+msgstr "Printer Setup Helpers"
+
+#: ui/InstallDialog.qml:71
+#, kde-format
+msgctxt "@info:status"
+msgid "Install has completed successfully"
+msgstr "Install has completed úspešne"
+
+#: ui/InstallDialog.qml:73
+#, kde-format
+msgctxt "@info:status"
+msgid "Installation failed"
+msgstr "Installation zlyhalo"
+
+#: ui/InstallDialog.qml:75
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing…"
+msgstr "Installing…"
+
+#: ui/InstallDialog.qml:91
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Report this issue to %1"
+msgstr "Report toto jesue to %1"
+
+#: ui/main.qml:35
+#, kde-format
+msgid "new_queue"
+msgstr "nová_fronta"
+
+#: ui/main.qml:35
+#, kde-format
+msgid "new_group"
+msgstr "nová_skupina"
+
+#: ui/main.qml:84
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"A printer support package that provides convenience features does not appear "
+"to be installed.<nl/><nl/>Because this distro does not include PackageKit, "
+"we cannot provide an install option. Please use your package manager to "
+"install the <command>system-config-printer</command> package manually."
+msgstr ""
+"A printer support package that provides convenience features does not appear "
+"to be installed.<nl/><nl/>Because this distro does not include PackageKit, "
+"we cannot provide an install option. Please use your package manager to "
+"install the <command>system-config-printer</command> package manually."
+
+#: ui/main.qml:86
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"A printer support package that provides convenience features does not appear "
+"to be installed."
+msgstr ""
+"A printer support package that provides convenience features does not appear "
+"to be installed."
+
+#: ui/main.qml:92
+#, kde-format
+msgctxt "@action:button Install printer setup helper package"
+msgid "Install It"
+msgstr "Install It"
+
+#: ui/main.qml:123
+#, kde-format
+msgctxt "@action:button The thing being added is a printer"
+msgid "Add…"
+msgstr "Pridať…"
+
+#: ui/main.qml:124
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Printer…"
+msgstr "Pridať tlačiareň"
+
+#: ui/main.qml:130
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Group…"
+msgstr "Pridať skupinu…"
+
+#: ui/main.qml:136
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure Print Server…"
+msgstr "Nastaviť..."
+
+#: ui/main.qml:263
+#, kde-format
+msgctxt "@info:status"
+msgid "No printers are currently set up"
+msgstr "No printers are currently set up"
+
+#: ui/main.qml:264
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"Click <interface>Add…</interface> to set up a new printer on this computer"
+msgstr ""
+"Click <interface>Add…</interface> to set up a new printer on this computer"
+
+#: ui/main.qml:273
+#, kde-format
+msgctxt "@info:status"
+msgid "Printing services not available"
+msgstr "Printing services not dostupné"
+
+#: ui/main.qml:274
+#, kde-kuit-format
+msgctxt "@info:usagetip"
+msgid ""
+"Click <interface>Configure Print Server…</interface> to check settings, or "
+"verify that the CUPS system service is active."
+msgstr ""
+"Kliknite na <interface>Nastaviť tlačový server…</interface> na kontrolu "
+"nastavení, alebo overte, že systémová služba CUPS je aktívna."
+
+#: ui/main.qml:314
+#, kde-format
+msgid "Printers"
+msgstr "Tlačiarne"
+
+#: ui/main.qml:314
+#, kde-format
+msgid "Printer Groups"
+msgstr "Skupiny tlačiarní"
+
+#: ui/main.qml:375
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Print Queue"
+msgstr "Otvoriť tlačovú frontu..."
+
+#: ui/main.qml:384
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Resume printing"
+msgstr "Pokračovať v tlači"
+
+#: ui/main.qml:385
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause printing"
+msgstr "Pozastaviť tlač"
+
+#: ui/main.qml:391
+#, kde-format
+msgctxt "@action:button Resume printing"
+msgid "Resume"
+msgstr "Pokračovať"
+
+#: ui/main.qml:392
+#, kde-format
+msgctxt "@action:button Pause printing"
+msgid "Pause"
+msgstr "Pozastaviť"
+
+#: ui/MakeModel.qml:91
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a printer make/model"
+msgstr "Vyberte a printer make/model"
+
+#: ui/MakeModel.qml:93
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Driver (%1)"
+msgstr "Printer Driver (%1)"
+
+#: ui/MakeModel.qml:100
+#, kde-format
+msgctxt "@title:window"
+msgid "Printer Driver"
+msgstr "Printer Driver"
+
+#: ui/MakeModel.qml:146
+#, kde-format
+msgctxt "@action:button Select ipp everywhere driver"
+msgid "Use IPP Everywhere™"
+msgstr "Use IPP Everywhere™"
+
+#: ui/MakeModel.qml:161
+#, kde-format
+msgid "Save"
+msgstr "Uložiť"
+
+#: ui/MakeModel.qml:166
+#, kde-format
+msgid "Select a PostScript Printer Description (PPD) file"
+msgstr "Vyberte súbor PostScript Printer Description (PPD)"
+
+#: ui/MakeModel.qml:173
+#, kde-format
+msgid "Printer model is required.  Please select a printer model."
+msgstr "Je potrebný model tlačiarne. Vyberte prosím model tlačiarne."
+
+#: ui/MakeModel.qml:230
+#, kde-format
+msgctxt "@option:radio"
+msgid "Select Make and Model:"
+msgstr "Vyberte Make and Model:"
+
+#: ui/MakeModel.qml:242
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter Models"
+msgstr "Filter Models"
+
+#: ui/MakeModel.qml:336
+#, kde-format
+msgctxt "@option:radio"
+msgid "PPD file:"
+msgstr "PPD file:"
+
+#: ui/MakeModel.qml:355
+#, kde-format
+msgctxt "@action:button"
+msgid "Select PPD File…"
+msgstr "Vyberte PPD File…"
+
+#: ui/MakeModel.qml:363
+#, kde-format
+msgid "Select"
+msgstr "Vybrať"
+
+#: ui/MakeModel.qml:364
+#, kde-format
+msgid "PostScript Printer Description Files (*.ppd)"
+msgstr "Súbory PostScript Printer Description (*.ppd)"
+
+#: ui/PrinterSettings.qml:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Group"
+msgstr "Pridať skupinu"
+
+#: ui/PrinterSettings.qml:47
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Printer"
+msgstr "Pridať tlačiareň"
+
+#: ui/PrinterSettings.qml:58
+#, kde-format
+msgid "Configure…"
+msgstr "Nastaviť..."
+
+#: ui/PrinterSettings.qml:63
+#, kde-format
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: ui/PrinterSettings.qml:80
+#, kde-format
+msgctxt "@action:button"
+msgid "CUPS Printers Overview Help"
+msgstr "CUPS Printers Overview Help"
+
+#: ui/PrinterSettings.qml:86
+#, kde-format
+msgctxt "@action:button"
+msgid "Printer/Device Admin Page"
+msgstr "Printer/Device Admin Page"
+
+#: ui/PrinterSettings.qml:104
+#, kde-format
+msgctxt "@action:button Add printer"
+msgid "Add"
+msgstr "Pridať"
+
+#: ui/PrinterSettings.qml:105
+#, kde-format
+msgctxt "@action:button Apply changes"
+msgid "Apply"
+msgstr "Použiť"
+
+#: ui/PrinterSettings.qml:113
+#, kde-format
+msgctxt "@info:status"
+msgid "Queue name is required. Enter a unique queue name."
+msgstr "Queue name is vyžadované. Zadajte a unique queue name."
+
+#: ui/PrinterSettings.qml:118
+#, kde-format
+msgctxt "@info:status"
+msgid "Queue name must be unique. Enter a unique queue name."
+msgstr "Queue name musí byť unique. Zadajte a unique queue name."
+
+#: ui/PrinterSettings.qml:126
+#, kde-format
+msgctxt "@info:status"
+msgid "Make/Model is required. Choose \"Select\" to pick Make/Model"
+msgstr "Make/Model is vyžadované. Vyberte \"Select\" to pick Make/Model"
+
+#: ui/PrinterSettings.qml:136
+#, kde-format
+msgctxt "@info:status"
+msgid "Configuring %1, please wait…"
+msgstr "Configuring %1, please wait…"
+
+#: ui/PrinterSettings.qml:178
+#, kde-format
+msgid "Failed to remove the printer: %1"
+msgstr "Nepodarilo sa odstrániť tlačiareň: %1"
+
+#: ui/PrinterSettings.qml:211
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Group?"
+msgstr "Odstrániť skupinu"
+
+#: ui/PrinterSettings.qml:212
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Printer?"
+msgstr "Odstrániť tlačiareň"
+
+#: ui/PrinterSettings.qml:214
+#, kde-format
+msgctxt "@info %1 is the name of a printer or printer group"
+msgid "'%1' will be removed."
+msgstr "'%1' bude removed."
+
+#: ui/PrinterSettings.qml:221
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Group"
+msgstr "Odstrániť skupinu"
+
+#: ui/PrinterSettings.qml:222
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Printer"
+msgstr "Odstrániť tlačiareň"
+
+#: ui/PrinterSettings.qml:231
+#, kde-format
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: ui/PrinterSettings.qml:353
+#, kde-format
+msgctxt "@action:check Set default printer"
+msgid "Default printer"
+msgstr "Predvolená tlačiareň"
+
+#: ui/PrinterSettings.qml:368
+#, kde-format
+msgctxt "@info"
+msgid "To change the default printer, set another printer as the default."
+msgstr ""
+"Ak chcete zmeniť predvolenú tlačiareň, nastavte ako predvolenú inú tlačiareň."
+
+#: ui/PrinterSettings.qml:377
+#, kde-format
+msgctxt "@action:check"
+msgid "Share this group"
+msgstr "Share this group"
+
+#: ui/PrinterSettings.qml:378
+#, kde-format
+msgctxt "@action:check"
+msgid "Share this printer"
+msgstr "Zdieľať túto tlačiareň"
+
+#: ui/PrinterSettings.qml:385
+#, kde-format
+msgctxt "@action:check"
+msgid "Accepting print jobs"
+msgstr "Accepting print jobs"
+
+#: ui/PrinterSettings.qml:433
+#, kde-format
+msgctxt "@action:button"
+msgid "Print Test Page"
+msgstr "Vytlačiť skúšobnú stránku"
+
+#: ui/PrinterSettings.qml:439
+#, kde-format
+msgctxt "@action:button"
+msgid "Print Self-Test Page"
+msgstr "Vytlačiť samo-testovaciu stránku"
+
+#: ui/PrinterSettings.qml:446
+#, kde-format
+msgctxt "@action:button"
+msgid "Clean Print Heads"
+msgstr "Vyčistiť tlačové hlavy"
+
+#: ui/PrinterSettings.qml:464
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Queue Name:"
+msgstr "Queue Name:"
+
+#: ui/PrinterSettings.qml:489
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Popis:"
+
+#: ui/PrinterSettings.qml:501
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Location:"
+msgstr "Umiestnenie:"
+
+#: ui/PrinterSettings.qml:513
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Connection:"
+msgstr "Pripojenie:"
+
+#: ui/PrinterSettings.qml:527
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Member Printers:"
+msgstr "Member Printers:"
+
+#: ui/PrinterSettings.qml:663
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Make/Model:"
+msgstr "Zhotoviteľ/Model:"
+
+#: ui/PrinterSettings.qml:678
+#, kde-format
+msgctxt "@action:button Select printer make/model"
+msgid "Select…"
+msgstr "Vybrať..."
+
+#~ msgctxt "@info"
+#~ msgid "Failed to configure class: "
+#~ msgstr "Zlyhalo nastavenie triedy: "
+
+#~ msgctxt "@info"
+#~ msgid "Failed to configure printer: "
+#~ msgstr "Zlyhalo nastavenie tlačiarne: "
+
+#~ msgid "Failed to perform request: %1"
+#~ msgstr "Zlyhalo vykonanie požiadavky: %1"
+
+#~ msgid "Print Self-Test Page"
+#~ msgstr "Vytlačiť samo-testovaciu stránku"
+
+#~ msgid "Clean Print Heads"
+#~ msgstr "Vyčistiť tlačové hlavy"
+
+#~ msgid "Refresh"
+#~ msgstr "Obnoviť"
+
+#, fuzzy
+#~ msgctxt "@info:status This is the default printer"
+#~ msgid "** Default Printer"
+#~ msgstr "Predvolená tlačiareň"
+
+#~ msgctxt "@action:button"
+#~ msgid "Configure…"
+#~ msgstr "Nastaviť..."
+
+#~ msgid "Set Default Options"
+#~ msgstr "Nastaviť predvolené voľby"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Uri:"
+#~ msgstr "Uri:"

@@ -1,0 +1,144 @@
+# Translation of plasma_applet_org.kde.plasma.printmanager.po to Brazilian Portuguese
+# Copyright (C) 2013-2020 This file is copyright:
+# This file is distributed under the same license as the print-manager package.
+#
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2013, 2015, 2018, 2020.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2020, 2021, 2022, 2023.
+# SPDX-FileCopyrightText: 2025 Geraldo Simiao <geraldosimiao@fedoraproject.org>
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
+msgid ""
+msgstr ""
+"Project-Id-Version: print-manager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"PO-Revision-Date: 2026-04-30 07:09-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.04.0\n"
+
+#: src/plasmoid/FullRepresentation.qml:49 src/plasmoid/main.qml:61
+msgid "Printers"
+msgstr "Impressoras"
+
+#: src/plasmoid/FullRepresentation.qml:49
+msgid "Printer Groups"
+msgstr "Grupos de impressoras"
+
+#: src/plasmoid/FullRepresentation.qml:83 src/plasmoid/main.qml:82
+msgid "No printers have been configured or discovered"
+msgstr "Nenhuma impressora foi configurada ou identificada"
+
+#: src/plasmoid/FullRepresentation.qml:83
+msgid "No matches"
+msgstr "Nenhuma ocorrência"
+
+#: src/plasmoid/main.qml:66
+msgid "There is one print job in the queue"
+msgid_plural "There are %1 print jobs in the queue"
+msgstr[0] "Existe um trabalho de impressão na fila de espera"
+msgstr[1] "Existem %1 trabalhos de impressão na fila de espera"
+
+#: src/plasmoid/main.qml:75
+msgctxt "Printing document name with printer name"
+msgid "Printing %1 with %2"
+msgstr "Imprimindo %1 com %2"
+
+#: src/plasmoid/main.qml:77
+msgctxt "Printing with printer name"
+msgid "Printing with %1"
+msgstr "Imprimindo com %"
+
+#: src/plasmoid/main.qml:80
+msgid "Print queue is empty"
+msgstr "A fila de impressão está vazia"
+
+#: src/plasmoid/main.qml:89 src/plasmoid/PrinterDelegate.qml:70
+msgctxt "Number of active print jobs"
+msgid "%1"
+msgstr "%1"
+
+#: src/plasmoid/main.qml:119
+msgid "&Configure Printers…"
+msgstr "&Configurar impressoras…"
+
+#: src/plasmoid/PrinterDelegate.qml:51
+msgid "Resume"
+msgstr "Continuar"
+
+#: src/plasmoid/PrinterDelegate.qml:51
+msgid "Pause"
+msgstr "Pausar"
+
+#: src/plasmoid/PrinterDelegate.qml:77
+msgid "Configure Printer…"
+msgstr "Configurar impressora…"
+
+#: src/plasmoid/PrinterDelegate.qml:82
+msgid "View Print Queue"
+msgstr "Visualizar fila de impressão"
+
+#: src/plasmoid/PrinterDelegate.qml:157
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/plasmoid/PrinterDelegate.qml:192
+msgctxt "Number of additional print jobs"
+msgid "%1 more job"
+msgid_plural "%1 more jobs"
+msgstr[0] "%1 trabalho a mais"
+msgstr[1] "%1 trabalhos a mais"
+
+#~ msgid "Configure printer…"
+#~ msgstr "Configurar impressora…"
+
+#~ msgid "Show All Jobs"
+#~ msgstr "Mostrar todos os trabalhos"
+
+#~ msgid "Show Only Completed Jobs"
+#~ msgstr "Mostrar apenas os trabalhos concluídos"
+
+#~ msgid "Show Only Active Jobs"
+#~ msgstr "Mostrar apenas os trabalhos ativos"
+
+#~ msgid "Search…"
+#~ msgstr "Pesquisar..."
+
+#~ msgid "Resume printing"
+#~ msgstr "Continuar impressão"
+
+#~ msgid "Pause printing"
+#~ msgstr "Pausar impressão"
+
+#~ msgid "Search for a printer..."
+#~ msgstr "Procurar uma impressora..."
+
+#~ msgid "General"
+#~ msgstr "Geral"
+
+#~ msgid "Active jobs only"
+#~ msgstr "Apenas os trabalhos ativos"
+
+#~ msgid "%1, no active jobs"
+#~ msgstr "%1, nenhum trabalho ativo"
+
+#~ msgid "%1, %2 active job"
+#~ msgid_plural "%1, %2 active jobs"
+#~ msgstr[0] "%1, %2 trabalho ativo"
+#~ msgstr[1] "%1, %2 trabalhos ativos"
+
+#~ msgid "%1, %2 job"
+#~ msgid_plural "%1, %2 jobs"
+#~ msgstr[0] "%1, %2 trabalho"
+#~ msgstr[1] "%1, %2 trabalhos"
+
+#~ msgid "One job"
+#~ msgid_plural "%1 jobs"
+#~ msgstr[0] "Um trabalho"
+#~ msgstr[1] "%1 trabalhos"
