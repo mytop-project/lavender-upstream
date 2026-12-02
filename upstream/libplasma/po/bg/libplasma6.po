@@ -1,0 +1,341 @@
+# SPDX-FileCopyrightText: 2022-2026 Mincho Kondarev <mkondarev@yahoo.de>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-22 21:05+0000\n"
+"PO-Revision-Date: 2026-10-28 16:04+0200\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
+"Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#: declarativeimports/plasmaextracomponents/qml/BasicPlasmoidHeading.qml:82
+#, kde-format
+msgid "More actions"
+msgstr "Допълнителни действия"
+
+#: declarativeimports/plasmaextracomponents/qml/ContextualHelpButton.qml:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Contextual Help"
+msgstr "Показване на контекстна помощ"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Collapse"
+msgstr "Свиване"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Expand"
+msgstr "Разгъване"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:50
+#, kde-format
+msgid "Password"
+msgstr "Парола"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:57
+#, kde-format
+msgctxt ""
+"@action:button in text field, tooltip/accessible only, displays placeholders "
+"for characters"
+msgid "Hide Password"
+msgstr "Скриване на паролата"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:58
+#, kde-format
+msgctxt ""
+"@action:button in text field, tooltip/accessible only, reveals password "
+"chracters"
+msgid "Show Password"
+msgstr "Показване на паролата"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:62
+#, kde-format
+msgid "Search…"
+msgstr "Търсене…"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:64
+#, kde-format
+msgid "Search"
+msgstr "Търсене"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:75
+#, kde-format
+msgid "Clear search"
+msgstr "Изчистване на търсенето"
+
+#: plasma/applet.cpp:299
+#, kde-format
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: plasma/applet.cpp:745
+#, kde-format
+msgid "Activate %1 Widget"
+msgstr "Активиране на %1 Widget"
+
+#: plasma/containment.cpp:112 plasma/private/applet_p.cpp:98
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Remove %1"
+msgstr "Премахване на %1"
+
+#: plasma/containment.cpp:118 plasma/corona.cpp:314 plasma/corona.cpp:435
+#, kde-format
+msgid "Enter Edit Mode"
+msgstr "Влизане в режим на редактиране"
+
+#: plasma/containment.cpp:121 plasma/private/applet_p.cpp:103
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Configure %1..."
+msgstr "Конфигуриране на %1..."
+
+#: plasma/corona.cpp:263 plasma/corona.cpp:420
+#, kde-format
+msgid "Lock Widgets"
+msgstr "Заключване на уиджети"
+
+#: plasma/corona.cpp:263
+#, kde-format
+msgid "Unlock Widgets"
+msgstr "Отключване на уиджети"
+
+#: plasma/corona.cpp:312
+#, kde-format
+msgid "Exit Edit Mode"
+msgstr "Излизане от режима за редактиране"
+
+#: plasma/pluginloader.cpp:145
+#, kde-format
+msgid "Could not find requested component: %1"
+msgstr "Не можа да се намери заявения компонент:%1"
+
+#: plasma/private/applet_p.cpp:116
+#, kde-format
+msgid "Show Alternatives..."
+msgstr "Показване на алтернативи..."
+
+#: plasma/private/applet_p.cpp:234
+#, kde-format
+msgid "Widget Removed"
+msgstr "Уиджетът е премахнат"
+
+#: plasma/private/applet_p.cpp:235
+#, kde-format
+msgid "The widget \"%1\" has been removed."
+msgstr "Уиджетът „%1“  е премахнат."
+
+#: plasma/private/applet_p.cpp:239
+#, kde-format
+msgid "Panel Removed"
+msgstr "Панелът е премахнат"
+
+#: plasma/private/applet_p.cpp:240
+#, kde-format
+msgid "A panel has been removed."
+msgstr "Панелът е премахнат."
+
+#: plasma/private/applet_p.cpp:243
+#, kde-format
+msgid "Desktop Removed"
+msgstr "Работният плот е премахнат"
+
+#: plasma/private/applet_p.cpp:244
+#, kde-format
+msgid "A desktop has been removed."
+msgstr "Работният плот е премахнат."
+
+#: plasma/private/applet_p.cpp:247
+#, kde-format
+msgid "Undo"
+msgstr "Отмяна"
+
+#: plasma/private/applet_p.cpp:317
+#, kde-format
+msgid "Widget Settings"
+msgstr "Настройки на уиджет"
+
+#: plasma/private/applet_p.cpp:323
+#, kde-format
+msgid "Remove this Widget"
+msgstr "Премахване на този уиджет"
+
+#: plasma/private/containment_p.cpp:54
+#, kde-format
+msgid "Remove this Panel"
+msgstr "Премахване на този панел"
+
+#: plasma/private/containment_p.cpp:56
+#, kde-format
+msgid "Remove this Activity"
+msgstr "Премахване на тази дейност"
+
+#: plasma/private/containment_p.cpp:61
+#, kde-format
+msgid "Activity Settings"
+msgstr "Настройки на дейност"
+
+#: plasma/private/containment_p.cpp:73
+#, kde-format
+msgid "Add or Manage Widgets…"
+msgstr "Добавяне или управление на уиджети…"
+
+#: plasmaquick/appletquickitem.cpp:548
+#, kde-format
+msgid "The root item of %1 must be of type ContainmentItem"
+msgstr "Основният елемент на  %1 трябва да бъде от тип ContaimentItem"
+
+#: plasmaquick/appletquickitem.cpp:553
+#, kde-format
+msgid "The root item of %1 must be of type PlasmoidItem"
+msgstr "Основният елемент на  %1 трябва да бъде от тип PlasmoidItem"
+
+#: plasmaquick/appletquickitem.cpp:561
+#, kde-format
+msgid "Unknown Applet"
+msgstr "Неизвестна приставка"
+
+#: plasmaquick/appletquickitem.cpp:575
+#, kde-format
+msgid ""
+"This widget was written for an unknown older version of Plasma and is not "
+"compatible with Plasma %1. Please contact the widget's author for an updated "
+"version."
+msgstr ""
+"Този уиджет е написан за неизвестна по-стара версия на Plasma и не е "
+"съвместим с Plasma %1. Моля, свържете се с автора на уиджета за по-"
+"актуализирана версия."
+
+#: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
+#: plasmaquick/appletquickitem.cpp:591
+#, kde-format
+msgid "%1 is not compatible with Plasma %2"
+msgstr "%1 не е съвместим с Plasma %2"
+
+#: plasmaquick/appletquickitem.cpp:582
+#, kde-format
+msgid ""
+"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"Please contact the widget's author for an updated version."
+msgstr ""
+"Този уиджет е написан за Plasma %1 и не е съвместим с Plasma %2. Моля, "
+"свържете се с автора на уиджета за по-актуализирана версия."
+
+#: plasmaquick/appletquickitem.cpp:588
+#, kde-format
+msgid ""
+"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"Please update Plasma in order to use the widget."
+msgstr ""
+"Този уиджет е написан за Plasma %1 и не е съвместим с Plasma %2. Моля, "
+"актуализирайте Plasma, за да можете да го използвате."
+
+#: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
+#, kde-format
+msgid "Sorry! There was an error loading %1."
+msgstr "За съжаление, възникна грешка при зареждане на %1."
+
+#: plasmaquick/appletquickitem.cpp:614
+#, kde-format
+msgid "Error loading QML file: %1 %2"
+msgstr "Грешка при зареждането на QML файл: %1 %2"
+
+#: plasmaquick/appletquickitem.cpp:618
+#, kde-format
+msgid "Error loading Applet: package %1 does not exist."
+msgstr "Грешка при зареждането на аплета: пакетът не съществува. %1"
+
+#: plasmaquick/appletquickitem.cpp:623
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error loading Applet: package format is invalid (does not contain any "
+"metadata)."
+msgstr ""
+"Грешка при зареждане на аплета: форматът на пакета е невалиден (не съдържа "
+"никакви метаданни)"
+
+#: plasmaquick/configview.cpp:194
+#, kde-format
+msgid "%1 — %2 Settings"
+msgstr "%1 — %2 настройки"
+
+#: plasmaquick/configview.cpp:195
+#, kde-format
+msgid "%1 Settings"
+msgstr "%1 Настройки"
+
+#: plasmaquick/containmentview.cpp:325
+#, kde-format
+msgctxt "Fatal error message: impossible to show panels or desktops"
+msgid "There was a problem loading %1. Please check your installation."
+msgstr ""
+"Възникна проблем при зареждането на %1. Моля, проверете инсталацията си."
+
+#: plasmaquick/containmentview.cpp:327
+#, kde-format
+msgid "Error Starting Plasma"
+msgstr "Грешка при стартиране на Plasma"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:574
+#, kde-format
+msgid "Plasma Package"
+msgstr "Пакет на Plasma"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:578
+#, kde-format
+msgid "Install"
+msgstr "Инсталиране"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:589
+#, kde-format
+msgid "Package Installation Failed"
+msgstr "Инсталацията на пакета е неуспешна"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:605
+#, kde-format
+msgid "The package you just dropped is invalid."
+msgstr "Пакетът, който току-що пуснахте, е невалиден."
+
+#: plasmaquick/plasmoid/containmentitem.cpp:614
+#, kde-format
+msgid "Widgets"
+msgstr "Уиджети"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:619
+#, kde-format
+msgctxt "Add widget"
+msgid "Add %1"
+msgstr "Добавяне %1"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:633
+#, kde-format
+msgctxt "Add icon widget"
+msgid "Add Icon"
+msgstr "Добавяне на икона"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:645
+#, kde-format
+msgid "Wallpaper"
+msgstr "Тапет"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:655
+#, kde-format
+msgctxt "Set wallpaper"
+msgid "Set %1"
+msgstr "Задаване на %1"
+
+#: plasmaquick/plasmoid/dropmenu.cpp:29
+#, kde-format
+msgid "Content dropped"
+msgstr "Съдържанието е пуснато"

@@ -1,0 +1,351 @@
+# Translation of libplasma5.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2009.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: libplasma5\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-22 21:05+0000\n"
+"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: declarativeimports/plasmaextracomponents/qml/BasicPlasmoidHeading.qml:82
+#, kde-format
+msgid "More actions"
+msgstr "Više radnji"
+
+#: declarativeimports/plasmaextracomponents/qml/ContextualHelpButton.qml:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Contextual Help"
+msgstr "Prikaži kontekstnu pomoć"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Collapse"
+msgstr "Sažmi"
+
+#: declarativeimports/plasmaextracomponents/qml/ExpandableListItem.qml:587
+#, kde-format
+msgctxt "@action:button"
+msgid "Expand"
+msgstr "Raširi"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:50
+#, kde-format
+msgid "Password"
+msgstr "Lozinka"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:57
+#, kde-format
+msgctxt ""
+"@action:button in text field, tooltip/accessible only, displays placeholders "
+"for characters"
+msgid "Hide Password"
+msgstr "Sakrij lozinku"
+
+#: declarativeimports/plasmaextracomponents/qml/PasswordField.qml:58
+#, kde-format
+msgctxt ""
+"@action:button in text field, tooltip/accessible only, reveals password "
+"chracters"
+msgid "Show Password"
+msgstr "Prikaži lozinku"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:62
+#, kde-format
+msgid "Search…"
+msgstr "Traži…"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:64
+#, kde-format
+msgid "Search"
+msgstr "Traži"
+
+#: declarativeimports/plasmaextracomponents/qml/SearchField.qml:75
+#, kde-format
+msgid "Clear search"
+msgstr "Očisti pretragu"
+
+#: plasma/applet.cpp:299
+#, kde-format
+msgid "Unknown"
+msgstr "Nepoznato"
+
+#: plasma/applet.cpp:745
+#, kde-format
+msgid "Activate %1 Widget"
+msgstr "Aktiviraj vidžet %1"
+
+#: plasma/containment.cpp:112 plasma/private/applet_p.cpp:98
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Remove %1"
+msgstr "Ukloni %1|/|Ukloni $[aku %1]"
+
+#: plasma/containment.cpp:118 plasma/corona.cpp:314 plasma/corona.cpp:435
+#, kde-format
+msgid "Enter Edit Mode"
+msgstr "Uđi u režim uređivanja"
+
+#: plasma/containment.cpp:121 plasma/private/applet_p.cpp:103
+#, kde-format
+msgctxt "%1 is the name of the applet"
+msgid "Configure %1..."
+msgstr "Podesi %1...|/|Podesi $[aku %1]..."
+
+#: plasma/corona.cpp:263 plasma/corona.cpp:420
+#, kde-format
+msgid "Lock Widgets"
+msgstr "Zaključaj vidžete"
+
+#: plasma/corona.cpp:263
+#, kde-format
+msgid "Unlock Widgets"
+msgstr "Otključaj vidžete"
+
+#: plasma/corona.cpp:312
+#, kde-format
+msgid "Exit Edit Mode"
+msgstr "Izađi iz režima uređivanja"
+
+#: plasma/pluginloader.cpp:145
+#, kde-format
+msgid "Could not find requested component: %1"
+msgstr "Ne mogu da nađem zahtevanu komponentu: %1"
+
+#: plasma/private/applet_p.cpp:116
+#, kde-format
+msgid "Show Alternatives..."
+msgstr "Prikaži alternative..."
+
+#: plasma/private/applet_p.cpp:234
+#, kde-format
+msgid "Widget Removed"
+msgstr "Vidžet uklonjen"
+
+#: plasma/private/applet_p.cpp:235
+#, kde-format
+msgid "The widget \"%1\" has been removed."
+msgstr "Vidžet „%1“ je uklonjen."
+
+#: plasma/private/applet_p.cpp:239
+#, kde-format
+msgid "Panel Removed"
+msgstr "Panel uklonjen"
+
+#: plasma/private/applet_p.cpp:240
+#, kde-format
+msgid "A panel has been removed."
+msgstr "Panel je uklonjen."
+
+#: plasma/private/applet_p.cpp:243
+#, kde-format
+msgid "Desktop Removed"
+msgstr "Površ uklonjena"
+
+#: plasma/private/applet_p.cpp:244
+#, kde-format
+msgid "A desktop has been removed."
+msgstr "Površ je uklonjena."
+
+#: plasma/private/applet_p.cpp:247
+#, kde-format
+msgid "Undo"
+msgstr "Opozovi"
+
+#: plasma/private/applet_p.cpp:317
+#, kde-format
+msgid "Widget Settings"
+msgstr "Postavke vidžeta"
+
+#: plasma/private/applet_p.cpp:323
+#, kde-format
+msgid "Remove this Widget"
+msgstr "Ukloni ovaj vidžet"
+
+#: plasma/private/containment_p.cpp:54
+#, kde-format
+msgid "Remove this Panel"
+msgstr "Ukloni ovaj panel"
+
+#: plasma/private/containment_p.cpp:56
+#, kde-format
+msgid "Remove this Activity"
+msgstr "Ukloni ovu aktivnost"
+
+#: plasma/private/containment_p.cpp:61
+#, kde-format
+msgid "Activity Settings"
+msgstr "Postavke aktivnosti"
+
+#: plasma/private/containment_p.cpp:73
+#, kde-format
+msgid "Add or Manage Widgets…"
+msgstr "Dodaj vidžete ili upravljaj njima…"
+
+#: plasmaquick/appletquickitem.cpp:548
+#, kde-format
+msgid "The root item of %1 must be of type ContainmentItem"
+msgstr "Koreni element u %1 mora biti tipa ContainmentItem"
+
+#: plasmaquick/appletquickitem.cpp:553
+#, kde-format
+msgid "The root item of %1 must be of type PlasmoidItem"
+msgstr "Koreni element u %1 mora biti tipa PlasmoidItem"
+
+#: plasmaquick/appletquickitem.cpp:561
+#, kde-format
+msgid "Unknown Applet"
+msgstr "Nepoznat aplet"
+
+#: plasmaquick/appletquickitem.cpp:575
+#, kde-format
+msgid ""
+"This widget was written for an unknown older version of Plasma and is not "
+"compatible with Plasma %1. Please contact the widget's author for an updated "
+"version."
+msgstr ""
+"Ovaj vidžet je napisan za nepoznato starije izdanje Plasme i nije saglasan "
+"sa Plasmom %1. Zatražite ažurirano izdanje od autora vidžeta."
+
+#: plasmaquick/appletquickitem.cpp:578 plasmaquick/appletquickitem.cpp:585
+#: plasmaquick/appletquickitem.cpp:591
+#, kde-format
+msgid "%1 is not compatible with Plasma %2"
+msgstr "Vidžet %1 nije saglasan sa Plasmom %2"
+
+#: plasmaquick/appletquickitem.cpp:582
+#, kde-format
+msgid ""
+"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"Please contact the widget's author for an updated version."
+msgstr ""
+"Ovaj vidžet je napisan za Plasmu %1 i nije saglasan sa Plasmom %2. Zatražite "
+"ažurirano izdanje od autora vidžeta."
+
+#: plasmaquick/appletquickitem.cpp:588
+#, kde-format
+msgid ""
+"This widget was written for Plasma %1 and is not compatible with Plasma %2. "
+"Please update Plasma in order to use the widget."
+msgstr ""
+"Ovaj vidžet je napisan za Plasmu %1 i nije saglasan sa Plasmom %2. "
+"Ažurirajte Plasmu da biste koristili vidžet."
+
+#: plasmaquick/appletquickitem.cpp:597 plasmaquick/appletquickitem.cpp:620
+#, kde-format
+msgid "Sorry! There was an error loading %1."
+msgstr "Nažalost, došlo je do greške pri učitavanju vidžeta %1."
+
+#: plasmaquick/appletquickitem.cpp:614
+#, kde-format
+msgid "Error loading QML file: %1 %2"
+msgstr "Greška pri učitavanju QML fajla: %1 %2"
+
+#: plasmaquick/appletquickitem.cpp:618
+#, kde-format
+msgid "Error loading Applet: package %1 does not exist."
+msgstr "Greška pri učitavanju apleta: paket %1 ne postoji."
+
+#: plasmaquick/appletquickitem.cpp:623
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error loading Applet: package format is invalid (does not contain any "
+"metadata)."
+msgstr ""
+"Greška pri učitavanju apleta: format paketa nije ispravan (ne sadrži nikakve "
+"metapodatke)."
+
+# >> %1 is provider name
+#: plasmaquick/configview.cpp:194
+#, kde-format
+msgid "%1 — %2 Settings"
+msgstr "%1 — postavke %2|/|%1 — postavke $[gen %2]"
+
+# >> %1 is provider name
+#: plasmaquick/configview.cpp:195
+#, kde-format
+msgid "%1 Settings"
+msgstr "Postavke %1|/|Postavke $[gen %1]"
+
+#: plasmaquick/containmentview.cpp:325
+#, kde-format
+msgctxt "Fatal error message: impossible to show panels or desktops"
+msgid "There was a problem loading %1. Please check your installation."
+msgstr "Došlo je do problema pri učitavanju %1. Proverite instalaciju."
+
+#: plasmaquick/containmentview.cpp:327
+#, kde-format
+msgid "Error Starting Plasma"
+msgstr "Greška pri pokretanju Plasme"
+
+# >> @title
+#: plasmaquick/plasmoid/containmentitem.cpp:574
+#, kde-format
+msgid "Plasma Package"
+msgstr "Plasma paket"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:578
+#, kde-format
+msgid "Install"
+msgstr "Instaliraj"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:589
+#, kde-format
+msgid "Package Installation Failed"
+msgstr "Propalo instaliranje paketa"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:605
+#, kde-format
+msgid "The package you just dropped is invalid."
+msgstr "Paket koji ste upravo ispustili nije dobar."
+
+# >> @title
+#: plasmaquick/plasmoid/containmentitem.cpp:614
+#, kde-format
+msgid "Widgets"
+msgstr "Vidžeti"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:619
+#, kde-format
+msgctxt "Add widget"
+msgid "Add %1"
+msgstr "Dodaj %1|/|Dodaj $[aku %1]"
+
+# >> @action
+#: plasmaquick/plasmoid/containmentitem.cpp:633
+#, kde-format
+msgctxt "Add icon widget"
+msgid "Add Icon"
+msgstr "Dodaj ikonicu"
+
+# >> @title
+#: plasmaquick/plasmoid/containmentitem.cpp:645
+#, kde-format
+msgid "Wallpaper"
+msgstr "Tapet"
+
+#: plasmaquick/plasmoid/containmentitem.cpp:655
+#, kde-format
+msgctxt "Set wallpaper"
+msgid "Set %1"
+msgstr "Postavi tapet „%1“"
+
+#: plasmaquick/plasmoid/dropmenu.cpp:29
+#, kde-format
+msgid "Content dropped"
+msgstr "Sadržaj prevučen"
