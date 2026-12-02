@@ -1,0 +1,110 @@
+// SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+// SPDX-FileCopyrightText: 2022 Harald Sitter <sitter@kde.org>
+
+import QtQuick
+import QtQuick.Layouts
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
+
+import org.kde.drkonqi
+
+Kirigami.ScrollablePage {
+    id: page
+
+    title: i18nc("@title:window", "Your Knowledge")
+
+    ColumnLayout {
+        Kirigami.Heading {
+            text: xi18nc("@info/rich", "Do you remember what you were doing prior to the crash?")
+            level: 2
+            wrapMode: Text.Wrap
+            Layout.fillWidth: true
+        }
+
+        QQC2.ButtonGroup {
+            id: rememberGroup
+        }
+        QQC2.RadioButton {
+            text: i18nc("@action:button", "Yes")
+            QQC2.ButtonGroup.group: rememberGroup
+            onCheckedChanged: reportInterface.userRememberCrashSitutation = checked
+        }
+        QQC2.RadioButton {
+            text: i18nc("@action:button", "No")
+            QQC2.ButtonGroup.group: rememberGroup
+            checked: true
+        }
+
+        Item {
+            height: Kirigami.Units.largeSpacing
+        }
+        Kirigami.Heading {
+            text: xi18nc("@info/rich", "Does the application crash again if you repeat the same situation?")
+            level: 2
+            wrapMode: Text.Wrap
+            Layout.fillWidth: true
+        }
+        QQC2.ComboBox {
+            model: ReproducibilityModel{}
+            textRole: "ROLE_String"
+            valueRole: "ROLE_Integer"
+            onCurrentValueChanged: reportInterface.reproducible = currentValue
+        }
+
+        Item {
+            height: Kirigami.Units.largeSpacing
+        }
+        Kirigami.Heading {
+            text: xi18nc("@info/rich", "Please select which additional information you can provide:")
+            level: 2
+            wrapMode: Text.Wrap
+            Layout.fillWidth: true
+        }
+        QQC2.CheckBox {
+            text: xi18nc("@option:check kind of information the user can provide about the crash, %1 is the application name",
+              "What I was doing when the application <application>%1</application> crashed",
+              DrKonqi.appName())
+            onCheckedChanged: reportInterface.provideActionsApplicationDesktop = checked
+            Layout.fillWidth: true
+        }
+        QQC2.CheckBox {
+            text: i18nc("@action:check", "Unusual desktop behavior I noticed")
+            onCheckedChanged: reportInterface.provideUnusualBehavior = checked
+            Layout.fillWidth: true
+        }
+        QQC2.CheckBox {
+            text: i18nc("@action:check", "Custom settings of the application that may be related")
+            onCheckedChanged: reportInterface.provideApplicationConfigurationDetails = checked
+            Layout.fillWidth: true
+        }
+    }
+
+    footer: FooterActionBar {
+        Kirigami.Dialog {
+            id: problemDialog
+            title: i18nc("@title", "Not Sufficiently Useful")
+            padding: Kirigami.Units.largeSpacing
+            showCloseButton: true
+            standardButtons: Kirigami.Dialog.NoButton
+            QQC2.Label {
+                text: i18nc("@info", `The information you can provide is not considered helpful enough in this case.
+If you can't think of any more information, you can close the bug report dialog.`)
+            }
+        }
+
+        actions: [
+            Kirigami.Action {
+                icon.name: "go-next"
+                text: i18nc("@action:button", "Next")
+                onTriggered: {
+                    if (reportInterface.isBugAwarenessPageDataUseful || DrKonqi.ignoreQuality()) {
+                        pageStack.push(Qt.resolvedUrl("BacktracePage.qml"))
+                        return
+                    }
+                    problemDialog.open()
+                }
+            }
+        ]
+
+    }
+}

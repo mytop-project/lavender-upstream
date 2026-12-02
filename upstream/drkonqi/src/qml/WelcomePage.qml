@@ -1,0 +1,52 @@
+// SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+// SPDX-FileCopyrightText: 2021-2022 Harald Sitter <sitter@kde.org>
+
+import QtQuick
+import QtQuick.Layouts
+import QtQuick.Controls as QQC2
+import org.kde.kirigami as Kirigami
+
+import org.kde.drkonqi
+
+Kirigami.ScrollablePage {
+    id: page
+
+    title: i18nc("@title:window", "Reporting Assistant")
+
+    ColumnLayout {
+        QQC2.Label {
+            Layout.fillWidth: true
+            text: xi18nc("@info/rich", `This assistant will analyze the crash information and guide you through the bug reporting process.`)
+            wrapMode: Text.Wrap
+        }
+        RowLayout {
+            Kirigami.Icon {
+                implicitWidth: Kirigami.Units.iconSizes.large
+                implicitHeight: implicitWidth
+                source: "dialog-warning"
+            }
+
+            QQC2.Label {
+                Layout.fillWidth: true
+                text: xi18nc("@info/rich note before starting the bug reporting process",
+`<para><note>Since communication between you and the developers is required for effective debugging,
+to continue reporting this bug it is <emphasis strong='true'>required for you to agree that developers may contact you</emphasis>.
+</note></para><para>Feel free to close this dialog if you do not wish to accept this.</para>`)
+                wrapMode: Text.Wrap
+            }
+        }
+        // FIXME: maybe even disable i18n for the rest of the dialog seeing as one must be proficient enough in english
+    }
+
+    footer: FooterActionBar {
+        actions: [
+            Kirigami.Action {
+                icon.name: "document-sign"
+                text: i18nc("@action:button", "I Agree to be Contacted")
+                onTriggered: {
+                    pageStack.push(Qt.resolvedUrl("ContextPage.qml"))
+                }
+            }
+        ]
+    }
+}
