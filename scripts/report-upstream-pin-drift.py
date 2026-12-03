@@ -37,7 +37,7 @@ def pins(manifest):
                 or name in seen or match is None):
             raise ValueError(f"Invalid or duplicate component pin for {component}")
         seen.add(name)
-        yield name, pin.split()[0], tuple(map(int, match.groups()[:3])), match[4]
+        yield name, url, pin.split()[0], tuple(map(int, match.groups()[:3])), match[4]
     if not seen:
         raise ValueError("Manifest contains no component pins")
 
@@ -73,36 +73,72 @@ def compare(upstream, expected_tree, version, pin):
     }
 
 
+def provenance(source, revision, entry):
+    name, url, tag, _, pin = entry
+    commit = git(source, "rev-parse", "--verify", f"{pin}^{{commit}}").decode().strip()
+    tree = git(source, "rev-parse", f"{commit}^{{tree}}").decode().strip()
+    imported = git(source, "rev-parse", f"{revision}:upstream/{name}").decode().strip()
+    if tree != imported:
+        raise ValueError(f"{name}: pinned commit tree differs from the imported subtree")
+    return {"tag": tag, "manifest_pin": pin, "commit": commit,
+            "evidence_url": f"{url}/-/commit/{commit}"}
+
+
+def read_pins(source, ref):
+    revision = git(source, "rev-parse", "--verify", "--end-of-options",
+                   f"{ref}^{{commit}}").decode().strip()
+    entries = git(source, "show", f"{revision}:MANIFEST.md").decode()
+    return revision, {entry[0]: entry for entry in pins(entries)}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("upstreams", type=Path, help="directory of local KDE repositories named by component")
     parser.add_argument("--source", type=Path, default=Path(__file__).resolve().parents[1],
                         help="Mytop Plasma checkout (reads committed HEAD)")
     parser.add_argument("--component", help="report on a single manifest component")
+    parser.add_argument("--previous", help="previous committed manifest revision in the source checkout")
+    parser.add_argument("--current", default="HEAD", help="current committed manifest revision (default: HEAD)")
     args = parser.parse_args()
 
     try:
-        revision = git(args.source, "rev-parse", "HEAD").decode().strip()
-        manifest = git(args.source, "show", f"{revision}:MANIFEST.md").decode()
-        selected = [entry for entry in pins(manifest) if args.component in (None, entry[0])]
+        revision, current = read_pins(args.source, args.current)
+        previous_revision, previous = (None, {})
+        if args.previous is not None:
+            previous_revision, previous = read_pins(args.source, args.previous)
+        selected = [name for name in sorted(current.keys() | previous.keys())
+                    if args.component in (None, name)]
         if not selected:
             raise ValueError(f"Unknown manifest component: {args.component}")
     except ValueError as error:
         parser.error(str(error))
 
     reports = []
-    for name, tag, version, pin in selected:
-        report = {"component": name, "pinned_tag": tag, "manifest_pin": pin}
+    for name in selected:
+        entry = current.get(name)
+        report = {"component": name, "current_pin": None, "previous_pin": None}
         try:
+            if name in previous:
+                report["previous_pin"] = provenance(args.source, previous_revision, previous[name])
+            if entry is None:
+                report["status"] = "removed"
+                reports.append(report)
+                continue
+            _, url, tag, version, pin = entry
+            report.update(pinned_tag=tag, manifest_pin=pin,
+                          current_pin=provenance(args.source, revision, entry))
             upstream = args.upstreams / name
             if not ((upstream / ".git").exists() or (upstream / "HEAD").is_file()):
                 raise ValueError("Local KDE repository missing")
             tree = git(args.source, "rev-parse", f"{revision}:upstream/{name}").decode().strip()
             report.update(compare(upstream, tree, version, pin))
+            if "candidate_commit" in report:
+                report["candidate_evidence_url"] = f"{url}/-/commit/{report['candidate_commit']}"
         except (OSError, ValueError) as error:
             report.update(status="unavailable", reason=str(error))
         reports.append(report)
-    print(json.dumps({"source_revision": revision, "components": reports}, indent=2))
+    print(json.dumps({"source_revision": revision, "previous_source_revision": previous_revision,
+                      "components": reports}, indent=2))
     return int(any(report["status"] == "unavailable" for report in reports))
 
 
