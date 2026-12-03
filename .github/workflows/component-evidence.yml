@@ -1,0 +1,49 @@
+name: Component evidence
+on:
+  pull_request:
+    paths: ['MANIFEST.md', 'upstream/**', 'components/**', 'scripts/report-upstream-pin-drift.py', '.github/workflows/component-evidence.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checked-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          sparse-checkout: |
+            components
+            scripts
+          persist-credentials: false
+      - name: Check component evidence and manifest pins
+        shell: bash
+        run: |
+          python3 components/check-evidence.py --source HEAD
+          scratch="$(mktemp -d)"
+          trap 'rm -rf "$scratch"' EXIT
+          git init --bare "$scratch/pins.git"
+          export GIT_ALTERNATE_OBJECT_DIRECTORIES="$(git rev-parse --path-format=absolute --git-path objects)"
+          mkdir "$scratch/components"
+          git ls-tree -d --name-only HEAD:upstream | while IFS= read -r component; do
+            ln -s "$scratch/pins.git" "$scratch/components/$component"
+          done
+          python3 scripts/report-upstream-pin-drift.py "$scratch/components" --current HEAD > "$scratch/report.json"
+          python3 - "$scratch/report.json" <<'PY'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          report = json.loads(Path(sys.argv[1]).read_text())
+          expected = set(subprocess.check_output(
+              ["git", "ls-tree", "-d", "--name-only", "HEAD:upstream"], text=True
+          ).splitlines())
+          rows = report["components"]
+          if len(rows) != len(expected) or {row["component"] for row in rows} != expected:
+              raise SystemExit("Report component coverage differs from the imported tree")
+          if any(row["status"] != "no-newer-local-tag" or not row["current_pin"] for row in rows):
+              raise SystemExit("A manifest pin could not be verified from the imported history")
+          PY
