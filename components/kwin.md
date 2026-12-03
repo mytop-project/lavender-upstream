@@ -1,0 +1,467 @@
+# kwin
+
+Pinned source v6.8.4 `ff408917a012` · manifest entry `MANIFEST.md:39`. Evidence refers to this import.
+
+## SPDX evidence
+
+Manifest license inventory: BSD-2-Clause, BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, GPL-3.0-or-later, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only, LicenseRef-KDE-Accepted-GPL, LicenseRef-KDE-Accepted-LGPL, MIT. `MANIFEST.md:39`
+
+Observed source SPDX expressions, one example per expression. Distribution obligations remain subject to a shipped-file review.
+
+- `BSD-2-Clause` — `upstream/kwin/src/plugins/kpackage/CMakeLists.txt:2`
+- `BSD-3-Clause` — `upstream/kwin/tests/pip/CMakeLists.txt:2`
+- `CC0-1.0` — `upstream/kwin/examples/plugin/CMakeLists.txt:2`
+- `GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL` — `upstream/kwin/src/osd.h:4`
+- `GPL-2.0-or-later` — `upstream/kwin/src/sm.h:8`
+- `LGPL-2.0-only` — `upstream/kwin/src/kcms/decoration/kcm.h:5`
+- `LGPL-2.0-or-later` — `upstream/kwin/src/ftrace.h:7`
+- `LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL` — `upstream/kwin/tests/xdgtest.cpp:4`
+- `LGPL-2.1-or-later` — `upstream/kwin/src/plugins/outputlocator/OutputLabel.qml:4`
+- `MIT` — `upstream/kwin/src/helpers/killer/killer.cpp:6`
+
+## User-facing marks
+
+Candidate marks from source labels, metadata and localized UI calls. Match against the eventual installed payload and rendered screens.
+
+- `KDE` — `upstream/kwin/src/main.cpp:180`
+- `KWin` — `upstream/kwin/src/main.cpp:178`
+- `Plasma` — `upstream/kwin/src/kcms/decoration/kwin-applywindowdecoration.cpp:101`
+
+## Build dependencies
+
+Observed CMake discovery calls. Required, optional and conditional dependencies follow their source conditions. Package resolution and transitive dependencies remain unverified.
+
+- `find_library(Libdrm_LIBRARY NAMES drm HINTS ${PKG_Libdrm_LIBRARY_DIRS} )` — `upstream/kwin/cmake/modules/FindLibdrm.cmake:61`
+- `find_library(Libeis_LIBRARY NAMES eis PATHS ${PKG_Libeis_LIBRARY_DIRS} )` — `upstream/kwin/cmake/modules/FindLibeis-1.0.cmake:11`
+- `find_library(XKB_LIBRARY NAMES xkbcommon HINTS ${PKG_XKB_LIBRARY_DIRS} )` — `upstream/kwin/cmake/modules/FindXKB.cmake:49`
+- `find_library(gbm_LIBRARY NAMES gbm HINTS ${PKG_gbm_LIBRARY_DIRS} )` — `upstream/kwin/cmake/modules/Findgbm.cmake:61`
+- `find_library(lcms2_LIBRARY NAMES lcms2 HINTS ${PKG_lcms2_LIBRARY_DIRS} )` — `upstream/kwin/cmake/modules/Findlcms2.cmake:46`
+- `find_package (Python3 COMPONENTS Interpreter)` — `upstream/kwin/src/plugins/CMakeLists.txt:8`
+- `find_package(Aurorae ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:194`
+- `find_package(Breeze ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:188`
+- `find_package(Canberra REQUIRED)` — `upstream/kwin/CMakeLists.txt:248`
+- `find_package(ECM ${KF6_MIN_VERSION} NO_MODULE REQUIRED)` — `upstream/kwin/src/wayland/tools/CMakeLists.txt:8`
+- `find_package(ECM ${KF6_MIN_VERSION} REQUIRED NO_MODULE)` — `upstream/kwin/CMakeLists.txt:15`
+- `find_package(EGL)` — `upstream/kwin/CMakeLists.txt:201`
+- `find_package(KDecoration3 ${PROJECT_DEP_VERSION} CONFIG REQUIRED)` — `upstream/kwin/CMakeLists.txt:185`
+- `find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS Auth ColorScheme Config CoreAddons Crash DBusAddons GlobalAccel GuiAddons I18n IdleTime Package Service)` — `upstream/kwin/CMakeLists.txt:93`
+- `find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS Declarative KCMUtils NewStuff Service XmlGui )` — `upstream/kwin/CMakeLists.txt:112`
+- `find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS Notifications)` — `upstream/kwin/CMakeLists.txt:386`
+- `find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS Runner)` — `upstream/kwin/CMakeLists.txt:122`
+- `find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS WidgetsAddons )` — `upstream/kwin/CMakeLists.txt:126`
+- `find_package(KF6DocTools ${KF6_MIN_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:165`
+- `find_package(KF6Kirigami ${KF6_MIN_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:172`
+- `find_package(KGlobalAccelD REQUIRED)` — `upstream/kwin/CMakeLists.txt:376`
+- `find_package(KNightTime ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:131`
+- `find_package(KPipeWire)` — `upstream/kwin/CMakeLists.txt:87`
+- `find_package(KScreenLocker CONFIG)` — `upstream/kwin/CMakeLists.txt:390`
+- `find_package(KWayland ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:143`
+- `find_package(Libcap)` — `upstream/kwin/CMakeLists.txt:150`
+- `find_package(Libdrm 2.4.127)` — `upstream/kwin/CMakeLists.txt:322`
+- `find_package(Libeis-1.0 1.4)` — `upstream/kwin/CMakeLists.txt:311`
+- `find_package(Libinput 1.28)` — `upstream/kwin/CMakeLists.txt:303`
+- `find_package(PkgConfig)` — `upstream/kwin/cmake/modules/FindXKB.cmake:38`
+- `find_package(Plasma ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:178`
+- `find_package(PlasmaActivities ${PROJECT_DEP_VERSION} CONFIG)` — `upstream/kwin/CMakeLists.txt:158`
+- `find_package(PlasmaWaylandProtocols 1.23.0 CONFIG)` — `upstream/kwin/CMakeLists.txt:230`
+- `find_package(QAccessibilityClient6 CONFIG)` — `upstream/kwin/CMakeLists.txt:359`
+- `find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS Concurrent Core Core5Compat DBus Quick UiTools WaylandClient Widgets Svg )` — `upstream/kwin/CMakeLists.txt:62`
+- `find_package(Qt6 5.15.0 CONFIG REQUIRED Core)` — `upstream/kwin/src/wayland/tools/CMakeLists.txt:7`
+- `find_package(Qt6GuiPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)` — `upstream/kwin/CMakeLists.txt:74`
+- `find_package(Qt6Test ${QT_MIN_VERSION} CONFIG QUIET)` — `upstream/kwin/CMakeLists.txt:76`
+- `find_package(Qt6WaylandClientPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)` — `upstream/kwin/CMakeLists.txt:89`
+- `find_package(Qt6WaylandClientPrivate ${REQUIRED_QT_VERSION} REQUIRED NO_MODULE)` — `upstream/kwin/CMakeLists.txt:511`
+- `find_package(Threads)` — `upstream/kwin/CMakeLists.txt:137`
+- `find_package(UDev)` — `upstream/kwin/CMakeLists.txt:314`
+- `find_package(Vulkan REQUIRED)` — `upstream/kwin/CMakeLists.txt:215`
+- `find_package(Wayland 1.26.0)` — `upstream/kwin/CMakeLists.txt:217`
+- `find_package(WaylandProtocols 1.49)` — `upstream/kwin/CMakeLists.txt:223`
+- `find_package(WaylandScanner REQUIRED QUIET)` — `upstream/kwin/src/wayland/tools/CMakeLists.txt:66`
+- `find_package(X11)` — `upstream/kwin/CMakeLists.txt:292`
+- `find_package(X11_XCB)` — `upstream/kwin/CMakeLists.txt:275`
+- `find_package(XCB 1.10 REQUIRED COMPONENTS COMPOSITE CURSOR DRI3 ICCCM KEYSYMS PRESENT RANDR RENDER RES SHAPE SHM SYNC)` — `upstream/kwin/CMakeLists.txt:255`
+- `find_package(XKB 0.7.0)` — `upstream/kwin/CMakeLists.txt:237`
+- `find_package(Xwayland 23.1.0)` — `upstream/kwin/CMakeLists.txt:281`
+- `find_package(epoxy 1.3)` — `upstream/kwin/CMakeLists.txt:207`
+- `find_package(gbm)` — `upstream/kwin/CMakeLists.txt:325`
+- `find_package(hwdata)` — `upstream/kwin/CMakeLists.txt:352`
+- `find_package(lcms2)` — `upstream/kwin/CMakeLists.txt:344`
+- `pkg_check_modules(Libxcvt IMPORTED_TARGET libxcvt>=0.1.1 REQUIRED)` — `upstream/kwin/CMakeLists.txt:338`
+- `pkg_check_modules(PKG_Libdrm QUIET libdrm)` — `upstream/kwin/cmake/modules/FindLibdrm.cmake:50`
+- `pkg_check_modules(PKG_Libeis QUIET libeis-1.0)` — `upstream/kwin/cmake/modules/FindLibeis-1.0.cmake:5`
+- `pkg_check_modules(PKG_XKB QUIET xkbcommon)` — `upstream/kwin/cmake/modules/FindXKB.cmake:39`
+- `pkg_check_modules(PKG_gbm QUIET gbm)` — `upstream/kwin/cmake/modules/Findgbm.cmake:50`
+- `pkg_check_modules(PKG_lcms2 QUIET lcms2)` — `upstream/kwin/cmake/modules/Findlcms2.cmake:36`
+- `pkg_check_modules(PKG_xwayland QUIET xwayland)` — `upstream/kwin/cmake/modules/FindXwayland.cmake:24`
+- `pkg_check_modules(PipeWire IMPORTED_TARGET libpipewire-0.3>=1.4.0)` — `upstream/kwin/CMakeLists.txt:382`
+- `pkg_check_modules(XKBX11 IMPORTED_TARGET xkbcommon-x11 REQUIRED)` — `upstream/kwin/CMakeLists.txt:251`
+- `pkg_check_modules(libdisplayinfo REQUIRED IMPORTED_TARGET libdisplay-info>=0.2.0)` — `upstream/kwin/CMakeLists.txt:379`
+- `pkg_check_modules(libevdev IMPORTED_TARGET libevdev)` — `upstream/kwin/CMakeLists.txt:397`
+- `pkg_check_modules(libsystemd IMPORTED_TARGET libsystemd)` — `upstream/kwin/CMakeLists.txt:367`
+
+## KWin dependency
+
+Yes. This source is the reference compositor itself.
+
+- `CursorShape(KWin::ExtendedCursor::Shape kwinShape)` — `upstream/kwin/src/cursor.h:54`
+- `KWin::DecorationPolicy decorationpolicy;` — `upstream/kwin/src/rules.h:272`
+- `KWin::FTraceLogger::self()->trace(__VA_ARGS__);` — `upstream/kwin/src/ftrace.h:101`
+- `Q_DECLARE_INTERFACE(KWin::PluginFactory, PluginFactory_iid)` — `upstream/kwin/src/plugin.h:49`
+- `Q_DECLARE_METATYPE(KWin::CursorShape)` — `upstream/kwin/src/cursor.h:202`
+- `Q_DECLARE_OPERATORS_FOR_FLAGS(KWin::Rules::Types)` — `upstream/kwin/src/rules.h:383`
+- `Q_DECLARE_OPERATORS_FOR_FLAGS(KWin::Xkb::Modifiers)` — `upstream/kwin/src/xkb.h:277`
+- `Q_PROPERTY(KWin::LogicalOutput *output READ output NOTIFY outputChanged)` — `upstream/kwin/src/window.h:176`
+- `Q_PROPERTY(KWin::RectF bufferGeometry READ bufferGeometry NOTIFY bufferGeometryChanged)` — `upstream/kwin/src/window.h:115`
+- `Q_PROPERTY(KWin::RectF clientGeometry READ clientGeometry NOTIFY clientGeometryChanged)` — `upstream/kwin/src/window.h:122`
+- `bool applyDecorationPolicy(KWin::DecorationPolicy &policy, bool init) const;` — `upstream/kwin/src/rules.h:176`
+- `if (KWin::FTraceLogger::self()->isEnabled()) \` — `upstream/kwin/src/ftrace.h:100`
+- `install(EXPORT KWinTargets DESTINATION "${CMAKECONFIG_INSTALL_DIR}" FILE KWinTargets.cmake NAMESPACE KWin:: )` — `upstream/kwin/CMakeLists.txt:549`
+- `qRegisterMetaType<KWin::EffectWindow *>();` — `upstream/kwin/src/main.cpp:91`
+- `qRegisterMetaType<KWin::LEDs>();` — `upstream/kwin/src/xkb.cpp:473`
+- `qRegisterMetaType<KWin::SurfaceInterface *>("KWin::SurfaceInterface *");` — `upstream/kwin/src/main.cpp:92`
+- `std::unique_ptr<KWin::FTraceDuration> _duration(KWin::FTraceLogger::self()->isEnabled() ? new KWin::FTraceDuration(__VA_ARGS__) : nullptr);` — `upstream/kwin/src/ftrace.h:108`
+- `virtual void startInteractiveWindowSelection(std::function<void(KWin::Window *)> callback, const QByteArray &cursorName = QByteArray());` — `upstream/kwin/src/main.h:255`
+- `void Application::startInteractiveWindowSelection(std::function<void(KWin::Window *)> callback, const QByteArray &cursorName)` — `upstream/kwin/src/main.cpp:572`
+- `void Xkb::setModifierLatched(KWin::Xkb::Modifier mod, bool latched)` — `upstream/kwin/src/xkb.cpp:1019`
+- `void Xkb::setModifierLocked(KWin::Xkb::Modifier mod, bool locked)` — `upstream/kwin/src/xkb.cpp:1170`
+- `void setModifierLatched(KWin::Xkb::Modifier mod, bool latched);` — `upstream/kwin/src/xkb.h:122`
+- `void setModifierLocked(KWin::Xkb::Modifier mod, bool locked);` — `upstream/kwin/src/xkb.h:123`
+- `void startInteractiveWindowSelection(std::function<void(KWin::Window *)> callback, const QByteArray &cursorName);` — `upstream/kwin/src/input.h:225`
+
+## Wayland interfaces
+
+Observed protocol and interface identifiers from source and XML. Server advertisement and exercised clients remain unverified.
+
+- `ext_background_effect_manager_v1` — `upstream/kwin/src/wayland/backgroundeffect_v1.h:23`
+- `ext_background_effect_surface_v1` — `upstream/kwin/src/wayland/backgroundeffect_v1.h:43`
+- `ext_data_control_device_v1` — `upstream/kwin/src/wayland/datacontroldevice_v1.h:29`
+- `ext_data_control_manager_v1` — `upstream/kwin/src/wayland_server.cpp:139`
+- `ext_data_control_offer_v1` — `upstream/kwin/src/wayland/datacontroloffer_v1.h:27`
+- `ext_data_control_source_v1` — `upstream/kwin/src/wayland/datacontrolsource_v1.h:23`
+- `ext_idle_notification_v1` — `upstream/kwin/src/wayland/idlenotify_v1.cpp:30`
+- `ext_idle_notifier_v1` — `upstream/kwin/src/wayland/idlenotify_v1.cpp:19`
+- `kde_auto_hide_screen_edge_v1` — `upstream/kwin/src/wayland/screenedge_v1.cpp:71`
+- `kde_auto_hide_screen_edge_v1_activate` — `upstream/kwin/src/wayland/screenedge_v1.cpp:99`
+- `kde_auto_hide_screen_edge_v1_deactivate` — `upstream/kwin/src/wayland/screenedge_v1.cpp:98`
+- `kde_auto_hide_screen_edge_v1_destroy` — `upstream/kwin/src/wayland/screenedge_v1.cpp:97`
+- `kde_auto_hide_screen_edge_v1_destroy_resource` — `upstream/kwin/src/wayland/screenedge_v1.cpp:96`
+- `kde_external_brightness_device_v1` — `upstream/kwin/src/wayland/externalbrightness_v1.h:45`
+- `kde_external_brightness_device_v1_commit` — `upstream/kwin/src/wayland/externalbrightness_v1.h:67`
+- `kde_external_brightness_device_v1_destroy` — `upstream/kwin/src/wayland/externalbrightness_v1.h:61`
+- `kde_external_brightness_device_v1_destroy_resource` — `upstream/kwin/src/wayland/externalbrightness_v1.h:60`
+- `kde_external_brightness_device_v1_set_edid` — `upstream/kwin/src/wayland/externalbrightness_v1.h:63`
+- `kde_external_brightness_device_v1_set_internal` — `upstream/kwin/src/wayland/externalbrightness_v1.h:62`
+- `kde_external_brightness_device_v1_set_max_brightness` — `upstream/kwin/src/wayland/externalbrightness_v1.h:65`
+- `kde_external_brightness_device_v1_set_observed_brightness` — `upstream/kwin/src/wayland/externalbrightness_v1.h:66`
+- `kde_external_brightness_device_v1_set_uses_ddc_ci` — `upstream/kwin/src/wayland/externalbrightness_v1.h:64`
+- `kde_external_brightness_v1` — `upstream/kwin/src/wayland/externalbrightness_v1.h:22`
+- `kde_external_brightness_v1_create_brightness_control` — `upstream/kwin/src/wayland/externalbrightness_v1.h:36`
+- `kde_external_brightness_v1_destroy` — `upstream/kwin/src/wayland/externalbrightness_v1.h:35`
+- `kde_lockscreen_overlay_v1` — `upstream/kwin/src/wayland_server.cpp:137`
+- `kde_lockscreen_overlay_v1_allow` — `upstream/kwin/src/wayland/lockscreen_overlay_v1.cpp:29`
+- `kde_lockscreen_overlay_v1_destroy` — `upstream/kwin/src/wayland/lockscreen_overlay_v1.cpp:38`
+- `kde_mode_list_v2` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:90`
+- `kde_mode_list_v2_add_cvt` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:104`
+- `kde_mode_list_v2_add_mode` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:100`
+- `kde_mode_list_v2_destroy` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:99`
+- `kde_mode_list_v2_destroy_resource` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:98`
+- `kde_mode_list_v2_set_reduced_blanking` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:103`
+- `kde_mode_list_v2_set_refresh_rate` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:102`
+- `kde_mode_list_v2_set_resolution` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:101`
+- `kde_output_configuration_v2` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:39`
+- `kde_output_configuration_v2_apply` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:57`
+- `kde_output_configuration_v2_destroy` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:58`
+- `kde_output_configuration_v2_destroy_resource` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:59`
+- `kde_output_configuration_v2_enable` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:52`
+- `kde_output_configuration_v2_mode` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:53`
+- `kde_output_configuration_v2_overscan` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:60`
+- `kde_output_configuration_v2_position` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:55`
+- `kde_output_configuration_v2_scale` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:56`
+- `kde_output_configuration_v2_set_abm_level` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:85`
+- `kde_output_configuration_v2_set_auto_brightness` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:82`
+- `kde_output_configuration_v2_set_auto_rotate_policy` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:68`
+- `kde_output_configuration_v2_set_brightness` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:73`
+- `kde_output_configuration_v2_set_brightness_overrides` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:70`
+- `kde_output_configuration_v2_set_color_power_tradeoff` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:74`
+- `kde_output_configuration_v2_set_color_profile_source` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:72`
+- `kde_output_configuration_v2_set_custom_modes` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:81`
+- `kde_output_configuration_v2_set_ddc_ci_allowed` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:77`
+- `kde_output_configuration_v2_set_dimming` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:75`
+- `kde_output_configuration_v2_set_edr_policy` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:79`
+- `kde_output_configuration_v2_set_hdr_color_profile_source` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:84`
+- `kde_output_configuration_v2_set_hdr_icc_profile_path` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:83`
+- `kde_output_configuration_v2_set_high_dynamic_range` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:65`
+- `kde_output_configuration_v2_set_icc_profile_path` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:69`
+- `kde_output_configuration_v2_set_max_bits_per_color` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:78`
+- `kde_output_configuration_v2_set_primary_output` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:63`
+- `kde_output_configuration_v2_set_priority` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:64`
+- `kde_output_configuration_v2_set_replication_source` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:76`
+- `kde_output_configuration_v2_set_rgb_range` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:62`
+- `kde_output_configuration_v2_set_sdr_brightness` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:66`
+- `kde_output_configuration_v2_set_sdr_gamut_wideness` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:71`
+- `kde_output_configuration_v2_set_sharpness` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:80`
+- `kde_output_configuration_v2_set_vrr_policy` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:61`
+- `kde_output_configuration_v2_set_wide_color_gamut` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:67`
+- `kde_output_configuration_v2_transform` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:54`
+- `kde_output_device_mode_v2` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:280`
+- `kde_output_device_mode_v2_allocate` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:306`
+- `kde_output_device_mode_v2_release` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:307`
+- `kde_output_device_registry_v2` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:24`
+- `kde_output_device_registry_v2_bind_resource` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:34`
+- `kde_output_device_registry_v2_stop` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:35`
+- `kde_output_device_v2` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:90`
+- `kde_output_device_v2_bind_resource` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:276`
+- `kde_output_device_v2_release` — `upstream/kwin/src/wayland/outputdevice_v2.cpp:277`
+- `kde_output_management_v2` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:29`
+- `kde_output_management_v2_create_configuration` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:35`
+- `kde_output_management_v2_create_mode_list` — `upstream/kwin/src/wayland/outputmanagement_v2.cpp:36`
+- `kde_output_order_v1` — `upstream/kwin/src/wayland/output_order_v1.cpp:17`
+- `kde_output_order_v1_bind_resource` — `upstream/kwin/src/wayland/output_order_v1.cpp:26`
+- `kde_output_order_v1_destroy` — `upstream/kwin/src/wayland/output_order_v1.cpp:27`
+- `kde_output_order_v1_send_done` — `upstream/kwin/src/wayland/output_order_v1.cpp:65`
+- `kde_output_order_v1_send_output` — `upstream/kwin/src/wayland/output_order_v1.cpp:63`
+- `kde_screen_edge_manager_v1` — `upstream/kwin/src/wayland/screenedge_v1.cpp:20`
+- `kde_screen_edge_manager_v1_destroy` — `upstream/kwin/src/wayland/screenedge_v1.cpp:28`
+- `kde_screen_edge_manager_v1_get_auto_hide_screen_edge` — `upstream/kwin/src/wayland/screenedge_v1.cpp:29`
+- `org_kde_kwin_appmenu` — `upstream/kwin/src/wayland/appmenu.cpp:45`
+- `org_kde_kwin_appmenu_destroy_resource` — `upstream/kwin/src/wayland/appmenu.cpp:75`
+- `org_kde_kwin_appmenu_manager` — `upstream/kwin/src/wayland/appmenu.cpp:20`
+- `org_kde_kwin_appmenu_manager_create` — `upstream/kwin/src/wayland/appmenu.cpp:30`
+- `org_kde_kwin_appmenu_manager_release` — `upstream/kwin/src/wayland/appmenu.cpp:29`
+- `org_kde_kwin_appmenu_release` — `upstream/kwin/src/wayland/appmenu.cpp:77`
+- `org_kde_kwin_appmenu_set_address` — `upstream/kwin/src/wayland/appmenu.cpp:76`
+- `org_kde_kwin_dpms` — `upstream/kwin/src/wayland/dpms.cpp:30`
+- `org_kde_kwin_dpms_destroy_resource` — `upstream/kwin/src/wayland/dpms.cpp:44`
+- `org_kde_kwin_dpms_manager` — `upstream/kwin/src/wayland/dpms.h:27`
+- `org_kde_kwin_dpms_manager_get` — `upstream/kwin/src/wayland/dpms.cpp:27`
+- `org_kde_kwin_dpms_mode` — `upstream/kwin/src/wayland/dpms.cpp:139`
+- `org_kde_kwin_dpms_release` — `upstream/kwin/src/wayland/dpms.cpp:46`
+- `org_kde_kwin_dpms_set` — `upstream/kwin/src/wayland/dpms.cpp:45`
+- `org_kde_kwin_fake_input` — `upstream/kwin/src/wayland_server.cpp:134`
+- `org_kde_kwin_idle` — `upstream/kwin/src/wayland/idle.h:21`
+- `org_kde_kwin_idle_get_idle_timeout` — `upstream/kwin/src/wayland/idle.cpp:23`
+- `org_kde_kwin_idle_timeout` — `upstream/kwin/src/wayland/idle.cpp:28`
+- `org_kde_kwin_idle_timeout_destroy_resource` — `upstream/kwin/src/wayland/idle.cpp:62`
+- `org_kde_kwin_idle_timeout_release` — `upstream/kwin/src/wayland/idle.cpp:57`
+- `org_kde_kwin_idle_timeout_simulate_user_activity` — `upstream/kwin/src/wayland/idle.cpp:67`
+- `org_kde_kwin_keystate` — `upstream/kwin/src/wayland/keystate.cpp:22`
+- `org_kde_kwin_server_decoration` — `upstream/kwin/src/wayland/server_decoration.cpp:58`
+- `org_kde_kwin_server_decoration_destroy_resource` — `upstream/kwin/src/wayland/server_decoration.cpp:130`
+- `org_kde_kwin_server_decoration_manager` — `upstream/kwin/src/wayland/server_decoration.cpp:22`
+- `org_kde_kwin_server_decoration_manager_bind_resource` — `upstream/kwin/src/wayland/server_decoration.cpp:32`
+- `org_kde_kwin_server_decoration_manager_create` — `upstream/kwin/src/wayland/server_decoration.cpp:33`
+- `org_kde_kwin_server_decoration_palette` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:43`
+- `org_kde_kwin_server_decoration_palette_destroy_resource` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:92`
+- `org_kde_kwin_server_decoration_palette_manager` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:20`
+- `org_kde_kwin_server_decoration_palette_manager_create` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:29`
+- `org_kde_kwin_server_decoration_palette_release` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:94`
+- `org_kde_kwin_server_decoration_palette_set_palette` — `upstream/kwin/src/wayland/server_decoration_palette.cpp:93`
+- `org_kde_kwin_server_decoration_release` — `upstream/kwin/src/wayland/server_decoration.cpp:131`
+- `org_kde_kwin_server_decoration_request_mode` — `upstream/kwin/src/wayland/server_decoration.cpp:132`
+- `org_kde_kwin_shadow` — `upstream/kwin/src/wayland/shadow_interface.cpp:50`
+- `org_kde_kwin_shadow_attach_bottom` — `upstream/kwin/src/wayland/shadow_interface.cpp:138`
+- `org_kde_kwin_shadow_attach_bottom_left` — `upstream/kwin/src/wayland/shadow_interface.cpp:139`
+- `org_kde_kwin_shadow_attach_bottom_right` — `upstream/kwin/src/wayland/shadow_interface.cpp:137`
+- `org_kde_kwin_shadow_attach_left` — `upstream/kwin/src/wayland/shadow_interface.cpp:132`
+- `org_kde_kwin_shadow_attach_right` — `upstream/kwin/src/wayland/shadow_interface.cpp:136`
+- `org_kde_kwin_shadow_attach_top` — `upstream/kwin/src/wayland/shadow_interface.cpp:134`
+- `org_kde_kwin_shadow_attach_top_left` — `upstream/kwin/src/wayland/shadow_interface.cpp:133`
+- `org_kde_kwin_shadow_attach_top_right` — `upstream/kwin/src/wayland/shadow_interface.cpp:135`
+- `org_kde_kwin_shadow_commit` — `upstream/kwin/src/wayland/shadow_interface.cpp:131`
+- `org_kde_kwin_shadow_destroy` — `upstream/kwin/src/wayland/shadow_interface.cpp:144`
+- `org_kde_kwin_shadow_destroy_resource` — `upstream/kwin/src/wayland/shadow_interface.cpp:130`
+- `org_kde_kwin_shadow_manager` — `upstream/kwin/src/wayland/shadow_interface.cpp:18`
+- `org_kde_kwin_shadow_manager_create` — `upstream/kwin/src/wayland/shadow_interface.cpp:26`
+- `org_kde_kwin_shadow_manager_destroy` — `upstream/kwin/src/wayland/shadow_interface.cpp:28`
+- `org_kde_kwin_shadow_manager_unset` — `upstream/kwin/src/wayland/shadow_interface.cpp:27`
+- `org_kde_kwin_shadow_set_bottom_offset` — `upstream/kwin/src/wayland/shadow_interface.cpp:143`
+- `org_kde_kwin_shadow_set_left_offset` — `upstream/kwin/src/wayland/shadow_interface.cpp:140`
+- `org_kde_kwin_shadow_set_right_offset` — `upstream/kwin/src/wayland/shadow_interface.cpp:142`
+- `org_kde_kwin_shadow_set_top_offset` — `upstream/kwin/src/wayland/shadow_interface.cpp:141`
+- `org_kde_kwin_slide` — `upstream/kwin/src/wayland/slide.cpp:43`
+- `org_kde_kwin_slide_commit` — `upstream/kwin/src/wayland/slide.cpp:98`
+- `org_kde_kwin_slide_destroy_resource` — `upstream/kwin/src/wayland/slide.cpp:102`
+- `org_kde_kwin_slide_manager` — `upstream/kwin/src/wayland/slide.cpp:17`
+- `org_kde_kwin_slide_manager_create` — `upstream/kwin/src/wayland/slide.cpp:26`
+- `org_kde_kwin_slide_manager_destroy_global` — `upstream/kwin/src/wayland/slide.cpp:25`
+- `org_kde_kwin_slide_manager_unset` — `upstream/kwin/src/wayland/slide.cpp:27`
+- `org_kde_kwin_slide_release` — `upstream/kwin/src/wayland/slide.cpp:101`
+- `org_kde_kwin_slide_set_location` — `upstream/kwin/src/wayland/slide.cpp:99`
+- `org_kde_kwin_slide_set_offset` — `upstream/kwin/src/wayland/slide.cpp:100`
+- `wl_buffer` — `upstream/kwin/src/wayland/shmclientbuffer.cpp:192`
+- `wl_callback` — `upstream/kwin/src/wayland/surface.cpp:251`
+- `wl_compositor` — `upstream/kwin/src/wayland/compositor.h:24`
+- `wl_data_device` — `upstream/kwin/src/wayland/datadevicemanager.cpp:60`
+- `wl_data_offer` — `upstream/kwin/src/wayland/datadevice.cpp:142`
+- `wl_data_source` — `upstream/kwin/src/wayland/datadevicemanager.cpp:43`
+- `wl_display` — `upstream/kwin/src/wayland/display.h:16`
+- `wl_global_get` — `upstream/kwin/src/wayland/filtered_display.cpp:27`
+- `wl_output` — `upstream/kwin/src/wayland/output.h:35`
+- `wl_region` — `upstream/kwin/src/wayland/compositor_interface.cpp:51`
+- `wl_registry` — `upstream/kwin/src/wayland-client/viewporter.h:9`
+- `wl_seat` — `upstream/kwin/src/wayland/touch.h:24`
+- `wl_shm` — `upstream/kwin/src/wayland/shmclientbuffer.cpp:61`
+- `wl_subcompositor` — `upstream/kwin/src/backends/wayland/wayland_display.cpp:425`
+- `wl_subsurface` — `upstream/kwin/src/wayland/subcompositor.cpp:64`
+- `wl_surface` — `upstream/kwin/src/wayland/appmenu.h:56`
+- `wlr_layer_shell_unstable_v1` — `upstream/kwin/src/wayland/protocols/wlr-layer-shell-unstable-v1.xml:2`
+- `wp_alpha_modifier_surface_v1` — `upstream/kwin/src/wayland/alphamodifier_v1.h:30`
+- `wp_alpha_modifier_v1` — `upstream/kwin/src/wayland/alphamodifier_v1.h:20`
+- `wp_color_management_output_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:132`
+- `wp_color_management_surface_feedback_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:40`
+- `wp_color_management_surface_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:58`
+- `wp_color_manager_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:21`
+- `wp_color_representation_manager_v1` — `upstream/kwin/src/wayland/colorrepresentation_v1.h:18`
+- `wp_color_representation_surface_v1` — `upstream/kwin/src/wayland/colorrepresentation_v1.h:31`
+- `wp_commit_timer_v1` — `upstream/kwin/src/wayland/commit_timing_v1.h:31`
+- `wp_commit_timing_manager_v1` — `upstream/kwin/src/wayland/commit_timing_v1.h:19`
+- `wp_content_type_manager_v1` — `upstream/kwin/src/wayland/contenttype_v1.h:20`
+- `wp_content_type_v1` — `upstream/kwin/src/wayland/contenttype_v1.h:30`
+- `wp_cursor_shape_device_v1` — `upstream/kwin/src/wayland/cursorshape_v1.cpp:34`
+- `wp_cursor_shape_manager_v1` — `upstream/kwin/src/wayland/cursorshape_v1.cpp:23`
+- `wp_cursor_shape_manager_v1_get_tablet_tool_v2` — `upstream/kwin/src/wayland/cursorshape_v1.cpp:31`
+- `wp_drm_lease_connector_v1` — `upstream/kwin/src/wayland/drmlease_v1.cpp:244`
+- `wp_drm_lease_device_v1` — `upstream/kwin/src/wayland/drmlease_v1.cpp:68`
+- `wp_drm_lease_request_v1` — `upstream/kwin/src/wayland/drmlease_v1.cpp:201`
+- `wp_drm_lease_v1` — `upstream/kwin/src/wayland/drmlease_v1.cpp:342`
+- `wp_fifo_manager_v1` — `upstream/kwin/src/wayland/fifo_v1.h:19`
+- `wp_fifo_v1` — `upstream/kwin/src/wayland/fifo_v1.h:31`
+- `wp_fractional_scale_manager_v1` — `upstream/kwin/src/wayland/fractionalscale_v1.cpp:20`
+- `wp_fractional_scale_v1` — `upstream/kwin/src/wayland/fractionalscale_v1.cpp:42`
+- `wp_image_description_creator_params_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:73`
+- `wp_image_description_info_v1` — `upstream/kwin/src/wayland/colormanagement_v1.cpp:626`
+- `wp_image_description_v1` — `upstream/kwin/src/wayland/colormanagement_v1.h:109`
+- `wp_linux_drm_syncobj_manager_v1` — `upstream/kwin/src/wayland/linux_drm_syncobj_v1.h:26`
+- `wp_linux_drm_syncobj_surface_v1` — `upstream/kwin/src/wayland/linux_drm_syncobj_v1.h:45`
+- `wp_linux_drm_syncobj_timeline_v1` — `upstream/kwin/src/wayland/linux_drm_syncobj_v1.cpp:81`
+- `wp_pointer_warp_v1` — `upstream/kwin/src/wayland/pointerwarp_v1.h:20`
+- `wp_presentation` — `upstream/kwin/src/backends/wayland/wayland_display.cpp:414`
+- `wp_presentation_feedback` — `upstream/kwin/src/wayland/presentationtime.cpp:41`
+- `wp_security_context_manager_v1` — `upstream/kwin/src/wayland_server.cpp:138`
+- `wp_security_context_v1` — `upstream/kwin/src/wayland/securitycontext_v1.cpp:35`
+- `wp_single_pixel_buffer_manager_v1` — `upstream/kwin/src/wayland/singlepixelbuffer.h:18`
+- `wp_surface_tearing_control_v1` — `upstream/kwin/src/wayland/tearingcontrol_v1.cpp:61`
+- `wp_tearing_control_manager_v1` — `upstream/kwin/src/wayland/tearingcontrol_v1.cpp:15`
+- `wp_tearing_control_v1` — `upstream/kwin/src/wayland/tearingcontrol_v1.cpp:25`
+- `wp_viewport` — `upstream/kwin/src/wayland/viewporter_interface.cpp:39`
+- `wp_viewporter` — `upstream/kwin/src/wayland-client/viewporter.cpp:43`
+- `xdg_activation_token_v1` — `upstream/kwin/src/wayland/xdgactivation_v1.cpp:22`
+- `xdg_activation_v1` — `upstream/kwin/src/wayland/xdgactivation_v1.cpp:89`
+- `xdg_dialog_v1` — `upstream/kwin/src/wayland/xdgdialog_v1.cpp:34`
+- `xdg_popup` — `upstream/kwin/src/wayland/xdgshell.cpp:246`
+- `xdg_positioner` — `upstream/kwin/src/wayland/xdgshell.cpp:82`
+- `xdg_session_manager_v1` — `upstream/kwin/src/wayland/xdgsession_v1.cpp:22`
+- `xdg_session_v1` — `upstream/kwin/src/wayland/xdgsession_v1.cpp:87`
+- `xdg_surface` — `upstream/kwin/src/wayland/xdgshell.cpp:90`
+- `xdg_system_bell_v1` — `upstream/kwin/src/wayland/xdgsystembell_v1.cpp:20`
+- `xdg_toplevel` — `upstream/kwin/src/wayland/xdgshell.cpp:207`
+- `xdg_toplevel_drag_manager_v1` — `upstream/kwin/src/wayland/xdgtopleveldrag_v1.cpp:93`
+- `xdg_toplevel_drag_v1` — `upstream/kwin/src/wayland/xdgtopleveldrag_v1.cpp:27`
+- `xdg_toplevel_icon_manager_v1` — `upstream/kwin/src/wayland/xdgtoplevelicon_v1.cpp:97`
+- `xdg_toplevel_icon_v1` — `upstream/kwin/src/wayland/xdgtoplevelicon_v1.cpp:26`
+- `xdg_toplevel_session_v1` — `upstream/kwin/src/wayland/xdgsession_v1.cpp:254`
+- `xdg_toplevel_tag_manager_v1` — `upstream/kwin/src/wayland/xdgtopleveltag_v1.h:17`
+- `xdg_wm_base` — `upstream/kwin/src/backends/wayland/wayland_display.cpp:393`
+- `xdg_wm_dialog_v1` — `upstream/kwin/src/wayland/xdgdialog_v1.cpp:21`
+- `xx_fractional_scale_v2` — `upstream/kwin/src/wayland/protocols/xx-fractional-scale-v2.xml:2`
+- `xx_pip_v1` — `upstream/kwin/src/wayland/protocols/xx-pip-v1.xml:2`
+- `zwlr_layer_shell_v1` — `upstream/kwin/src/wayland/layershell_v1.h:29`
+- `zwlr_layer_surface_v1` — `upstream/kwin/src/wayland/layershell_v1.h:57`
+- `zwp_confined_pointer_v1` — `upstream/kwin/src/wayland/pointerconstraints_v1.cpp:100`
+- `zwp_idle_inhibit_manager_v1` — `upstream/kwin/src/wayland/idleinhibit_v1.cpp:16`
+- `zwp_idle_inhibitor_v1` — `upstream/kwin/src/wayland/idleinhibit_v1.cpp:42`
+- `zwp_input_method_context_v1` — `upstream/kwin/src/wayland/inputmethod_v1.h:68`
+- `zwp_input_method_v1` — `upstream/kwin/src/wayland_server.cpp:142`
+- `zwp_input_panel_surface_v1` — `upstream/kwin/src/wayland/inputmethod_v1.h:127`
+- `zwp_input_panel_v1` — `upstream/kwin/src/wayland_server.cpp:142`
+- `zwp_keyboard_shortcuts_inhibit_manager_v1` — `upstream/kwin/src/wayland/keyboard_shortcuts_inhibit_v1.h:52`
+- `zwp_keyboard_shortcuts_inhibitor_v1` — `upstream/kwin/src/wayland/keyboard_shortcuts_inhibit_v1.cpp:21`
+- `zwp_linux_buffer_params_v1` — `upstream/kwin/src/wayland-client/linuxdmabuf.cpp:184`
+- `zwp_linux_dmabuf_feedback_v1` — `upstream/kwin/src/wayland-client/linuxdmabuf.h:23`
+- `zwp_linux_dmabuf_v1` — `upstream/kwin/src/wayland-client/linuxdmabuf.h:24`
+- `zwp_locked_pointer_v1` — `upstream/kwin/src/wayland/pointerconstraints_v1.cpp:61`
+- `zwp_pointer_constraints_v1` — `upstream/kwin/src/wayland/pointerconstraints_v1.cpp:22`
+- `zwp_pointer_gesture_hold_v1` — `upstream/kwin/src/wayland/pointergestures_v1_p.h:74`
+- `zwp_pointer_gesture_pinch_v1` — `upstream/kwin/src/wayland/pointergestures_v1_p.h:54`
+- `zwp_pointer_gesture_swipe_v1` — `upstream/kwin/src/wayland/pointergestures_v1_p.h:34`
+- `zwp_pointer_gestures_v1` — `upstream/kwin/src/wayland/pointergestures_v1.cpp:22`
+- `zwp_primary_selection_device_manager_v1` — `upstream/kwin/src/wayland/primaryselectiondevicemanager_v1.cpp:19`
+- `zwp_primary_selection_device_v1` — `upstream/kwin/src/wayland/primaryselectiondevice_v1.cpp:20`
+- `zwp_primary_selection_manager_v1` — `upstream/kwin/src/wayland/primaryselectiondevicemanager_v1.h:22`
+- `zwp_primary_selection_offer_v1` — `upstream/kwin/src/wayland/primaryselectionoffer_v1.h:41`
+- `zwp_primary_selection_source_v1` — `upstream/kwin/src/wayland/primaryselectionsource_v1.h:21`
+- `zwp_relative_pointer_manager_v1` — `upstream/kwin/src/wayland/relativepointer_v1.cpp:22`
+- `zwp_relative_pointer_v1` — `upstream/kwin/src/wayland/relativepointer_v1_p.h:31`
+- `zwp_tablet_manager_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:1067`
+- `zwp_tablet_pad_dial_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:553`
+- `zwp_tablet_pad_group_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:600`
+- `zwp_tablet_pad_ring_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:431`
+- `zwp_tablet_pad_strip_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:492`
+- `zwp_tablet_pad_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:689`
+- `zwp_tablet_seat_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:806`
+- `zwp_tablet_tool_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:124`
+- `zwp_tablet_v2` — `upstream/kwin/src/wayland/tablet_v2.cpp:26`
+- `zwp_text_input_manager_v2` — `upstream/kwin/src/wayland/textinput_v2.cpp:119`
+- `zwp_text_input_manager_v3` — `upstream/kwin/src/wayland/textinput_v3.cpp:142`
+- `zwp_text_input_v1` — `upstream/kwin/src/inputmethod.cpp:652`
+- `zwp_text_input_v2` — `upstream/kwin/src/wayland/textinput_v2.cpp:24`
+- `zwp_text_input_v3` — `upstream/kwin/src/wayland/textinput_v3.cpp:23`
+- `zwp_xwayland_keyboard_grab_manager_v1` — `upstream/kwin/src/wayland_server.cpp:144`
+- `zwp_xwayland_keyboard_grab_v1` — `upstream/kwin/src/wayland/xwaylandkeyboardgrab_v1.cpp:32`
+
+## D-Bus interfaces
+
+Observed service and interface identifiers. Installation, activation and call paths remain unverified.
+
+- `net.hadess.SensorProxy` — `upstream/kwin/src/net.hadess.SensorProxy.xml:17`
+- `net.hadess.SensorProxy.Compass` — `upstream/kwin/src/net.hadess.SensorProxy.xml:232`
+- `org.freedesktop.ConsoleKit` — `upstream/kwin/src/core/session_consolekit.cpp:57`
+- `org.freedesktop.DBus` — `upstream/kwin/src/a11ymanager.cpp:191`
+- `org.freedesktop.DBus.Properties` — `upstream/kwin/src/xkb.cpp:500`
+- `org.freedesktop.a11y.KeyboardMonitor` — `upstream/kwin/src/a11ymanager.cpp:182`
+- `org.freedesktop.a11y.Manager` — `upstream/kwin/src/a11ymanager.cpp:43`
+- `org.freedesktop.a11y.PointerLocator` — `upstream/kwin/src/a11ymanager.cpp:206`
+- `org.freedesktop.login1` — `upstream/kwin/src/core/session_logind.cpp:55`
+- `org.kde.KGlobalSettings` — `upstream/kwin/src/cursor.cpp:111`
+- `org.kde.KSplash` — `upstream/kwin/src/plugins/startupfeedback/startupfeedback.cpp:77`
+- `org.kde.KWin` — `upstream/kwin/src/dbusinterface.h:42`
+- `org.kde.KWin.DwellClicker` — `upstream/kwin/src/plugins/dwellclicker/dwellclicker.cpp:201`
+- `org.kde.KWin.EIS.InputCapture` — `upstream/kwin/src/plugins/eis/eisinputcapture.cpp:119`
+- `org.kde.KWin.EIS.InputCaptureManager` — `upstream/kwin/src/plugins/eis/eisinputcapturemanager.cpp:143`
+- `org.kde.KWin.EIS.RemoteDesktop` — `upstream/kwin/src/plugins/eis/eisbackend.cpp:102`
+- `org.kde.KWin.Effect.WindowView1` — `upstream/kwin/src/plugins/windowview/windowvieweffect.cpp:24`
+- `org.kde.KWin.Error.InvalidWindow` — `upstream/kwin/src/dbusinterface.cpp:173`
+- `org.kde.KWin.Error.UserCancel` — `upstream/kwin/src/dbusinterface.cpp:165`
+- `org.kde.KWin.HighlightWindow` — `upstream/kwin/src/plugins/highlightwindow/highlightwindow.cpp:34`
+- `org.kde.KWin.InputDeviceManager` — `upstream/kwin/src/org.kde.KWin.InputDeviceManager.xml:4`
+- `org.kde.KWin.NightLight` — `upstream/kwin/src/plugins/nightlight/nightlightdbusinterface.h:25`
+- `org.kde.KWin.Plugins` — `upstream/kwin/src/dbusinterface.h:254`
+- `org.kde.KWin.ScreenShot2` — `upstream/kwin/src/plugins/screenshot/org.kde.KWin.ScreenShot2.xml:16`
+- `org.kde.KWin.ScreenShot2.Error.Cancelled` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:147`
+- `org.kde.KWin.ScreenShot2.Error.FileDescriptor` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:157`
+- `org.kde.KWin.ScreenShot2.Error.InvalidArea` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:153`
+- `org.kde.KWin.ScreenShot2.Error.InvalidScreen` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:155`
+- `org.kde.KWin.ScreenShot2.Error.InvalidWindow` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:149`
+- `org.kde.KWin.ScreenShot2.Error.NoActiveWindow` — `upstream/kwin/src/plugins/screenshot/screenshotdbusinterface2.cpp:151`
+- `org.kde.KWin.Session` — `upstream/kwin/src/org.kde.KWin.Session.xml:4`
+- `org.kde.KWin.VirtualDesktopManager` — `upstream/kwin/src/dbusinterface.h:182`
+- `org.kde.KWinWrapper` — `upstream/kwin/src/helpers/wayland_wrapper/kwin_wrapper.cpp:178`
+- `org.kde.LogoutPrompt` — `upstream/kwin/src/kcms/xwayland/kcmkwinxwayland.cpp:36`
+- `org.kde.kappmenu` — `upstream/kwin/src/appmenu.cpp:28`
+- `org.kde.kglobalaccel` — `upstream/kwin/src/workspace.cpp:1843`
+- `org.kde.krunner` — `upstream/kwin/src/screenedge.cpp:422`
+- `org.kde.krunner1` — `upstream/kwin/src/plugins/krunner-integration/org.kde.krunner1.xml:3`
+- `org.kde.kscreen.osdService` — `upstream/kwin/src/workspace.cpp:720`
+- `org.kde.kwin.ColorPicker.Error.Cancelled` — `upstream/kwin/src/plugins/colorpicker/colorpicker.cpp:91`
+- `org.kde.kwin.Compositing` — `upstream/kwin/src/dbusinterface.h:105`
+- `org.kde.kwin.Effects` — `upstream/kwin/src/org.kde.kwin.Effects.xml:3`
+- `org.kde.kwin.Script` — `upstream/kwin/src/scripting/org.kde.kwin.Script.xml:4`
+- `org.kde.kwin.Scripting` — `upstream/kwin/src/kcms/scripts/module.cpp:152`
+- `org.kde.kwin.VirtualKeyboard` — `upstream/kwin/src/virtualkeyboard_dbus.h:20`
+- `org.kde.plasmashell` — `upstream/kwin/src/screenedge.cpp:430`
+- `org.kde.touchpad` — `upstream/kwin/src/plugins/touchpadshortcuts/touchpadshortcuts.cpp:21`
+- `org.qtproject.QtDBus.QtTypeName` — `upstream/kwin/src/org.kde.KWin.VirtualDesktopManager.xml:9`
+
+## Disposition
+
+`drop` — Keep the import as a source reference. Exclude it from the Lavender compositor payload in line with its manifest disposition. This is an audit recommendation for the owning lane. `MANIFEST.md:39`
