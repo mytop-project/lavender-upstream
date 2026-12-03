@@ -1,6 +1,8 @@
 # plasma-activities
 
-Pinned source v6.8.4 `a4519578cf3e` · manifest entry `MANIFEST.md:49`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `a4519578cf3edc339cf300a655ed720a7e8b1571`, which resolves to commit `b26e1b5008724fcccb8677260253bfaf404a2c9c` in [the upstream repository](https://invent.kde.org/plasma/plasma-activities/-/tree/b26e1b5008724fcccb8677260253bfaf404a2c9c).
+
+Imported by `cfdf2c63c749e1dfcaad2188a612dcce20a2a9f6` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `814b81e41d7f1438acb12bdb967415420c3e3a42`. Manifest entry `MANIFEST.md:49`.
 
 ## SPDX evidence
 

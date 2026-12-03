@@ -1,6 +1,8 @@
 # polkit-kde-agent-1
 
-Pinned source v6.8.4 `281885e31d5b` · manifest entry `MANIFEST.md:73`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `281885e31d5bf1d88749a4c0d8236cb44d702e08`, which resolves to commit `8a20c9c3150800da49339f845f5755c7ef968bc9` in [the upstream repository](https://invent.kde.org/plasma/polkit-kde-agent-1/-/tree/8a20c9c3150800da49339f845f5755c7ef968bc9).
+
+Imported by `b77f6381563cf93b923761dc4114bddbc54bb7b8` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `be15961772084e009aff827df5dae78787329a2d`. Manifest entry `MANIFEST.md:73`.
 
 ## SPDX evidence
 

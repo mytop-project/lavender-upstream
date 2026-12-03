@@ -1,6 +1,8 @@
 # kscreen
 
-Pinned source v6.8.4 `deee394984a1` · manifest entry `MANIFEST.md:31`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `deee394984a14414e3743631600d9b64ee04e21d`, which resolves to commit `f8ad887742b8e4b07c48ae5308de405758d7dbad` in [the upstream repository](https://invent.kde.org/plasma/kscreen/-/tree/f8ad887742b8e4b07c48ae5308de405758d7dbad).
+
+Imported by `eb31cbe13920f313c435ce0d892bff24cce97692` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `952b3f5799f1a4fd1f80ea5c90bbec0aec42d379`. Manifest entry `MANIFEST.md:31`.
 
 ## SPDX evidence
 

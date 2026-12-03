@@ -1,6 +1,8 @@
 # plasma-workspace-wallpapers
 
-Pinned source v6.8.4 `4116b98b355d` · manifest entry `MANIFEST.md:70`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `4116b98b355dc051ca1f34aaaf03dc150a357738`, which resolves to commit `35eaed4e512907a01ecfb94709d5505b3c0436f3` in [the upstream repository](https://invent.kde.org/plasma/plasma-workspace-wallpapers/-/tree/35eaed4e512907a01ecfb94709d5505b3c0436f3).
+
+Imported by `34bbe445a317429688621ca3d8bcadcdd7dc708c` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `f7fea60784badfef1f16ae766b90f26a2be14009`. Manifest entry `MANIFEST.md:70`.
 
 ## SPDX evidence
 

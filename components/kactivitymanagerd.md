@@ -1,6 +1,8 @@
 # kactivitymanagerd
 
-Pinned source v6.8.4 `4f8658562626` · manifest entry `MANIFEST.md:20`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `4f86585626264e54b973b98443aa78ef46db0b84`, which resolves to commit `204d066e6ee6417f6abe5e715d73d5e09c811ce8` in [the upstream repository](https://invent.kde.org/plasma/kactivitymanagerd/-/tree/204d066e6ee6417f6abe5e715d73d5e09c811ce8).
+
+Imported by `19f3cbaa258f7e43de2221a44b3c8e1111b51dbd` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `918be613ed7ffecabd4b7e1a7e535dc934f53bca`. Manifest entry `MANIFEST.md:20`.
 
 ## SPDX evidence
 

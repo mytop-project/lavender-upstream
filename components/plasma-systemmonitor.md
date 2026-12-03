@@ -1,6 +1,8 @@
 # plasma-systemmonitor
 
-Pinned source v6.8.4 `3362be0c45b9` · manifest entry `MANIFEST.md:65`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `3362be0c45b92626e162f118ed9a297eea0134c6`, which resolves to commit `66033bd02853b24f0c67054c07e923bdb467772a` in [the upstream repository](https://invent.kde.org/plasma/plasma-systemmonitor/-/tree/66033bd02853b24f0c67054c07e923bdb467772a).
+
+Imported by `fcdcbcece42c90cc1cc90737281bb41039a30caf` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `c14acc57c599a82c8d8322f9c61b29fc7b791234`. Manifest entry `MANIFEST.md:65`.
 
 ## SPDX evidence
 

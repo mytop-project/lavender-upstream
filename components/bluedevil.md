@@ -1,6 +1,8 @@
 # bluedevil
 
-Pinned source v6.8.4 `352d83ed09ed` · manifest entry `MANIFEST.md:12`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `352d83ed09edb42118cecec15ab5f01401df2248`, which resolves to commit `6c353c7ddc644993978200954ebee70285189e6e` in [the upstream repository](https://invent.kde.org/plasma/bluedevil/-/tree/6c353c7ddc644993978200954ebee70285189e6e).
+
+Imported by `257ae0125c548f2b36c859048d3809858c5b9fb5` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `345bf79414fc41f69cb63037d0cccc31b11b3f03`. Manifest entry `MANIFEST.md:12`.
 
 ## SPDX evidence
 

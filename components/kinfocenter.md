@@ -1,6 +1,8 @@
 # kinfocenter
 
-Pinned source v6.8.4 `cbce5f78079d` · manifest entry `MANIFEST.md:26`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `cbce5f78079d3230e38741b5b46a7492c5df49f7`, which resolves to commit `d3896473584bce73b3de3db8d4aab691342b8a80` in [the upstream repository](https://invent.kde.org/plasma/kinfocenter/-/tree/d3896473584bce73b3de3db8d4aab691342b8a80).
+
+Imported by `b9c4a5c813574e87bba4995f0528450a7faf0253` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `df73715fbb9aaeaa7a6e8706e653f9aecee4b8bd`. Manifest entry `MANIFEST.md:26`.
 
 ## SPDX evidence
 

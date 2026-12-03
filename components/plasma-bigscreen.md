@@ -1,6 +1,8 @@
 # plasma-bigscreen
 
-Pinned source v6.8.4 `28b533fa4210` · manifest entry `MANIFEST.md:51`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `28b533fa42101671f507785feb5d49d055c0b9db`, which resolves to commit `9fdca7286160859344df0dd7ef8fea0b1ec4c034` in [the upstream repository](https://invent.kde.org/plasma/plasma-bigscreen/-/tree/9fdca7286160859344df0dd7ef8fea0b1ec4c034).
+
+Imported by `57d08270a3822a15e85d2ec1d1fd1d7ad470ca5f` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `5d99353b924aae24ddfff1e578688b17718abdb0`. Manifest entry `MANIFEST.md:51`.
 
 ## SPDX evidence
 

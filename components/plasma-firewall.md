@@ -1,6 +1,8 @@
 # plasma-firewall
 
-Pinned source v6.8.4 `6a067a39f3c9` · manifest entry `MANIFEST.md:55`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `6a067a39f3c9bbb83d4e6bfbe7b3cbe0077c78db`, which resolves to commit `6fb52bb702127752bb86a81c3cbd05aecf12c212` in [the upstream repository](https://invent.kde.org/plasma/plasma-firewall/-/tree/6fb52bb702127752bb86a81c3cbd05aecf12c212).
+
+Imported by `0a51156d53065e8b0c2c855e96e91b49153f1dfc` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `cb43e8f19db10bb70585048b8d3b23d9f1e2c05b`. Manifest entry `MANIFEST.md:55`.
 
 ## SPDX evidence
 

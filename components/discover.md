@@ -1,6 +1,8 @@
 # discover
 
-Pinned source v6.8.4 `5de04d397e55` · manifest entry `MANIFEST.md:17`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `5de04d397e554b48cb72e86c5dfb6a70b2313837`, which resolves to commit `7924c7e5d0f5a8cbf6f0b1cae0182fa1df7d101d` in [the upstream repository](https://invent.kde.org/plasma/discover/-/tree/7924c7e5d0f5a8cbf6f0b1cae0182fa1df7d101d).
+
+Imported by `e95d6857cf2eaeedee450e550819ef724fb12f8b` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `5202eadcf2bc47770c51e7a91c561b420823ed5b`. Manifest entry `MANIFEST.md:17`.
 
 ## SPDX evidence
 

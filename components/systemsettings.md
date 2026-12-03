@@ -1,6 +1,8 @@
 # systemsettings
 
-Pinned source v6.8.4 `24ff26755cfb` · manifest entry `MANIFEST.md:79`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `24ff26755cfb4b91cfc8c216345db92d62b1600f`, which resolves to commit `df8b049f853e204631b17fb6f602a75c80e43bf7` in [the upstream repository](https://invent.kde.org/plasma/systemsettings/-/tree/df8b049f853e204631b17fb6f602a75c80e43bf7).
+
+Imported by `09fa348ab7f16160a15973ba4576fa72604c54dd` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `45bedf9149e54214074a68074d93c14003bc2e77`. Manifest entry `MANIFEST.md:79`.
 
 ## SPDX evidence
 

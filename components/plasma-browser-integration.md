@@ -1,6 +1,8 @@
 # plasma-browser-integration
 
-Pinned source v6.8.4 `495dd77c0331` · manifest entry `MANIFEST.md:52`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `495dd77c0331c1437c3cd0af571afb48313ec19c`, which resolves to commit `8ee3e425975daffa0075dd1e8f45dc3d3e3e9ef6` in [the upstream repository](https://invent.kde.org/plasma/plasma-browser-integration/-/tree/8ee3e425975daffa0075dd1e8f45dc3d3e3e9ef6).
+
+Imported by `e9e0baf38ecd81ac715c595ff61f50b26eff176a` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `2d8a31fce833b218ca9a1b907c849e1a8a418fd1`. Manifest entry `MANIFEST.md:52`.
 
 ## SPDX evidence
 

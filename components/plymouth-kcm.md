@@ -1,6 +1,8 @@
 # plymouth-kcm
 
-Pinned source v6.8.4 `53cc3fea76c4` · manifest entry `MANIFEST.md:72`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `53cc3fea76c460b54d9679997d4c5a16f065d595`, which resolves to commit `57806c1770650a56c6d904efdcab0cf7bc0cafaa` in [the upstream repository](https://invent.kde.org/plasma/plymouth-kcm/-/tree/57806c1770650a56c6d904efdcab0cf7bc0cafaa).
+
+Imported by `1180777d7066a4037f96ce2af4b1c7efbc3885fb` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `a0329b6cc01ec9a938c2492ca3d5978f76c21940`. Manifest entry `MANIFEST.md:72`.
 
 ## SPDX evidence
 

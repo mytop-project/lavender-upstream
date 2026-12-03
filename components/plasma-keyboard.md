@@ -1,6 +1,8 @@
 # plasma-keyboard
 
-Pinned source v6.8.4 `bd984eb15e4a` · manifest entry `MANIFEST.md:57`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `bd984eb15e4aeb1441bfc10dbc569311a5a7d818`, which resolves to commit `59b11b58aec814c4311edb3eaa071edbe778c298` in [the upstream repository](https://invent.kde.org/plasma/plasma-keyboard/-/tree/59b11b58aec814c4311edb3eaa071edbe778c298).
+
+Imported by `5435c8a89d4810c5a138f1257b107fda0abc3cd5` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `c126e06499b9b882cb08b4412a81abe0d3d07554`. Manifest entry `MANIFEST.md:57`.
 
 ## SPDX evidence
 

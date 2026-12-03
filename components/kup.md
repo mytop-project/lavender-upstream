@@ -1,6 +1,8 @@
 # kup
 
-Pinned source v6.8.4 `00cd7c02e782` · manifest entry `MANIFEST.md:35`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `00cd7c02e782e84778f01c74d82ed45438e55591`, which resolves to commit `59d6f1e2b10372e06035a7d336ee8c1b24f8f210` in [the upstream repository](https://invent.kde.org/plasma/kup/-/tree/59d6f1e2b10372e06035a7d336ee8c1b24f8f210).
+
+Imported by `cc0ec85e46eb927fc8300381bc5abd332172b46a` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `648f544c56f4d6e5c88cca31afd325b986a21cc3`. Manifest entry `MANIFEST.md:35`.
 
 ## SPDX evidence
 

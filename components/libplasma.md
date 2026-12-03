@@ -1,6 +1,8 @@
 # libplasma
 
-Pinned source v6.8.4 `82364a4b7be4` · manifest entry `MANIFEST.md:44`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `82364a4b7be4d7e2d3118ce96c47eb38095db343`, which resolves to commit `3e0d12038f6e78a8f5f7cefeb1b1a7e5bd969f0c` in [the upstream repository](https://invent.kde.org/plasma/libplasma/-/tree/3e0d12038f6e78a8f5f7cefeb1b1a7e5bd969f0c).
+
+Imported by `dde2cefbfe445d8324d06708ade1d27975e0d197` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `1e63d227d1be345dd9e4bfd98ec1a2a74d578cfb`. Manifest entry `MANIFEST.md:44`.
 
 ## SPDX evidence
 

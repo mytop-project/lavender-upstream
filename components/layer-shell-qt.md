@@ -1,6 +1,8 @@
 # layer-shell-qt
 
-Pinned source v6.8.4 `c1b236f5bba2` · manifest entry `MANIFEST.md:41`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `c1b236f5bba22b182402e4bc0d21a0157e4f640e`, which resolves to commit `034a61bc3d1dce51906803eeaa8752abff4c297c` in [the upstream repository](https://invent.kde.org/plasma/layer-shell-qt/-/tree/034a61bc3d1dce51906803eeaa8752abff4c297c).
+
+Imported by `1e2f170884476d82ea7c88979610aa49b8fb9920` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `b94e4c40887afee3e814879ffa801abfa145629a`. Manifest entry `MANIFEST.md:41`.
 
 ## SPDX evidence
 

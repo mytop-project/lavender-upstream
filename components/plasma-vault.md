@@ -1,6 +1,8 @@
 # plasma-vault
 
-Pinned source v6.8.4 `cd702dcc71b6` · manifest entry `MANIFEST.md:67`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `cd702dcc71b64648b128c10a43fe41b46577d5ee`, which resolves to commit `e4f01a00fbbceaae4f2b25e24a824c9f1482cdd2` in [the upstream repository](https://invent.kde.org/plasma/plasma-vault/-/tree/e4f01a00fbbceaae4f2b25e24a824c9f1482cdd2).
+
+Imported by `e0172a3a16ea9ddf9717cb1b5d300b488bcca90f` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `676fafb9e33006c9909b5f994be1e6f74d67bc30`. Manifest entry `MANIFEST.md:67`.
 
 ## SPDX evidence
 

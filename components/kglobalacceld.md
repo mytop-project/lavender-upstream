@@ -1,6 +1,8 @@
 # kglobalacceld
 
-Pinned source v6.8.4 `348988b45341` · manifest entry `MANIFEST.md:25`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `348988b453414b5fa23edd2e6b62311b2e1102ed`, which resolves to commit `51250d65fa68722545333ab7257a3411aa423969` in [the upstream repository](https://invent.kde.org/plasma/kglobalacceld/-/tree/51250d65fa68722545333ab7257a3411aa423969).
+
+Imported by `834d7272a5bbdafb65ca96e52ab9677fe9de7f26` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `ca123ba18e6922693ac98de778b73e9c9f8e8130`. Manifest entry `MANIFEST.md:25`.
 
 ## SPDX evidence
 

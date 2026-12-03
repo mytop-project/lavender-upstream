@@ -1,6 +1,8 @@
 # plasma-thunderbolt
 
-Pinned source v6.8.4 `ea94d5bd3ab4` · manifest entry `MANIFEST.md:66`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `ea94d5bd3ab4130957a24d977f469cb77b05fa42`, which resolves to commit `82bd3f5cb9f1b59aa5a392cc92315b7d9a61a6b8` in [the upstream repository](https://invent.kde.org/plasma/plasma-thunderbolt/-/tree/82bd3f5cb9f1b59aa5a392cc92315b7d9a61a6b8).
+
+Imported by `1ced9023d0356ae32a16c9322d24748a2edc7e76` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `eebf3315dccca2666e75fad4e93a1bb5b61a8848`. Manifest entry `MANIFEST.md:66`.
 
 ## SPDX evidence
 

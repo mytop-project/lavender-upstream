@@ -1,6 +1,8 @@
 # breeze
 
-Pinned source v6.8.4 `29649a80e376` · manifest entry `MANIFEST.md:13`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `29649a80e3768f4b89bd1fd22a0fcc942f9b820d`, which resolves to commit `82a80257d6b756844bcd103827ba253652d172c5` in [the upstream repository](https://invent.kde.org/plasma/breeze/-/tree/82a80257d6b756844bcd103827ba253652d172c5).
+
+Imported by `c350529d20cddaa0869dfff6fb5c55937331724b` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `898321f647d36b92404952cf9d8b441ecf4dbf76`. Manifest entry `MANIFEST.md:13`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # aurorae
 
-Pinned source v6.8.4 `9b6356f64808` · manifest entry `MANIFEST.md:11`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `9b6356f648080ec78e038a3c5eec61101865b447`, which resolves to commit `1931b5027058bd3c7b175bc51487ae4371784b77` in [the upstream repository](https://invent.kde.org/plasma/aurorae/-/tree/1931b5027058bd3c7b175bc51487ae4371784b77).
+
+Imported by `2464d3ba833c78851b1ff891108b6e01cc964218` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `7be4d44aef0eea6dd23730813d220e7ad9bce859`. Manifest entry `MANIFEST.md:11`.
 
 ## SPDX evidence
 

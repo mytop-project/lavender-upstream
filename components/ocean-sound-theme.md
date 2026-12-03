@@ -1,6 +1,8 @@
 # ocean-sound-theme
 
-Pinned source v6.8.4 `7ed5b193df6c` · manifest entry `MANIFEST.md:46`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `7ed5b193df6c8b52ba860e94715ba71a666e878b`, which resolves to commit `0478fa92399196ce837ae8ba43ca60542ec174c9` in [the upstream repository](https://invent.kde.org/plasma/ocean-sound-theme/-/tree/0478fa92399196ce837ae8ba43ca60542ec174c9).
+
+Imported by `026ebb5ca3ea9352234e51092379ea60551ac65c` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `eb2d18b6deb15889770ec24231ce9994c2cd6e95`. Manifest entry `MANIFEST.md:46`.
 
 ## SPDX evidence
 

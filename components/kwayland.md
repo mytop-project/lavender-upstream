@@ -1,6 +1,8 @@
 # kwayland
 
-Pinned source v6.8.4 `85f3126eda2e` · manifest entry `MANIFEST.md:37`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `85f3126eda2e333e95e1cf8891b6c06885c30868`, which resolves to commit `098f730fc9fe5bb70a4a9d0cfc59980678527606` in [the upstream repository](https://invent.kde.org/plasma/kwayland/-/tree/098f730fc9fe5bb70a4a9d0cfc59980678527606).
+
+Imported by `cdffde04f0ebeefe93959e9933edbe3ac1470315` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `58a5953e98cebe480639ec3adea74b37708fe508`. Manifest entry `MANIFEST.md:37`.
 
 ## SPDX evidence
 

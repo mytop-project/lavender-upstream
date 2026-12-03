@@ -1,6 +1,8 @@
 # kmenuedit
 
-Pinned source v6.8.4 `a06f0b793c19` · manifest entry `MANIFEST.md:27`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `a06f0b793c19c309ab10b691f9fffb91d1195fd1`, which resolves to commit `b0b7c5c37831d6bf2520fa5bffb2f548da841c0d` in [the upstream repository](https://invent.kde.org/plasma/kmenuedit/-/tree/b0b7c5c37831d6bf2520fa5bffb2f548da841c0d).
+
+Imported by `631aa8d12cb0ae0a6a0ea8b9406d77b7a0f14020` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `8f7888d3468157f2b64e074ab41e20467297efee`. Manifest entry `MANIFEST.md:27`.
 
 ## SPDX evidence
 

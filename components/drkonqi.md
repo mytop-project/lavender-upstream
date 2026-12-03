@@ -1,6 +1,8 @@
 # drkonqi
 
-Pinned source v6.8.4 `8aa1e75e3922` · manifest entry `MANIFEST.md:18`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `8aa1e75e3922cff585c2f0894a4c87b71cb8a011`, which resolves to commit `3a31b33cfffb111efc72413a4c95e1204bed66bc` in [the upstream repository](https://invent.kde.org/plasma/drkonqi/-/tree/3a31b33cfffb111efc72413a4c95e1204bed66bc).
+
+Imported by `b20352f25e6a47f211a2344d92582808ee7cf43d` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `89d3f7c858dab3f4ab1ba7f64928228d074bef76`. Manifest entry `MANIFEST.md:18`.
 
 ## SPDX evidence
 

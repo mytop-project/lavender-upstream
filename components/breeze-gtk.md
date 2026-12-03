@@ -1,6 +1,8 @@
 # breeze-gtk
 
-Pinned source v6.8.4 `6054aaa11ede` · manifest entry `MANIFEST.md:15`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `6054aaa11ede7085b0529b4eefe0548d243f26a4`, which resolves to commit `d70023aecd0a18eda63ca5ecaac608ec5a95fa97` in [the upstream repository](https://invent.kde.org/plasma/breeze-gtk/-/tree/d70023aecd0a18eda63ca5ecaac608ec5a95fa97).
+
+Imported by `d806dacc47ed41bff5c18cb7cc283a361ed2652c` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `b3bafb67619dcde7539fc7cd5814e2d70b5ea188`. Manifest entry `MANIFEST.md:15`.
 
 ## SPDX evidence
 

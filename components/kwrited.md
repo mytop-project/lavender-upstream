@@ -1,6 +1,8 @@
 # kwrited
 
-Pinned source v6.8.4 `e97e51abacb5` · manifest entry `MANIFEST.md:40`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `e97e51abacb5804258e4bc771c633e641cd24f6c`, which resolves to commit `44c513fe55d7f76dbf0b0a3570f2eda9b0888566` in [the upstream repository](https://invent.kde.org/plasma/kwrited/-/tree/44c513fe55d7f76dbf0b0a3570f2eda9b0888566).
+
+Imported by `1989b4586faad99eb1017b322bd40d90a0f5293c` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `0bef79079563fa24b272ed1a3053e87afd82c5b5`. Manifest entry `MANIFEST.md:40`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # plasma-desktop
 
-Pinned source v6.8.4 `b1fb62b506d8` · manifest entry `MANIFEST.md:53`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `b1fb62b506d8ae8d10bda0cd6ec61f9bcf8f3866`, which resolves to commit `01c1dbab35ac4c89d0235ef0420924f2c8b0f6ad` in [the upstream repository](https://invent.kde.org/plasma/plasma-desktop/-/tree/01c1dbab35ac4c89d0235ef0420924f2c8b0f6ad).
+
+Imported by `271976b52bd88b8062fbaa780d350067c6487d46` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `dc31202f49f0254df7384563f6a837c1dbe6af7f`. Manifest entry `MANIFEST.md:53`.
 
 ## SPDX evidence
 

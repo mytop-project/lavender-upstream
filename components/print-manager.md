@@ -1,6 +1,8 @@
 # print-manager
 
-Pinned source v6.8.4 `574f55168fe6` · manifest entry `MANIFEST.md:75`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `574f55168fe6b2c6ec7f7d3bfe2759a69b7710f4`, which resolves to commit `2dc538200f4c3fcc59cf61c079896889dbd9be5c` in [the upstream repository](https://invent.kde.org/plasma/print-manager/-/tree/2dc538200f4c3fcc59cf61c079896889dbd9be5c).
+
+Imported by `b192ce3aaf2f95fd76881c35c9dbc5663c187640` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `eb0754aef0884c06e228f1b2b85c246a5fe78605`. Manifest entry `MANIFEST.md:75`.
 
 ## SPDX evidence
 

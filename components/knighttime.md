@@ -1,6 +1,8 @@
 # knighttime
 
-Pinned source v6.8.4 `a9217aa12567` · manifest entry `MANIFEST.md:28`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `a9217aa125679945f35d7efed09a0af9d620375b`, which resolves to commit `76adde2ae35a57717c341714405ef6fac3c8b2e6` in [the upstream repository](https://invent.kde.org/plasma/knighttime/-/tree/76adde2ae35a57717c341714405ef6fac3c8b2e6).
+
+Imported by `881ecaa70805bae7700cb9f3d1ecc6a3c02a8f42` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `b8b2b891f78aa959572ed45a53a8ef6e9d1112b4`. Manifest entry `MANIFEST.md:28`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # plasma-sdk
 
-Pinned source v6.8.4 `f96fffcb323b` · manifest entry `MANIFEST.md:63`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `f96fffcb323bcff9c60907dc516093b89abcbdb1`, which resolves to commit `80cc0403b03228fd5f9e5732a7fc18793ce9dc63` in [the upstream repository](https://invent.kde.org/plasma/plasma-sdk/-/tree/80cc0403b03228fd5f9e5732a7fc18793ce9dc63).
+
+Imported by `7ceaa82a5505a259a50aa867d727da950ebf33ce` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `0d9e5b1c9b1be566883d3ec0c18b59bcb1636ef0`. Manifest entry `MANIFEST.md:63`.
 
 ## SPDX evidence
 

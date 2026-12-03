@@ -1,6 +1,8 @@
 # libksysguard
 
-Pinned source v6.8.4 `98e10c7a2fe5` · manifest entry `MANIFEST.md:43`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `98e10c7a2fe51b5129858e42e750345b54dbc4d8`, which resolves to commit `5339c7dfe2c12f2975510c36bcda90200d28ca30` in [the upstream repository](https://invent.kde.org/plasma/libksysguard/-/tree/5339c7dfe2c12f2975510c36bcda90200d28ca30).
+
+Imported by `5637714879b0a7315eade9ac775ba74b868a5b95` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `5a007cdc9051ee27eae1fda2dda34cb6bfdc2856`. Manifest entry `MANIFEST.md:43`.
 
 ## SPDX evidence
 

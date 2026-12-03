@@ -1,6 +1,8 @@
 # breeze-plymouth
 
-Pinned source v6.8.4 `208d97ddf542` · manifest entry `MANIFEST.md:16`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `208d97ddf542b9aec610841fa5345dd25598e7df`, which resolves to commit `dfae1058fd06771b2b58c9398641d5bef653e49b` in [the upstream repository](https://invent.kde.org/plasma/breeze-plymouth/-/tree/dfae1058fd06771b2b58c9398641d5bef653e49b).
+
+Imported by `d80f347749a556b996c3176c1dde44fe4f6da166` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `1c640029810faa3d46dbe95bf09923d1344b8167`. Manifest entry `MANIFEST.md:16`.
 
 ## SPDX evidence
 

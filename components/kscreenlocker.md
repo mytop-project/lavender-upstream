@@ -1,6 +1,8 @@
 # kscreenlocker
 
-Pinned source v6.8.4 `ad7f99804d97` · manifest entry `MANIFEST.md:32`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `ad7f99804d9793c9ee12a2b36a6564ceeecb5c4a`, which resolves to commit `fbed7412bdd57a6232835537848bccad84f77e99` in [the upstream repository](https://invent.kde.org/plasma/kscreenlocker/-/tree/fbed7412bdd57a6232835537848bccad84f77e99).
+
+Imported by `6fdfc96ce29bd817062376654cbe7bb573693e16` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `05a1c30175eea1e39c120d54407d5615ad956c21`. Manifest entry `MANIFEST.md:32`.
 
 ## SPDX evidence
 

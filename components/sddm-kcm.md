@@ -1,6 +1,8 @@
 # sddm-kcm
 
-Pinned source v6.8.4 `4c930bb1d7ba` · manifest entry `MANIFEST.md:77`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `4c930bb1d7baa0417f6fdf1e2e892fe123b56f06`, which resolves to commit `85ed5e4ca4b75d4d5382a320d5a4386a6171a706` in [the upstream repository](https://invent.kde.org/plasma/sddm-kcm/-/tree/85ed5e4ca4b75d4d5382a320d5a4386a6171a706).
+
+Imported by `a6125a63b86936d06a2e0a67d64c2c1f29f82110` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `249987e68ef81e29e96c51a95b0a0ab281866a66`. Manifest entry `MANIFEST.md:77`.
 
 ## SPDX evidence
 

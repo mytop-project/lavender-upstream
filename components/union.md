@@ -1,6 +1,8 @@
 # union
 
-Pinned source v6.8.4 `b8e0760ffb2a` · manifest entry `MANIFEST.md:80`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `b8e0760ffb2a68ff45ad9ce6671e2fc27dfc7bb3`, which resolves to commit `a35956722b55c397740dcdd523062243576c74ee` in [the upstream repository](https://invent.kde.org/plasma/union/-/tree/a35956722b55c397740dcdd523062243576c74ee).
+
+Imported by `b2a4df0d1984ffefcc3da495a62c9fd2fbc65a4e` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `34daf7a64f9ed41f9b8e2410f13d8c1a75672739`. Manifest entry `MANIFEST.md:80`.
 
 ## SPDX evidence
 

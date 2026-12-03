@@ -1,6 +1,8 @@
 # ksystemstats
 
-Pinned source v6.8.4 `9dcbaf8bd382` · manifest entry `MANIFEST.md:34`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `9dcbaf8bd3829f11bcd9806e25bea8ec416b40da`, which resolves to commit `a22dd3853bd8ef15a5fc2b822d8e4565d3e17cb5` in [the upstream repository](https://invent.kde.org/plasma/ksystemstats/-/tree/a22dd3853bd8ef15a5fc2b822d8e4565d3e17cb5).
+
+Imported by `976883f372a92393e8d0e3f70f15d94a9f37de95` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `e56461a7e168a66b68f8cd17685ddc33754e73e7`. Manifest entry `MANIFEST.md:34`.
 
 ## SPDX evidence
 

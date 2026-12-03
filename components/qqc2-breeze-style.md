@@ -1,6 +1,8 @@
 # qqc2-breeze-style
 
-Pinned source v6.8.4 `352952b9be11` · manifest entry `MANIFEST.md:76`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `352952b9be11b7581f90e767f7c6ad5b582bfa09`, which resolves to commit `86090a60cffa953727810269104c46ac9ac4cb87` in [the upstream repository](https://invent.kde.org/plasma/qqc2-breeze-style/-/tree/86090a60cffa953727810269104c46ac9ac4cb87).
+
+Imported by `d80c8ed7a6333f706753505c448f97c778ca593e` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `57c4a11238e841aa6eb40733badbc1bf0197033f`. Manifest entry `MANIFEST.md:76`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # breeze-grub
 
-Pinned source v6.8.4 `b31237076d22` · manifest entry `MANIFEST.md:14`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `b31237076d22d2001f99301a7049bfc5d7766e11`, which resolves to commit `30e2d51d0f47fe18d7b0551e29757d1b8984ed58` in [the upstream repository](https://invent.kde.org/plasma/breeze-grub/-/tree/30e2d51d0f47fe18d7b0551e29757d1b8984ed58).
+
+Imported by `3f40e0b29cd635cc727bf7291ab893b3b7219f66` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `f235810219454d88093f29c924850722bba8baaa`. Manifest entry `MANIFEST.md:14`.
 
 ## SPDX evidence
 

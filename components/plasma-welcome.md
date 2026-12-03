@@ -1,6 +1,8 @@
 # plasma-welcome
 
-Pinned source v6.8.4 `62ef0638e61a` · manifest entry `MANIFEST.md:68`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `62ef0638e61a5b2a2a75a79b5bed959991a05076`, which resolves to commit `2c838cbca92df94b8103eaf6948a8884a86a061a` in [the upstream repository](https://invent.kde.org/plasma/plasma-welcome/-/tree/2c838cbca92df94b8103eaf6948a8884a86a061a).
+
+Imported by `261781feba36cb84462a26c64f69e079745a78cd` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `5f9d10699e50d5e8da1677a7ab384569a253aeee`. Manifest entry `MANIFEST.md:68`.
 
 ## SPDX evidence
 

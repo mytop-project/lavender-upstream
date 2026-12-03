@@ -1,6 +1,8 @@
 # flatpak-kcm
 
-Pinned source v6.8.4 `20c5057c73e2` · manifest entry `MANIFEST.md:19`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `20c5057c73e2aca0e6b5213552cbd2314ebdc58b`, which resolves to commit `3c28fa9d10f2e653a30cc20c38d618811d6d0c32` in [the upstream repository](https://invent.kde.org/plasma/flatpak-kcm/-/tree/3c28fa9d10f2e653a30cc20c38d618811d6d0c32).
+
+Imported by `b0c9d552605bbdf23836d1f92847aaa21df49412` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `f8ce817b429bbb046b18414d1ce12044f68dc11c`. Manifest entry `MANIFEST.md:19`.
 
 ## SPDX evidence
 

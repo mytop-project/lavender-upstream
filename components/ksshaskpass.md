@@ -1,6 +1,8 @@
 # ksshaskpass
 
-Pinned source v6.8.4 `92a244821e0d` · manifest entry `MANIFEST.md:33`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `92a244821e0d895b10d44e2c4ce1946f75f06f32`, which resolves to commit `9796105334af2ba4940072b468fdff387d17d23f` in [the upstream repository](https://invent.kde.org/plasma/ksshaskpass/-/tree/9796105334af2ba4940072b468fdff387d17d23f).
+
+Imported by `52f255a5ea087b4665e916fbff83e93400ba81d5` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `dd850993d2d9115ced50f4515797feccb651a073`. Manifest entry `MANIFEST.md:33`.
 
 ## SPDX evidence
 

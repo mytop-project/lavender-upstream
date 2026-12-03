@@ -1,6 +1,8 @@
 # plasma-nano
 
-Pinned source v6.8.4 `ce656300bd7e` · manifest entry `MANIFEST.md:60`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `ce656300bd7ecc7a6437ea225674183c946415ff`, which resolves to commit `78fec33d85cb7c2c7469900929aa74f1fa4109c7` in [the upstream repository](https://invent.kde.org/plasma/plasma-nano/-/tree/78fec33d85cb7c2c7469900929aa74f1fa4109c7).
+
+Imported by `9c4379e35194dc1ddb4f78edfe33299136fdd582` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `6d97c147b06cc3b21365293d4569f93de597a5a8`. Manifest entry `MANIFEST.md:60`.
 
 ## SPDX evidence
 

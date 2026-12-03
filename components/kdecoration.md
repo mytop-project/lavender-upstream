@@ -1,6 +1,8 @@
 # kdecoration
 
-Pinned source v6.8.4 `cd6d41e73958` · manifest entry `MANIFEST.md:23`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `cd6d41e73958ae99e3634d0d3c30d1654d9fd16a`, which resolves to commit `0f8517ca9e86a4cfadb712ef1b0ce59d82b26c50` in [the upstream repository](https://invent.kde.org/plasma/kdecoration/-/tree/0f8517ca9e86a4cfadb712ef1b0ce59d82b26c50).
+
+Imported by `3b907c0a6fd9ae7a5956bdee1074d34c60d8d2df` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `47c700c723c4592800dcaab2a921950143f9fc0f`. Manifest entry `MANIFEST.md:23`.
 
 ## SPDX evidence
 

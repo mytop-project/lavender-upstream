@@ -1,6 +1,8 @@
 # plasma-mobile
 
-Pinned source v6.8.4 `7cd501e658b6` · manifest entry `MANIFEST.md:59`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `7cd501e658b61ba155bcd95358613353442c9c50`, which resolves to commit `31aaf38d87cf34b01a59773b3a8fcb2da9a5efa0` in [the upstream repository](https://invent.kde.org/plasma/plasma-mobile/-/tree/31aaf38d87cf34b01a59773b3a8fcb2da9a5efa0).
+
+Imported by `1f26a687f03485806b9cec9b6022f43c9f7739d4` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `54df7491fc1e8838f204394655497561f95fefdb`. Manifest entry `MANIFEST.md:59`.
 
 ## SPDX evidence
 

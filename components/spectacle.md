@@ -1,6 +1,8 @@
 # spectacle
 
-Pinned source v6.8.4 `411f14acef22` · manifest entry `MANIFEST.md:78`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `411f14acef2210e5c67209072366d849fc636c97`, which resolves to commit `1a3305b78c6cf490a0daa19ffc48036dee7585c4` in [the upstream repository](https://invent.kde.org/plasma/spectacle/-/tree/1a3305b78c6cf490a0daa19ffc48036dee7585c4).
+
+Imported by `4cdecd6c90cdf7fbfa6693c02d181100997dadea` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `03c93eb9dcc82a1649f65e134c79daa6b280ac61`. Manifest entry `MANIFEST.md:78`.
 
 ## SPDX evidence
 

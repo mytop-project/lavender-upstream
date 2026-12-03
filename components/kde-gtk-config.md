@@ -1,6 +1,8 @@
 # kde-gtk-config
 
-Pinned source v6.8.4 `d9e6a5515a8b` · manifest entry `MANIFEST.md:22`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `d9e6a5515a8ba2e7b2e12fc7fe25514ae2fe7f1c`, which resolves to commit `20c6849a4ed188d87b40a01e269ffdae59336cba` in [the upstream repository](https://invent.kde.org/plasma/kde-gtk-config/-/tree/20c6849a4ed188d87b40a01e269ffdae59336cba).
+
+Imported by `c08fe93adcc9cad4624fa7fb47ae406f11244d03` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `b951f5be9c064ad5bd348e71b1886d05e01898db`. Manifest entry `MANIFEST.md:22`.
 
 ## SPDX evidence
 

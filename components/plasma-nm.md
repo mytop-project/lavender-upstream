@@ -1,6 +1,8 @@
 # plasma-nm
 
-Pinned source v6.8.4 `e8626c5293c0` · manifest entry `MANIFEST.md:61`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `e8626c5293c099af84891325bb65c4e800c55078`, which resolves to commit `1898668a14b169919e906bea42b7797896402927` in [the upstream repository](https://invent.kde.org/plasma/plasma-nm/-/tree/1898668a14b169919e906bea42b7797896402927).
+
+Imported by `1b38a93e4a56b98428a2bff04d6c1b7df846e7c4` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `c2b151aeb4747c9e58049681e12b9721af88e138`. Manifest entry `MANIFEST.md:61`.
 
 ## SPDX evidence
 

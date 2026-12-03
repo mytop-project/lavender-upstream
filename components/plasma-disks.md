@@ -1,6 +1,8 @@
 # plasma-disks
 
-Pinned source v6.8.4 `c71caa21215d` · manifest entry `MANIFEST.md:54`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `c71caa21215d426abd20c2d9f708c01bfda035dc`, which resolves to commit `fdf30a1fd9b0a5020a92cd05606a897d1e5ffacf` in [the upstream repository](https://invent.kde.org/plasma/plasma-disks/-/tree/fdf30a1fd9b0a5020a92cd05606a897d1e5ffacf).
+
+Imported by `e50c2b7b4e4b5eb5d82afbe1be594729a2f9fa66` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `d3dab669b794539b2d7738c9d8f34d6b195fd213`. Manifest entry `MANIFEST.md:54`.
 
 ## SPDX evidence
 

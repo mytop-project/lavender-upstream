@@ -1,6 +1,8 @@
 # oxygen-sounds
 
-Pinned source v6.8.4 `c4c0efbea190` · manifest entry `MANIFEST.md:48`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `c4c0efbea1901554e5362fe3b14de79f0352335a`, which resolves to commit `29577210994c598effa1ec2cd01b0ca41dbeaeae` in [the upstream repository](https://invent.kde.org/plasma/oxygen-sounds/-/tree/29577210994c598effa1ec2cd01b0ca41dbeaeae).
+
+Imported by `2b822664b9fbfcdd913f338df8bd7fb2151585b1` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `5697873e3e06bbe06766d3e61e61f7a034508ca7`. Manifest entry `MANIFEST.md:48`.
 
 ## SPDX evidence
 

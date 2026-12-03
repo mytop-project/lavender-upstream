@@ -1,6 +1,8 @@
 # plasma-login-manager
 
-Pinned source v6.8.4 `5e830f146759` · manifest entry `MANIFEST.md:58`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `5e830f146759e43d3c2782846bed8f4e73fce026`, which resolves to commit `48ce293aac112df24f4ecb3b4bafc087463ddb29` in [the upstream repository](https://invent.kde.org/plasma/plasma-login-manager/-/tree/48ce293aac112df24f4ecb3b4bafc087463ddb29).
+
+Imported by `fe6d6a043d5ef1e64e94f4e5de4b6aea3bccd0c4` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `0b1c3c34be2398d745524c0ab9e5d2cfad08e831`. Manifest entry `MANIFEST.md:58`.
 
 ## SPDX evidence
 

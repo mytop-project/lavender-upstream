@@ -1,6 +1,8 @@
 # kwin
 
-Pinned source v6.8.4 `ff408917a012` · manifest entry `MANIFEST.md:39`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `ff408917a0127a3123a789209e91e7e6ff5f9e25`, which resolves to commit `0fc378024a1bc85c6105a347cba626e2e9051bb6` in [the upstream repository](https://invent.kde.org/plasma/kwin/-/tree/0fc378024a1bc85c6105a347cba626e2e9051bb6).
+
+Imported by `291d14b5c2919d230c3a722f643f3c4bec4788a7` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `2fde91687dc6cb4a85dec17990e750dd0f19888a`. Manifest entry `MANIFEST.md:39`.
 
 ## SPDX evidence
 

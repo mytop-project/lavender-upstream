@@ -1,6 +1,8 @@
 # krdp
 
-Pinned source v6.8.4 `1b863f66ea4e` · manifest entry `MANIFEST.md:30`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `1b863f66ea4ec2a3d1d340bfbd95954708e3eaa9`, which resolves to commit `19ca5f2ee1f400c28de630dc82a94b58dd4687e6` in [the upstream repository](https://invent.kde.org/plasma/krdp/-/tree/19ca5f2ee1f400c28de630dc82a94b58dd4687e6).
+
+Imported by `5015559396a98ed9a9abd9b6e5bec5d43de8e98d` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `e5c56f70269247f68b74e5bdd44ecd569ef4f98d`. Manifest entry `MANIFEST.md:30`.
 
 ## SPDX evidence
 

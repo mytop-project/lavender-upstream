@@ -1,6 +1,8 @@
 # milou
 
-Pinned source v6.8.4 `f0ce9b79fb9f` · manifest entry `MANIFEST.md:45`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `f0ce9b79fb9f1c3c460c910aaf027a26e0901032`, which resolves to commit `409f03d2851f71e7daa70ff647a9829e89f92fab` in [the upstream repository](https://invent.kde.org/plasma/milou/-/tree/409f03d2851f71e7daa70ff647a9829e89f92fab).
+
+Imported by `a84720013dfb4f6b6f9f258ffbb35ff6e53a4f26` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `8d78652e991dc6bec6032dc0ae497c569daa288f`. Manifest entry `MANIFEST.md:45`.
 
 ## SPDX evidence
 

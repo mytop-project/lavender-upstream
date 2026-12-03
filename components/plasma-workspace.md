@@ -1,6 +1,8 @@
 # plasma-workspace
 
-Pinned source v6.8.4 `ed2d952a3ced` · manifest entry `MANIFEST.md:69`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `ed2d952a3cedcacf91967aefddbea859e81515ec`, which resolves to commit `11d97cc50dbfdbaead5b41d2145e26e1e4735d6f` in [the upstream repository](https://invent.kde.org/plasma/plasma-workspace/-/tree/11d97cc50dbfdbaead5b41d2145e26e1e4735d6f).
+
+Imported by `c416d71ad63b52ed0170116d8b3926f3519a362d` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `d86d519f3c67a2d25094616d481f1c00e123eb49`. Manifest entry `MANIFEST.md:69`.
 
 ## SPDX evidence
 

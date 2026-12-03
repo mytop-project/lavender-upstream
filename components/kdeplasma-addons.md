@@ -1,6 +1,8 @@
 # kdeplasma-addons
 
-Pinned source v6.8.4 `e8f3e4eb425f` · manifest entry `MANIFEST.md:24`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `e8f3e4eb425f2bd8d3c750ff71e0167f8caa486c`, which resolves to commit `2182321b413bd504ee232fabca34d652c0227ed9` in [the upstream repository](https://invent.kde.org/plasma/kdeplasma-addons/-/tree/2182321b413bd504ee232fabca34d652c0227ed9).
+
+Imported by `664ecd56125b7abd5b075e69e7c1e39f34b8519c` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `e1ec7228eeae123e4204e3b5267ec2726f232056`. Manifest entry `MANIFEST.md:24`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # kwallet-pam
 
-Pinned source v6.8.4 `b024fe1e970e` · manifest entry `MANIFEST.md:36`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `b024fe1e970e0fb8f8f661077e9217834879f9b7`, which resolves to commit `b774335788c369b879e5141a61c3b7c1ac6b610f` in [the upstream repository](https://invent.kde.org/plasma/kwallet-pam/-/tree/b774335788c369b879e5141a61c3b7c1ac6b610f).
+
+Imported by `eb9d690a5f203dc29fb76e6cde6facb0cacefd0d` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `e7085228409e5d6978d47b8da955be252504e2ec`. Manifest entry `MANIFEST.md:36`.
 
 ## SPDX evidence
 

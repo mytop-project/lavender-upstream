@@ -1,6 +1,8 @@
 # plasma5support
 
-Pinned source v6.8.4 `a3efa78e2052` · manifest entry `MANIFEST.md:71`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `a3efa78e2052eb8479cbd3d2d166ad14e3d4b142`, which resolves to commit `7bbdf85fa45ffb23e146f0bed82bb66e86c1639e` in [the upstream repository](https://invent.kde.org/plasma/plasma5support/-/tree/7bbdf85fa45ffb23e146f0bed82bb66e86c1639e).
+
+Imported by `30a26ff8239193bf48613fe902a2eca4498b5155` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `8eb76f470d5d427b59c8a9ce7fbb58fc65fd9191`. Manifest entry `MANIFEST.md:71`.
 
 ## SPDX evidence
 

@@ -1,6 +1,8 @@
 # kpipewire
 
-Pinned source v6.8.4 `0a64a67f5e39` · manifest entry `MANIFEST.md:29`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `0a64a67f5e399ddffe988b51438b25d1f4c7d796`, which resolves to commit `fc3434f7e02db388d30b6df24880c621fc1d7082` in [the upstream repository](https://invent.kde.org/plasma/kpipewire/-/tree/fc3434f7e02db388d30b6df24880c621fc1d7082).
+
+Imported by `575c95407feb414cd6c87895d8df80b3ca027e87` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `147997b460e4c159f9f4898d3052146a41a0ea47`. Manifest entry `MANIFEST.md:29`.
 
 ## SPDX evidence
 

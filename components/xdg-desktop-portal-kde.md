@@ -1,6 +1,8 @@
 # xdg-desktop-portal-kde
 
-Pinned source v6.8.4 `a2e00a24e6ae` · manifest entry `MANIFEST.md:81`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `a2e00a24e6ae2327ca42db10be0ce59087289857`, which resolves to commit `7a608981344d1725d554f8351fb9d53feb6fa365` in [the upstream repository](https://invent.kde.org/plasma/xdg-desktop-portal-kde/-/tree/7a608981344d1725d554f8351fb9d53feb6fa365).
+
+Imported by `53e1fcbddf277ace5c3d8451a5e0a2d5e2a708eb` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `749adcd17ee2040f1af6b3a9c9663e1e37ec7d78`. Manifest entry `MANIFEST.md:81`.
 
 ## SPDX evidence
 
@@ -67,6 +69,10 @@ Observed protocol and interface identifiers from source and XML. Server advertis
 - `ext_data_control_source_v1` — `upstream/xdg-desktop-portal-kde/src/clipboard.cpp:80`
 - `kde_output_order_v1` — `upstream/xdg-desktop-portal-kde/src/outputsmodel.cpp:44`
 - `org_kde_kwin_fake_input` — `upstream/xdg-desktop-portal-kde/src/waylandintegration.cpp:189`
+
+- `zkde_screencast_unstable_v1` — `upstream/xdg-desktop-portal-kde/data/org.freedesktop.impl.portal.desktop.kde.desktop.in:55`
+
+- `zkde_screencast_stream_unstable_v1` — `upstream/xdg-desktop-portal-kde/src/screencasting.cpp:40`
 
 ## D-Bus interfaces
 

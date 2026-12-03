@@ -1,6 +1,8 @@
 # oxygen
 
-Pinned source v6.8.4 `177144716403` · manifest entry `MANIFEST.md:47`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `1771447164036ca2b93564ef4cd51127bd367717`, which resolves to commit `953a891ff8b14efcd26d6fe5b30563459134cca9` in [the upstream repository](https://invent.kde.org/plasma/oxygen/-/tree/953a891ff8b14efcd26d6fe5b30563459134cca9).
+
+Imported by `62859f99fcd3f6f77a8323d48d1e331f5d6f1884` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `54e4eed7e664aef65d9fa120a02547513f8d1ee6`. Manifest entry `MANIFEST.md:47`.
 
 ## SPDX evidence
 

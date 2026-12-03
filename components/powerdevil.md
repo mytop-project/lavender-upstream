@@ -1,6 +1,8 @@
 # powerdevil
 
-Pinned source v6.8.4 `da5ca8269922` · manifest entry `MANIFEST.md:74`. Evidence refers to this import.
+Pinned source v6.8.4 from annotated tag object `da5ca82699225ee6262348561beb77b967b0b602`, which resolves to commit `a6d85e064d7351bd89dbc19b23a49645942cee60` in [the upstream repository](https://invent.kde.org/plasma/powerdevil/-/tree/a6d85e064d7351bd89dbc19b23a49645942cee60).
+
+Imported by `a3a93f9a33cc0ae1b1c5e76e41050aa9a6469422` into source snapshot `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. The embedded subtree and retained upstream parent share tree `295c0b317d244a74fe366ce8280cda6f52d44b4e`. Manifest entry `MANIFEST.md:74`.
 
 ## SPDX evidence
 
