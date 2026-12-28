@@ -42,8 +42,56 @@ def pins(manifest):
         raise ValueError("Manifest contains no component pins")
 
 
-def compare(upstream, expected_tree, version, pin):
-    commit = git(upstream, "rev-parse", "--verify", f"{pin}^{{commit}}").decode().strip()
+def manifest_binding(repo, pin, commit):
+    """A normal clone keeps subtree parents, not necessarily unreferenced tag objects."""
+    matches = git(repo, "rev-parse", f"--disambiguate={pin}").decode().splitlines()
+    if not matches:
+        return "tag-object-unavailable"
+    if len(matches) != 1:
+        raise ValueError("Ambiguous manifest pin")
+    resolved = git(repo, "rev-parse", "--verify", f"{pin}^{{commit}}").decode().strip()
+    if resolved != commit:
+        raise ValueError("Manifest object does not resolve to the retained import parent")
+    return "object-verified"
+
+
+def retained_import(source, revision, name, expected_tree):
+    """Verify the subtree's recorded parent and tree using reachable import history."""
+    path = f"upstream/{name}"
+    commits = git(source, "log", "--first-parent", "--format=%H", revision, "--", path).decode().splitlines()
+    for imported in commits:
+        header = git(source, "show", "-s", "--format=%P%n%B", imported).decode().splitlines()
+        if not header:
+            continue
+        parents = header[0].split()
+        if f"git-subtree-dir: {path}" not in header or len(parents) != 2:
+            continue
+        commit = parents[1]
+        if f"git-subtree-split: {commit}" not in header:
+            raise ValueError(f"{name}: import's split trailer differs from its second parent")
+        tree = git(source, "rev-parse", f"{commit}^{{tree}}").decode().strip()
+        imported_tree = git(source, "rev-parse", f"{imported}:{path}").decode().strip()
+        if tree != expected_tree or imported_tree != expected_tree:
+            raise ValueError(f"{name}: retained import parent or original subtree differs from the selected tree")
+        return imported, commit
+    raise ValueError(f"{name}: no retained subtree import parent found")
+
+
+def recorded_binding(source, revision, name, pin, commit):
+    """Check retained audit text when present; it is not a recovered Git tag object."""
+    path = f"{revision}:components/{name}.md"
+    try:
+        text = git(source, "show", path).decode()
+    except ValueError:
+        return "record-unavailable"
+    match = re.search(r"annotated tag object `([0-9a-f]{40})`, which resolves to commit `([0-9a-f]{40})`", text)
+    if not match or not match[1].startswith(pin) or match[2] != commit:
+        raise ValueError(f"{name}: component audit pin differs from the manifest or retained parent")
+    return "record-matches"
+
+
+def compare(upstream, expected_tree, version, pin, commit):
+    binding = manifest_binding(upstream, pin, commit)
     tree = git(upstream, "rev-parse", f"{commit}^{{tree}}").decode().strip()
     if tree != expected_tree:
         raise ValueError("Pinned commit tree differs from the imported subtree")
@@ -55,7 +103,7 @@ def compare(upstream, expected_tree, version, pin):
             if number > version:
                 candidates.append((number, tag))
     if not candidates:
-        return {"status": "no-newer-local-tag", "pinned_commit": commit}
+        return {"status": "no-newer-local-tag", "pinned_commit": commit, "local_manifest_binding": binding}
     _, tag = min(candidates)
     target = git(upstream, "rev-parse", "--verify", f"refs/tags/{tag}^{{commit}}")
     target = target.decode().strip()
@@ -64,6 +112,7 @@ def compare(upstream, expected_tree, version, pin):
     return {
         "status": "compared",
         "pinned_commit": commit,
+        "local_manifest_binding": binding,
         "candidate_tag": tag,
         "candidate_commit": target,
         "changes": [
@@ -75,14 +124,13 @@ def compare(upstream, expected_tree, version, pin):
 
 def provenance(source, revision, entry):
     name, url, tag, _, pin = entry
-    commit = git(source, "rev-parse", "--verify", f"{pin}^{{commit}}").decode().strip()
-    tree = git(source, "rev-parse", f"{commit}^{{tree}}").decode().strip()
-    imported = git(source, "rev-parse", f"{revision}:upstream/{name}").decode().strip()
-    if tree != imported:
-        raise ValueError(f"{name}: pinned commit tree differs from the imported subtree")
-    return {"tag": tag, "manifest_pin": pin, "commit": commit,
+    tree = git(source, "rev-parse", f"{revision}:upstream/{name}").decode().strip()
+    imported, commit = retained_import(source, revision, name, tree)
+    binding = manifest_binding(source, pin, commit)
+    return {"tag": tag, "manifest_pin": pin, "commit": commit, "import_commit": imported,
+            "subtree": tree, "manifest_binding": binding,
+            "recorded_binding": recorded_binding(source, revision, name, pin, commit),
             "evidence_url": f"{url}/-/commit/{commit}"}
-
 
 def read_pins(source, ref):
     revision = git(source, "rev-parse", "--verify", "--end-of-options",
@@ -131,7 +179,7 @@ def main():
             if not ((upstream / ".git").exists() or (upstream / "HEAD").is_file()):
                 raise ValueError("Local KDE repository missing")
             tree = git(args.source, "rev-parse", f"{revision}:upstream/{name}").decode().strip()
-            report.update(compare(upstream, tree, version, pin))
+            report.update(compare(upstream, tree, version, pin, report["current_pin"]["commit"]))
             if "candidate_commit" in report:
                 report["candidate_evidence_url"] = f"{url}/-/commit/{report['candidate_commit']}"
         except (OSError, ValueError) as error:

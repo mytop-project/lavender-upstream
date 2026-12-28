@@ -1,4 +1,16 @@
-# Container daemon architecture and protocol
+# Historical container daemon architecture and protocol
+
+This is a historical source audit, not a service installation or deployment
+guide. The earlier unit and executable names below are retained as evidence
+for that revision. Do not install or configure a second daemon from this
+document.
+
+The current implementation is owned by mytop-containers. At its inspected
+revision `67e43fa5c9f86e89bffb1cc0b5fb99d80121ab1a`, the README and distribution
+use `rainbow-virtd` and `rainbow-virtd.service`; package names and provider
+availability depend on the target distribution. The current source and its
+exact runtime qualification, not this historical audit, determine the supported
+protocol and package set.
 
 This overview describes the Linux agent at mytop-containers revision `49c8358627d4c6d9093f3c6156f29561f4930ea8`. The [daemon README][readme] covers service setup and inventory configuration.
 

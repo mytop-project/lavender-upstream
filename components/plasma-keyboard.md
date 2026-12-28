@@ -66,4 +66,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`fork-later` — Review adaptation of the proposed keyboard (mytop-keyboard) role after the core shell is verified. Defer a separate package pending ownership and runtime acceptance. This is an audit recommendation for the owning lane. `MANIFEST.md:57`
+`fork-later` — Review adaptation of the proposed keyboard (mytop-keyboard) role after the core shell is verified. Defer a separate package pending ownership and runtime acceptance. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:57`

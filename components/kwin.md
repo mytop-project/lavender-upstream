@@ -466,4 +466,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`drop` — Keep the import as a source reference. Exclude it from the Lavender compositor payload in line with its manifest disposition. This is an audit recommendation for the owning lane. `MANIFEST.md:39`
+`drop` — Keep the import as a source reference. Exclude it from the Lavender compositor payload in line with its manifest disposition. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:39`

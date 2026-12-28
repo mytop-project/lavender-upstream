@@ -1,26 +1,48 @@
 name: Component evidence
 on:
-  pull_request:
-    paths: ['MANIFEST.md', 'upstream/**', 'components/**', 'scripts/report-upstream-pin-drift.py', '.github/workflows/component-evidence.yml']
   workflow_dispatch:
+    inputs:
+      source_ref:
+        description: Branch, tag, or commit to check
+        required: true
+        default: refs/heads/develop
+        type: string
+      source_sha:
+        description: Expected full immutable source commit
+        required: true
+        type: string
 
 permissions:
   contents: read
 
 jobs:
   checked-manifest:
-    runs-on: ubuntu-latest
+    if: github.server_url != 'https://github.com'
+    runs-on: omw-python312
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          fetch-depth: 0
-          sparse-checkout: |
-            components
-            scripts
-          persist-credentials: false
+      - name: Check out exact source with the native read token
+        shell: bash
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+          SOURCE_SHA: ${{ inputs.source_sha }}
+          FORGEJO_JOB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -n "$FORGEJO_JOB_TOKEN"
+          test -n "$SOURCE_REF"
+          [[ "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init --quiet .
+          git remote add origin "${GITHUB_SERVER_URL%/}/$GITHUB_REPOSITORY.git"
+          header="$(printf 'x-access-token:%s' "$FORGEJO_JOB_TOKEN" | base64 -w0)"
+          git -c credential.helper= -c "http.extraHeader=Authorization: Basic $header" fetch --no-tags -- origin "$SOURCE_REF"
+          git sparse-checkout set --no-cone '/components/' '/scripts/'
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          git log -1 --format='Qualification revision: %H'
       - name: Check component evidence and manifest pins
         shell: bash
         run: |
+          set -euo pipefail
           python3 components/check-evidence.py --source HEAD
           scratch="$(mktemp -d)"
           trap 'rm -rf "$scratch"' EXIT
@@ -45,5 +67,9 @@ jobs:
           if len(rows) != len(expected) or {row["component"] for row in rows} != expected:
               raise SystemExit("Report component coverage differs from the imported tree")
           if any(row["status"] != "no-newer-local-tag" or not row["current_pin"] for row in rows):
-              raise SystemExit("A manifest pin could not be verified from the imported history")
+              raise SystemExit("A retained source import could not be verified")
+          bindings = {row["current_pin"]["manifest_binding"] for row in rows}
+          if not bindings <= {"object-verified", "tag-object-unavailable"}:
+              raise SystemExit("Invalid manifest binding evidence")
+          print(f"Verified {len(rows)} retained import trees; original tag bindings: {sorted(bindings)}")
           PY

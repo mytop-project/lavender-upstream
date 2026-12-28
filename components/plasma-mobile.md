@@ -123,4 +123,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`fork-now` — The current preview already carries a separate Mobile source pin. Review the shell integration and compositor-facing features before packaging. This is an audit recommendation for the owning lane. `MANIFEST.md:59`
+`fork-now` — The current preview already carries a separate Mobile source pin. Review the shell integration and compositor-facing features before packaging. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:59`

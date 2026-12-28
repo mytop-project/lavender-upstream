@@ -172,4 +172,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`fork-now` — Desktop containment and settings form the visible Lavender shell surface. Review the installed desktop defaults and compositor-facing settings. This is an audit recommendation for the owning lane. `MANIFEST.md:53`
+`fork-now` — Desktop containment and settings form the visible Lavender shell surface. Review the installed desktop defaults and compositor-facing settings. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:53`

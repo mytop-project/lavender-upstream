@@ -107,4 +107,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`fork-later` — Review adaptation of the proposed system backend (mytop-system) role after the core shell is verified. Defer a separate package pending ownership and runtime acceptance. This is an audit recommendation for the owning lane. `MANIFEST.md:74`
+`fork-later` — Review adaptation of the proposed system backend (mytop-system) role after the core shell is verified. Defer a separate package pending ownership and runtime acceptance. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:74`

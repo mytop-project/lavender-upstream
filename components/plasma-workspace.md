@@ -247,4 +247,4 @@ Observed service and interface identifiers. Installation, activation and call pa
 
 ## Disposition
 
-`fork-now` — The parallel-install preview already uses a separately packaged shell. Audit the session entry, shell and integrations against Carabiner. This is an audit recommendation for the owning lane. `MANIFEST.md:69`
+`fork-now` — The parallel-install preview already uses a separately packaged shell. Audit the session entry, shell and integrations against Carabiner. This is a historical audit recommendation, not a current package or service decision. `MANIFEST.md:69`

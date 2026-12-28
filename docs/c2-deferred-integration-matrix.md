@@ -1,4 +1,12 @@
-# C2 deferred integration dependencies
+# Historical C2 deferred integration dependencies
+
+This matrix records an earlier source and nested-session audit. Its stock
+Plasma comparisons and Fedora RPM questions are not current packaging or
+service instructions. Lavender uses Carabiner as its compositor; KWin
+remains a behavioral reference, and stock components are not automatically
+selected for the managed session. Reevaluate each candidate against current
+Rainbow contracts and the target distribution before commissioning it. No
+package disposition or live acceptance follows from this matrix.
 
 Ten candidates from the C1 deferred list, ordered by shared prerequisites and impact on session acceptance. Source references are relative to each component's directory in `upstream/` at import `7cbd72b74b9add7adf94ba0f5437f3807ee62dd2`. Runtime references use `docs/lavender-wiring-findings.md` at Workspace `8e959ca1a6f7b05462c6985505b6198271b92fd0`. Those observations came from nested prototype sessions with mixed 6.8.3/6.8.4 packages (S11). Require matching package versions for acceptance.
 
